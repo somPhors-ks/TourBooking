@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Distenation_Australia</title>
+    <link rel="stylesheet" href="kh-Distenation_AustraliaStyle.css">
+</head>
+<body>
+    
+    <header>
+        <a class="logo" href="#">Logo</a>
+        <input type="checkbox" id="menu">
+        <label for="menu">ម៉ីនុយ</label>
+        <nav class="navbar">
+            <ul>
+                <li><a href="kh-index.html">ទំព័រដើម</a></li>
+                <li>
+                    <a href="#">គោលដៅ</a>
+                    <ul>
+                        <li><a href="kh-Distenation_Euroupe.html"><span class="tap"></span>អឺរ៉ុប</a></li>
+                        <li><a href="kh-Distenation_Australia.html"><span class="tap"></span>អូស្រ្តាលី</a></li>
+                        <li><a href="kh-Distenation_Asean.html"><span class="tap"></span>អាស៊ី</a></li>
+                        <li><a href="kh-Distenation_NorthAfrica.html"><span class="tap"></span>ស្វីស</a></li>
+                        <li><a href="kh-Distenation_Africa.html"><span class="tap"></span>អាហ្រិក</a></li>
+                    </ul>
+                </li>
+                <li id="inPage"><a href="kh-aboutUs.html">អំពី</a></li>
+                <li><a href="kh-ourBlog.html">ប្លុក</a></li>
+                <li><a href="#">ទំនាក់ទំនង</a>
+                    <ul>
+                        <li><a href="kh-Contact_Us.html"><span class="tap"></span>ទំនាក់ទំនងយើង</a></li>
+                        <li><a href="kh-MyContact.html"><span class="tap"></span>ទំនាក់ទំនងខ្ញុំ</a></li>
+                    </ul>
+                </li>
+                <li class="btn"><a href="#">ភាសា</a>
+                    <ul>
+                        <li><a href="kh-Distenation_Australia.html"><span class="tap"></span>ខ្មែរ</a></li>
+                        <li><a href="Distenation_Australia.html"><span class="tap"></span>អង់គ្លេស</a></li>
+                    </ul>
+                </li>
+                <li class="btn"><button class="btn-login" onclick="loginBtn()">Login</button></li>
+            </ul>
+        </nav>
+
+        <div class="form formHidden" id="form">
+            <form>
+                <label>អ៊ីមែល: </label>
+                <input id="email" type="email" placeholder="Enter Your Email..." required>
+    
+                <label>លេខសម្ងាត់: </label>
+                <input id="pass" type="password" placeholder="Enter Your Password..." required>
+    
+                <button class="btn-login" type="submit" onclick="btnLogin()">Login</button>
+                <p>-------------- ឬ --------------</p>
+    
+                <div class="toOthers">
+                    <button id="facebook">ចូលជាមួយ Facebook</button>
+                    <button id="google">ចូលជាមួយ Google</button>
+                    <button id="apple">ចូលជាមួយ Apple</button>
+                </div>
+                <butaton onclick="closeBtn()" id="close">បិទ</butaton>
+            </form>
+        </div>
+    </header>
+
+    <div class="coverPage"></div>
+
+    <main>
+        <div class="box_header">
+            <div class="box" onclick="loginBtn()">
+                <img src="Image/australia-box-header1.jpg" alt="">
+                <p>មកហើយនិយាយថាថ្ងៃល្អ</p>
+            </div>
+            <div class="box" onclick="loginBtn()">
+                <img src="Image/australia-box-header2.jpg" alt="">
+                <p>អ្វីដែលកំពុងដំណើរការ</p>
+            </div>
+            <div class="box" onclick="loginBtn()">
+                <img src="Image/australia-box-header3.jpg" alt="">
+                <p>​ផែនការ​ធ្វើដំណើរ</p>
+            </div>
+            <div class="box" onclick="loginBtn()">
+                <img src="Image/australia-box-header4.jpg" alt="">
+                <p>កញ្ចប់ធ្វើដំណើរ</p>
+            </div>
+        </div>
+
+        <div class="assessible" onclick="loginBtn()">
+            <div class="text">
+                <p>
+                    ធ្វើដំណើរជុំវិញប្រទេសអូស្ត្រាលី
+                </p>
+                <button>ស្វែងយល់បន្ថែម</button>
+            </div>
+        </div>
+
+        <div class="topPlace">
+            <p class="header-Text">កន្លែងល្អបំផុតនៅ អូស្ត្រាលី</p>
+            <div class="containerTopPlace">
+
+                <div class="partItem">
+                    <div class="card" onclick="loginBtn()">
+                        <img src="Image/australia-topplace-Ski.jpg" alt="">
+                        <p>រមណីយដ្ឋានជិះស្គី</p>
+                    </div>
+                    <div class="card" onclick="loginBtn()">
+                        <img src="Image/australia-topplace-Hobart.jpg" alt="">  
+                        <p>ហូបាត</p>
+                    </div>
+                </div>
+
+                <div class="partItem">
+                    <div class="card" onclick="loginBtn()">
+                        <img src="Image/australia-topplace-Brisbane.jpg" alt="">
+                        <p>ប្រ៊ីសប៊េន</p>
+                    </div>
+                    <div class="card" onclick="loginBtn()">
+                        <img src="Image/australia-topplace-Sydney.jpg" alt="">
+                        <p>ទីក្រុងស៊ីដនី</p>
+                    </div>
+                </div>
+
+                <div class="partItem">
+                    <div class="card" onclick="loginBtn()">
+                        <img src="Image/australia-topplace-The Indian Pacific.jpg" alt="">
+                        <p>មហាសមុទ្រឥណ្ឌាប៉ាស៊ីហ្វិក</p>
+                    </div>
+                    <div class="card" onclick="loginBtn()">
+                        <img src="Image/australia-topplace-The Kimberley.jpg" alt="">
+                        <p>គីមប៊ឺលី</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="topPlace">
+            <p class="header-Text">រឿងសំខាន់ៗគួរធ្វើនៅអូស្ត្រាលី</p>
+            <div class="containerTopPlace">
+
+                <div class="partItem">
+                    <div class="card" onclick="loginBtn()">
+                        <img src="Image/australia-topplace-Remarkable Rocks.jpg" alt="">
+                        <p>កត់សម្គាល់លើថ្ម</p>
+                    </div>
+                    <div class="card" onclick="loginBtn()">
+                        <img src="Image/australia-topplace-Fill your own seafood basket.jpg" alt="">  
+                        <p>រកអាហារសមុទ្រផ្ទាល់ខ្លួន</p>
+                    </div>
+                </div>
+
+                <div class="partItem">
+                    <div class="card" onclick="loginBtn()">
+                        <img src="Image/australia-topplace-Join a horse race.jpg" alt="">
+                        <p>ចូលរួមការប្រណាំងសេះ</p>
+                    </div>
+                    <div class="card" onclick="loginBtn()">
+                        <img src="Image/australia-topplace-Mornington Peninsula.jpg" alt="">
+                        <p>ម៉ូនីងតុន</p>
+                    </div>
+                </div>
+
+                <div class="partItem">
+                    <div class="card" onclick="loginBtn()">
+                        <img src="Image/australia-topplace-A spiritual journey in the outback.jpg" alt="">
+                        <p>ដំណើរកម្សាន្ត-តំបន់ដាច់ស្រយាល</p>
+                    </div>
+                    <div class="card" onclick="loginBtn()">
+                        <img src="Image/australia-topplace-Raymond Island.jpg" alt="">
+                        <p>កោះរ៉េម៉ុន</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="articles">
+            <p class="headerText">អត្ថបទច្រើនទៀត</p>
+            <div class="item_container">
+                <div class="card" onclick="loginBtn()">
+                    <p class="text1">រឿងដែលត្រូវធ្វើ</p>
+                    <img src="Image/australia-article-image1.jpg" alt="">
+                    <p class="text2">បទពិសោធន៍ផលិតស្រានៅអូស្ត្រាលី</p>
+                </div>
+                <div class="card" onclick="loginBtn()">
+                    <p class="text1">រឿងដែលត្រូវធ្វើ</p>
+                    <img src="Image/australia-article-image2.jpg" alt="">
+                    <p class="text2">ដំណើរកម្សាន្តទាំង៥សម្រាប់អាហារ</p>
+                </div>
+                <div class="card" onclick="loginBtn()">
+                    <p class="text1">រឿងដែលត្រូវធ្វើ</p>
+                    <img src="Image/australia-article-image3.jpg" alt="">
+                    <p class="text2">បញ្ជីមុខម្ហូបសំខាន់ៗរបស់អូស្ត្រាលី</p>
+                </div>
+                <div class="card" onclick="loginBtn()">
+                    <p class="text1">រឿងដែលត្រូវធ្វើ</p>
+                    <img src="Image/australia-article-image4.jpg" alt="">
+                    <p class="text2">បកសំបកអយស្ទ័រស្រស់ៗ</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <ul>
+            <li>ទំនាក់ទំនង
+                <ul>
+                    <li><a href="">០៨១ ២៣៦ ៦៤៤</a></li>
+                    <li><a href="kh-Contact_Us.html">ការរជជែក</a></li>
+                    <li><a href="">ភ្នំពេញ កម្ពុជា</a></li>
+                    <li><a href="">អ៊ីមែល</a></li>
+                    <li><a href="">តេឡេក្រាម</a></li>
+                </ul>
+            </li>
+            <li>ចាប់អារម្មណ៍
+                <ul>
+                    <li><a href="">ដំណើរផ្សងព្រេង</a></li>
+                    <li><a href="">សិល្បៈ វប្បធម៌</a></li>
+                    <li><a href="">ឆ្នេរ, កោះ</a></li>
+                    <li><a href="">វិស្សមកាល</a></li>
+                    <li><a href="">អាហារ</a></li>
+                </ul>
+            </li>
+            <li>គោលដៅ
+                <ul>
+                    <li><a href="kh-Distenation_Asean.html">កញ្ចប់អាស៊ាន</a></li>
+                    <li><a href="kh-Distenation_Euroupe.html">កញ្ចប់​អឺរ៉ុប</a></li>
+                    <li><a href="kh-Distenation_Africa.html">កញ្ចប់អាហ្វ្រិក</a></li>
+                    <li><a href="kh-Distenation_Australia.html">កញ្ចប់​អូស្ត្រាលី</a></li>
+                    <li><a href="kh-Distenation_NorthAfrica.html">កញ្ចប់​ស្វីស</a></li>
+                </ul>
+            </li>
+            <li>តំណភ្ជាប់
+                <ul>
+                    <li><a href="kh-index.html">ទំព័រដើម</a></li>
+                    <li><a href="kh-aboutUs.html">អំពី</a></li>
+                    <li><a href="kh-ourBlog.html">ប្លុក</a></li>
+                    <li><a href="kh-Contact_Us.html">ទំនាក់ទំនង</a></li>
+                    <li><a href="kh-MyContact.html">ទំនាក់ទំនងខ្ញុំ</a></li>
+                </ul>
+            </li>
+        </ul>
+    </footer>
+    
+    <div class="development" id="development">
+        កំពុងស្ថិតក្នុងការអភិវឌ្ឍន៍
+        <button onclick="btn_ok()">យល់ព្រម</button>
+    </div>
+    <script>
+        document.getElementById("development").style.display = `none`;
+
+        function loginBtn(){
+            document.getElementById("development").style.display = `flex`;
+            document.body.style.overflow = `hidden`;
+        }
+        function btn_ok(){
+            document.getElementById("development").style.display = `none`;
+            document.body.style.overflow = `scroll`;
+        }
+    </script>
+</body>
+</html>

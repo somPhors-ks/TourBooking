@@ -1,0 +1,610 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HomePage</title>
+    <link rel="stylesheet" href="kh-indexStyle.css">
+</head>
+<body>
+    <header>
+        <a class="logo" href="#">Logo</a>
+        <input type="checkbox" id="menu">
+        <label for="menu">ម៉ីនុយ</label>
+        <nav class="navbar">
+            <ul>
+                <li><a href="kh-index.html">ទំព័រដើម</a></li>
+                <li>
+                    <a href="#">គោលដៅ</a>
+                    <ul>
+                        <li><a href="kh-Distenation_Euroupe.html"><span class="tap"></span>អឺរ៉ុប</a></li>
+                        <li><a href="kh-Distenation_Australia.html"><span class="tap"></span>អូស្រ្តាលី</a></li>
+                        <li><a href="kh-Distenation_Asean.html"><span class="tap"></span>អាស៊ី</a></li>
+                        <li><a href="kh-Distenation_NorthAfrica.html"><span class="tap"></span>ស្វីស</a></li>
+                        <li><a href="kh-Distenation_Africa.html"><span class="tap"></span>អាហ្រិក</a></li>
+                    </ul>
+                </li>
+                <li id="inPage"><a href="kh-aboutUs.html">អំពី</a></li>
+                <li><a href="kh-ourBlog.html">ប្លុក</a></li>
+                <li><a href="#">ទំនាក់ទំនង</a>
+                    <ul>
+                        <li><a href="kh-Contact_Us.html"><span class="tap"></span>ទំនាក់ទំនងយើង</a></li>
+                        <li><a href="kh-MyContact.html"><span class="tap"></span>ទំនាក់ទំនងខ្ញុំ</a></li>
+                    </ul>
+                </li>
+                <li class="btn"><a href="#">ភាសា</a>
+                    <ul>
+                        <li><a href="kh-index.html"><span class="tap"></span>ខ្មែរ</a></li>
+                        <li><a href="index.html"><span class="tap"></span>អង់គ្លេស</a></li>
+                    </ul>
+                </li>
+                <li class="btn"><button class="btn-login" onclick="loginBtn()">Login</button></li>
+            </ul>
+        </nav>
+
+        <div class="form formHidden" id="form">
+            <form>
+                <label>អុីមែល: </label>
+                <input id="email" type="email" placeholder="អ៊ីមែលរបស់អ្នក..." required>
+    
+                <label>លេខសម្ងាត់: </label>
+                <input id="pass" type="password" placeholder="លេខសម្ងាត់..." required>
+    
+                <button class="btn-login" type="submit" onclick="btnLogin()">Login</button>
+                <p>-------------- or --------------</p>
+    
+                <div class="toOthers">
+                    <button id="facebook">ចូលជាមួយ Facebook</button>
+                    <button id="google">ចូលជាមួយ Google</button>
+                    <button id="apple">ចូលជាមួយ Apple</button>
+                </div>
+                <butaton onclick="closeBtn()" id="close">បិទ</butaton>
+            </form>
+        </div>
+    </header>
+
+    <div class="cover">
+        <div class="container">
+            <p>ធ្វើឱ្យអ្នកធ្វើដំណើរដោយគ្មានបញ្ហាឥឡូវនេះ</p>
+            <div class="search">
+                <div class="searchpart">
+                    <input type="text" placeholder="ស្វែងរក...">
+                    <input type="text" placeholder="ប្រភេទ">
+                </div>
+                <div class="searchpart">
+                    <input type="text" placeholder="ពេញនិយមបំផុត">
+                    <a onclick="developItem()" ><button type="submit" >ស្វែងរក</button></a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="phoneCover">
+        <p id="text-1"><span class="span-color">ស្វែងរក</span> ពិភពលោក</p>
+        <p id="text-2">អ្នកអាចរុករកកន្លែងល្អបំផុតនៅលើពិភពលោក</p>
+    </div>
+    <div class="phoneSeachContainer">
+        <div class="phoneSearch">
+            <input type="text" placeholder="រកដំណើរកម្សាន្តរបស់អ្នក">
+            <button type="button">ស្វែងរក</button>
+        </div>
+    </div>
+
+    <main>
+        <div class="choiceStory">
+            <div class="textHeader">
+                មនុស្សពិត រឿងពិត
+            </div>
+            <div class="textHeader">
+                ការធ្វើដំណើរដ៏សែនល្អ!
+            </div>
+            <div class="box-item">
+                <div class="item" onclick="developItem()">
+                    <div class="image">
+                        <img src="Image/location-18.png" alt="">
+                    </div>
+                    <div class="text-item">
+                        <p class="nametext">មានអារម្មណ៍ដូចអ្នកស្រុក</p>
+                        <p class="text">
+                            តែងតែឯកជន។ មានតែអ្នក និងម្ចាស់ផ្ទះក្នុងស្រុករបស់អ្នកប៉ុណ្ណោះ។ គ្មានមនុស្សចម្លែក គ្មានក្រុមទេ។
+                        </p>
+                    </div>
+                </div>
+                <div class="item" onclick="developItem()">
+                    <div class="image">
+                        <img src="Image/list.png" alt="">
+                    </div>
+                    <div class="text-item">
+                        <p class="nametext">បញ្ជីត្រួតពិនិត្យតិចជាង</p>
+                        <p class="text">
+                            ឱ្យម្ចាស់ផ្ទះក្នុងស្រុក កែសម្រួលបទពិសោធន៍នេះទៅតាមបំណងប្រាថ្នារបស់អ្នកទាំងស្រុង។
+                        </p>
+                    </div>
+                </div>
+                <div class="item" onclick="developItem()">
+                    <div class="image">
+                        <img src="Image/bag.png" alt="">
+                    </div>
+                    <div class="text-item">
+                        <p class="nametext">ធ្វើដំណើរមានអារម្មណ៍ល្អ</p>
+                        <p class="text">
+                            ដំណើរកម្សាន្តរបស់យើងត្រូវបានរចនាឡើងដោយគិតគូរពីមនុស្ស ទីកន្លែង និងភពផែនដី។
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <section class="section">
+            <div class="header-text">
+                <p>កញ្ចប់អន្តរជាតិពេញនិយម</p>
+                <button onclick="developItem()">មើលទាំងអស់២០០+</button>
+            </div>
+        </section>
+        <div class="wrapper">
+            <div class="carousel">
+                <button class="prev slide-btn" onclick="prevSlide()">&#10094</button>
+                <button class="next slide-btn" onclick="nextSlide()">&#10095</button>
+                <div class="card">
+                    <div class="image">
+                        <img src="Image/HomeImageCambodia.jpg" alt="">
+                    </div>
+                    <div class="title">
+                        <p class="name">កម្ពុជា</p>
+                        <div class="ratingStar">
+                            <p>វាយតម្លៃ: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="" width="15px">
+                                <img src="Image/stariconBlue.png" alt="" width="15px">
+                                <img src="Image/stariconBlue.png" alt="" width="15px">
+                                <img src="Image/stariconBlue.png" alt="" width="15px">
+                                <img src="Image/stariconBlack.png" alt="" width="15px">
+                            </div>
+                        </div>
+                        <div class="btn">
+                            <button type="button" onclick="bookNowBtn()">កក់ឥឡូវនេះ</button>
+                            <p>$៧៥/ថ្ងៃ</p>
+                        </div>
+                    </div>
+                </div>
+               
+                <div class="card">
+                    <div class="image">
+                        <img src="Image/HomeImageParis.jpg" alt="">
+                    </div>
+                    <div class="title">
+                        <p class="name">ប៉ារីស</p>
+                        <div class="ratingStar">
+                            <p>វាយតម្លៃ: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="" width="15px">
+                                <img src="Image/stariconBlue.png" alt="" width="15px">
+                                <img src="Image/stariconBlue.png" alt="" width="15px">
+                                <img src="Image/stariconBlue.png" alt="" width="15px">
+                                <img src="Image/stariconBlack.png" alt="" width="15px">
+                            </div>
+                        </div>
+                        <div class="btn">
+                            <button type="button" onclick="bookNowBtn()">កក់ឥឡូវនេះ</button>
+                            <p>$៧៥/ថ្ងៃ</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="image">
+                        <img src="Image/HomeImageNewYork.jpg" alt="">
+                    </div>
+                    <div class="title">
+                        <p class="name">ញូវយ៉ក</p>
+                        <div class="ratingStar">
+                            <p>វាយតម្លៃ: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="" width="15px">
+                                <img src="Image/stariconBlue.png" alt="" width="15px">
+                                <img src="Image/stariconBlue.png" alt="" width="15px">
+                                <img src="Image/stariconBlue.png" alt="" width="15px">
+                                <img src="Image/stariconBlack.png" alt="" width="15px">
+                            </div>
+                        </div>
+                        <div class="btn">
+                            <button type="button" onclick="bookNowBtn()">កក់ឥឡូវនេះ</button>
+                            <p>$៧៥/ថ្ងៃ</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="image">
+                        <img src="Image/HomeImageTurkey.jpg" alt="">
+                    </div>
+                    <div class="title">
+                        <p class="name">តួកគី</p>
+                        <div class="ratingStar">
+                            <p>វាយតម្លៃ: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="" width="15px">
+                                <img src="Image/stariconBlue.png" alt="" width="15px">
+                                <img src="Image/stariconBlue.png" alt="" width="15px">
+                                <img src="Image/stariconBlue.png" alt="" width="15px">
+                                <img src="Image/stariconBlack.png" alt="" width="15px">
+                            </div>
+                        </div>
+                        <div class="btn">
+                            <button type="button" onclick="bookNowBtn()">កក់ឥឡូវនេះ</button>
+                            <p>$៧៥/ថ្ងៃ</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card card-after-last">
+                    <div class="image">
+                        <img src="Image/HomeImageSwitzerland.jpg" alt="">
+                    </div>
+                    <div class="title">
+                        <p class="name">ស្វីស</p>
+                        <div class="ratingStar">
+                            <p>វាយតម្លៃ: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="" width="15px">
+                                <img src="Image/stariconBlue.png" alt="" width="15px">
+                                <img src="Image/stariconBlue.png" alt="" width="15px">
+                                <img src="Image/stariconBlue.png" alt="" width="15px">
+                                <img src="Image/stariconBlack.png" alt="" width="15px">
+                            </div>
+                        </div>
+                        <div class="btn">
+                            <button type="button" onclick="bookNowBtn()">កក់ឥឡូវនេះ</button>
+                            <p>$៧៥/ថ្ងៃ</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card card-last">
+                    <div class="image">
+                        <img src="Image/HomeImageHongKong.jpg" alt="">
+                    </div>
+                    <div class="title">
+                        <p class="name">ហុងកុង</p>
+                        <div class="ratingStar">
+                            <p>វាយតម្លៃ: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="" width="15px">
+                                <img src="Image/stariconBlue.png" alt="" width="15px">
+                                <img src="Image/stariconBlue.png" alt="" width="15px">
+                                <img src="Image/stariconBlue.png" alt="" width="15px">
+                                <img src="Image/stariconBlack.png" alt="" width="15px">
+                            </div>
+                        </div>
+                        <div class="btn">
+                            <button type="button" onclick="bookNowBtn()">កក់ឥឡូវនេះ</button>
+                            <p>$៧៥/ថ្ងៃ</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+        <section class="section">
+            <div class="header-text">
+                <p>តាមរយៈថ្ងៃឈប់សម្រាក</p>
+                <button onclick="developItem()">មើលទាំងអស់២០០+</button>
+            </div>
+        </section>
+
+        <div class="packageContianer">
+            <div class="package">
+                <img src="Image/PackageImage.jpg" alt="">
+                <div class="text">
+                    <p>រកមើលកញ្ចប់តាមរយៈ <span class="span-color">ប្រធានបទថ្ងៃឈប់សម្រាក</span></p>
+                    <button onclick="developItem()">ស្វែងយល់ទាំងអស់</button>
+                </div>
+            </div>
+            <div class="package-Item">
+                <div class="item">
+                    <div class="image" onclick="developItem()">
+                        <img src="Image/HomeImageBeach.jpg" alt="" width="100%">
+                        <p>ឆ្នេរ</p>
+                    </div>
+                    <div class="image" onclick="developItem()">
+                        <img src="Image/HomeImageTemple.jpg" alt="" width="100%">
+                        <p>ប្រាសាទ</p>
+                    </div>
+                </div>
+                <div class="item">
+                    <div class="image" onclick="developItem()">
+                        <img src="Image/HomeImageMountian.jpg" alt="" width="100%">
+                        <p>ភ្នំ</p>
+                    </div>
+                    <div class="image" onclick="developItem()">
+                        <img src="Image/HomeImageAventure.jpg" alt="" width="100%">
+                        <p>ផ្សងព្រេង</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        
+        <section class="section">
+            <div class="header-text">
+                <p>ល្អបំផុតនៅក្នុងប្រទេសកម្ពុជា</p>
+                <button onclick="developItem()">មើលទាំងអស់២០០+</button>
+            </div>
+        </section>
+
+        <div class="wrapper">
+            <div class="carousel">
+                <button class="prev slide-btn" onclick="prevSlide2()">&#10094;</button>
+                <button class="next slide-btn" onclick="nextSlide2()">&#10095;</button>
+
+                <div class="card2">
+                    <div class="image">
+                        <img src="Image/HomeImageKhmerFoods.jpg" alt="">
+                    </div>
+                    <div class="title">
+                        <p class="name">ម្ហូបខ្មែរ</p>
+                        <div class="ratingStar">
+                            <p>វាយតម្លៃ: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="" width="15px">
+                                <img src="Image/stariconBlue.png" alt="" width="15px">
+                                <img src="Image/stariconBlue.png" alt="" width="15px">
+                                <img src="Image/stariconBlue.png" alt="" width="15px">
+                                <img src="Image/stariconBlack.png" alt="" width="15px">
+                            </div>
+                        </div>
+                        <div class="btn">
+                            <button type="button" onclick="bookNowBtn()">កក់ឥឡូវនេះ</button>
+                            <p>$៧៥/ថ្ងៃ</p>
+                        </div>
+                    </div>
+                </div>
+               
+                <div class="card2">
+                    <div class="image">
+                        <img src="Image/HomeImageSeimReap.jpg" alt="">
+                    </div>
+                    <div class="title">
+                        <p class="name">សៀមរាប</p>
+                        <div class="ratingStar">
+                            <p>វាយតម្លៃ: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="" width="15px">
+                                <img src="Image/stariconBlue.png" alt="" width="15px">
+                                <img src="Image/stariconBlue.png" alt="" width="15px">
+                                <img src="Image/stariconBlue.png" alt="" width="15px">
+                                <img src="Image/stariconBlack.png" alt="" width="15px">
+                            </div>
+                        </div>
+                        <div class="btn">
+                            <button type="button" onclick="bookNowBtn()">កក់ឥឡូវនេះ</button>
+                            <p>$៧៥/ថ្ងៃ</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card2">
+                    <div class="image">
+                        <img src="Image/HomeImageKohRong.jpg" alt="">
+                    </div>
+                    <div class="title">
+                        <p class="name">កោះរ៉ុង</p>
+                        <div class="ratingStar">
+                            <p>វាយតម្លៃ: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="" width="15px">
+                                <img src="Image/stariconBlue.png" alt="" width="15px">
+                                <img src="Image/stariconBlue.png" alt="" width="15px">
+                                <img src="Image/stariconBlue.png" alt="" width="15px">
+                                <img src="Image/stariconBlack.png" alt="" width="15px">
+                            </div>
+                        </div>
+                        <div class="btn">
+                            <button type="button" onclick="bookNowBtn()">កក់ឥឡូវនេះ</button>
+                            <p>$៧៥/ថ្ងៃ</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card2">
+                    <div class="image">
+                        <img src="Image/HomeImageMondulkiri.jpg" alt="">
+                    </div>
+                    <div class="title">
+                        <p class="name">មណ្ឌលគីរី</p>
+                        <div class="ratingStar">
+                            <p>វាយតម្លៃ: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="" width="15px">
+                                <img src="Image/stariconBlue.png" alt="" width="15px">
+                                <img src="Image/stariconBlue.png" alt="" width="15px">
+                                <img src="Image/stariconBlue.png" alt="" width="15px">
+                                <img src="Image/stariconBlack.png" alt="" width="15px">
+                            </div>
+                        </div>
+                        <div class="btn">
+                            <button type="button" onclick="bookNowBtn()">កក់ឥឡូវនេះ</button>
+                            <p>$៧៥/ថ្ងៃ</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card2 card-after-last2">
+                    <div class="image">
+                        <img src="Image/HomeImagePhnomPehn.jpg" alt="">
+                    </div>
+                    <div class="title">
+                        <p class="name">ភ្នំពេញ</p>
+                        <div class="ratingStar">
+                            <p>វាយតម្លៃ: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="" width="15px">
+                                <img src="Image/stariconBlue.png" alt="" width="15px">
+                                <img src="Image/stariconBlue.png" alt="" width="15px">
+                                <img src="Image/stariconBlue.png" alt="" width="15px">
+                                <img src="Image/stariconBlack.png" alt="" width="15px">
+                            </div>
+                        </div>
+                        <div class="btn">
+                            <button type="button" onclick="bookNowBtn()">កក់ឥឡូវនេះ</button>
+                            <p>$៧៥/ថ្ងៃ</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card2 card-last2">
+                    <div class="image">
+                        <img src="Image/HomeImagePreah-Sihanouk.jpg" alt="">
+                    </div>
+                    <div class="title">
+                        <p class="name">ព្រះសីហនុ</p>
+                        <div class="ratingStar">
+                            <p>វាយតម្លៃ: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="" width="15px">
+                                <img src="Image/stariconBlue.png" alt="" width="15px">
+                                <img src="Image/stariconBlue.png" alt="" width="15px">
+                                <img src="Image/stariconBlue.png" alt="" width="15px">
+                                <img src="Image/stariconBlack.png" alt="" width="15px">
+                            </div>
+                        </div>
+                        <div class="btn">
+                            <button type="button" onclick="bookNowBtn()">កក់ឥឡូវនេះ</button>
+                            <p>$៧៥/ថ្ងៃ</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <section class="section">
+            <div class="header-text">
+                <p>ការកម្សាន្តបន្ទាប់របស់អ្នក</p>
+                <button onclick="developItem()">មើលទាំងអស់២០០+</button>
+            </div>
+        </section>
+
+        <div class="adverntureContianer">
+            <div class="adverntureItem">
+                <div class="itemContainer">
+                    <div class="item" onclick="developItem()">
+                        <img src="Image/HomeImageBali.jpg" alt="">
+                        <p>បាលី</p>
+                    </div>
+                    <div class="item" onclick="developItem()">
+                        <img src="Image/HomeImageLadakh.jpg" alt="">
+                        <p>ឡាដាក</p>
+                    </div>
+                </div>
+                <div class="itemContainer">
+                    <div class="item" onclick="developItem()">
+                        <img src="Image/HomeImageMAURITIS.jpg" alt="">
+                        <p>ម៉ូរីស</p>
+                    </div>
+                    <div class="item" onclick="developItem()">
+                        <img src="Image/HomeImageVeitNam.jpg" alt="">
+                        <p>វៀតណាម</p>
+                    </div>
+                </div>
+            </div>
+            <div class="adverture">
+                <img src="Image/HomeImageAdventure.jpg" alt="">
+                <div class="text">
+                    <p>ស្វែងយល់ពីកញ្ចប់ដំណើរផ្សងព្រេង</p>
+                    <button onclick="developItem()">ស្វែងយល់ទាំងអស់</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="exploreComback">
+            <p id="p1">មិន​​ល្អមែន​ទេ តើ​អ្នក​កំពុង​រក​មើល​អ្វី?</p>
+            <p id="p2">គ្មានការព្រួយបារម្ភទេ!!</p>
+            <button onclick="developItem()" >ទទួលបានការវិលត្រឡប់មកវិញ ></button>
+        </div>
+    </main>
+
+    <footer>
+        <ul>
+            <li>ទំនាក់ទំនង
+                <ul>
+                    <li><a href="">០៨១ ២៣៦ ៦៤៤</a></li>
+                    <li><a href="kh-Contact_Us.html">ការរជជែក</a></li>
+                    <li><a href="">ភ្នំពេញ កម្ពុជា</a></li>
+                    <li><a href="">អ៊ីមែល</a></li>
+                    <li><a href="">តេឡេក្រាម</a></li>
+                </ul>
+            </li>
+            <li>ចាប់អារម្មណ៍
+                <ul>
+                    <li><a href="">ដំណើរផ្សងព្រេង</a></li>
+                    <li><a href="">សិល្បៈ វប្បធម៌</a></li>
+                    <li><a href="">ឆ្នេរ, កោះ</a></li>
+                    <li><a href="">វិស្សមកាល</a></li>
+                    <li><a href="">អាហារ</a></li>
+                </ul>
+            </li>
+            <li>គោលដៅ
+                <ul>
+                    <li><a href="kh-Distenation_Asean.html">កញ្ចប់អាស៊ាន</a></li>
+                    <li><a href="kh-Distenation_Euroupe.html">កញ្ចប់​អឺរ៉ុប</a></li>
+                    <li><a href="kh-Distenation_Africa.html">កញ្ចប់អាហ្វ្រិក</a></li>
+                    <li><a href="kh-Distenation_Australia.html">កញ្ចប់​អូស្ត្រាលី</a></li>
+                    <li><a href="kh-Distenation_NorthAfrica.html">កញ្ចប់​ស្វីស</a></li>
+                </ul>
+            </li>
+            <li>តំណភ្ជាប់
+                <ul>
+                    <li><a href="kh-index.html">ទំព័រដើម</a></li>
+                    <li><a href="kh-aboutUs.html">អំពី</a></li>
+                    <li><a href="kh-ourBlog.html">ប្លុក</a></li>
+                    <li><a href="kh-Contact_Us.html">ទំនាក់ទំនង</a></li>
+                    <li><a href="kh-MyContact.html">ទំនាក់ទំនងខ្ញុំ</a></li>
+                </ul>
+            </li>
+        </ul>
+    </footer>
+
+    <form class="quoteContainer hidden" id="formInformation">
+        <div class="logo">
+            <p id="logo">LOGO</p>
+            <p>បំពេញព័ត៌មានលម្អិតខាងក្រោម ដើម្បីទទួលបានការកក់ដំណើរកម្សាន្តផ្ទាល់ខ្លួន</p>
+            <hr>
+        </div>
+        <div class="container">
+            <div class="infomation">
+                <label for="">កាលបរិច្ឆេទធ្វើដំណើរ</label>
+                <input type="date" required>
+                <label for="">ព័ត៌មានផ្ទាល់ខ្លួន</label>
+                <input type="text" placeholder="ឈ្មោះ" required>
+                <input type="text" placeholder="នាមត្រកូល" required>
+                <input type="email" placeholder="អ៊ីមែល" required>
+                <input type="phone" placeholder="លេខទូរស័ព្ទ" required>
+            </div>
+            <div class="infomation">
+
+                <label for="">សូមធីកទាំងអស់ដែលអនុវត្ត</label>
+                <div class="check">
+                    <input type="checkbox" name="Travelled" id=""><label for="">ខ្ញុំធ្លាប់ធ្វើដំណើរជាមួយ ពីមុនមក</label>
+                </div>
+                <div class="check">
+                    <input type="checkbox" name="Travelled" id=""><label for="">ខ្ញុំកំពុងធ្វើការជាមួយភ្នាក់ងារទេសចរណ៍</label>
+                </div>
+                <div class="check">
+                    <input type="checkbox" name="Travelled" id=""><label for="">ខ្ញុំជាភ្នាក់ងារទេសចរណ៍</label>
+                </div>
+                <hr>
+                <!-- <div class="check">
+                    <input type="checkbox" name="Travelled" id=""><label for="">Keep me update on the lastest news</label>
+                </div> -->
+                <!-- <div class="check">
+                    <input type="checkbox" name="Travelled" id=""><label for="">Accept our privacy and policy</label>
+                </div> -->
+            </div>
+        </div>
+        <div class="btnsobmit">
+            <button id="formClose" onclick="infoomationCloseBtn()">បិទ</button>
+            <button id="submit">ដាក់ស្នើ</button>
+        </div>
+    </form>
+
+    <div class="inDevelop hidden" id="formdevelop">
+        <p>កំពុងស្ថិតក្នុងការអភិវឌ្ឍន៍</p>
+        <button onclick="btnOk()">យល់ព្រម</button>
+    </div>
+
+    <script src="kh-index.js"></script>
+</body>
+</html>

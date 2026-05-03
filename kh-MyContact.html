@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Me</title>
+    <link rel="stylesheet" href="kh-Mycontact.css">
+</head>
+<body>
+    
+    <header>
+        <a class="logo" href="#">Logo</a>
+        <input type="checkbox" id="menu">
+        <label for="menu">ម៉ីនុយ</label>
+        <nav class="navbar">
+            <ul>
+                <li><a href="kh-index.html">ទំព័រដើម</a></li>
+                <li>
+                    <a href="#">គោលដៅ</a>
+                    <ul>
+                        <li><a href="kh-Distenation_Euroupe.html"><span class="tap"></span>អឺរ៉ុប</a></li>
+                        <li><a href="kh-Distenation_Australia.html"><span class="tap"></span>អូស្រ្តាលី</a></li>
+                        <li><a href="kh-Distenation_Asean.html"><span class="tap"></span>អាស៊ី</a></li>
+                        <li><a href="kh-Distenation_NorthAfrica.html"><span class="tap"></span>ស្វីស</a></li>
+                        <li><a href="kh-Distenation_Africa.html"><span class="tap"></span>អាហ្រិក</a></li>
+                    </ul>
+                </li>
+                <li id="inPage"><a href="kh-aboutUs.html">អំពី</a></li>
+                <li><a href="kh-ourBlog.html">ប្លុក</a></li>
+                <li><a href="#">ទំនាក់ទំនង</a>
+                    <ul>
+                        <li><a href="kh-Contact_Us.html"><span class="tap"></span>ទំនាក់ទំនងយើង</a></li>
+                        <li><a href="kh-MyContact.html"><span class="tap"></span>ទំនាក់ទំនងខ្ញុំ</a></li>
+                    </ul>
+                </li>
+                <li class="btn"><a href="#">ភាសា</a>
+                    <ul>
+                        <li><a href="kh-MyContact.html"><span class="tap"></span>ខ្មែរ</a></li>
+                        <li><a href="MyContact.html"><span class="tap"></span>អង់គ្លេស</a></li>
+                    </ul>
+                </li>
+                <li class="btn"><button class="btn-login" onclick="loginBtn()">Login</button></li>
+            </ul>
+        </nav>
+
+        <div class="form formHidden" id="form">
+            <form>
+                <label>អ៊ីមែល: </label>
+                <input id="email" type="email" placeholder="Enter Your Email..." required>
+    
+                <label>លេខសម្ងាត់: </label>
+                <input id="pass" type="password" placeholder="Enter Your Password..." required>
+    
+                <button class="btn-login" type="submit" onclick="btnLogin()">Login</button>
+                <p>-------------- ឬ --------------</p>
+    
+                <div class="toOthers">
+                    <button id="facebook">ចូលជាមួយ Facebook</button>
+                    <button id="google">ចូលជាមួយ Google</button>
+                    <button id="apple">ចូលជាមួយ Apple</button>
+                </div>
+                <butaton onclick="closeBtn()" id="close">បិទ</butaton>
+            </form>
+        </div>
+    </header>
+
+    <div class="contianer-info">
+        <p class="headerText main-text">ទំនាក់ទំនងរបស់ខ្ញុំ</p>
+        <div class="information">
+            <div class="item-1">
+                <div class="image">
+                    <!-- <img src="/Image/mypic1.jpg" alt=""> -->
+                     <div class="image-bg"></div>
+                </div>
+                <div class="info">
+                    <p class="headerText">ទាក់ទងតាម</p>
+                    <div class="info-item">០៨១ ២៣៦ ៦៤៤</div>
+                    <div class="info-item">ភ្នំពេញ</div>
+                    <div class="info-item">អ៊ីមែល</div>
+                </div>
+            </div>
+
+            <div class="item-2">
+                <div class="name">
+                    <p class="headerText">យ៉ន សម្ផស្ស</p>
+                    <div class="text-animation">
+                        I Am -<span class="animation"></span>
+                    </div>
+                    <p align="justify">
+                        <span style="margin-left: 40px;"></span>
+                       ខ្ញុំជានិស្សិតផ្នែក គ្រប់គ្រងប្រព័ន្ធព័ត៌មានវិទ្យា ដែលចូលចិត្តការសរសេរកម្មវិធី ចូលចិត្តសរសេរកូដ ការបង្កើតកម្មវិធីថ្មីៗ និងរៀនពីរបៀបដែលបច្ចេកវិទ្យាអាចដោះស្រាយបញ្ហា
+                    </p>
+                </div>
+                <div class="add">
+                    <p class="headerText">ព័ត៌មាន</p>
+                    <div class="info-item">
+                        <p class="">អាសយដ្ឋាន:</p>
+                        <p class="">ភ្នំពេញ</p>
+                    </div>
+                    <div class="info-item">
+                        <p class="">ទីក្រុង: </p>
+                        <p class="">ភ្នំពេញ</p>
+                    </div>
+                    <div class="info-item">
+                        <p class="">ប្រទេស: </p>
+                        <p class="">កម្ពុជា</p>
+                    </div>
+                    <div class="info-item">
+                        <p class="">ស្រុកកំណើត: </p>
+                        <p class="">តាកែវ</p>
+                    </div>
+                    <div class="info-item">
+                        <p class="">ការងារ: </p>
+                        <p class="">សិស្ស</p>
+                    </div>
+                    <div class="info-item">
+                        <p class="">ទូរស័ព្ទ: </p>
+                        <p class="">០៨១ ២៣៦ ៦៤៤</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="item-3">
+                <div class="form-info">
+                    <p class="headerText">ធ្វើការផ្ញើសារ</p>
+                    <form action="">
+                        <label for="">ឈ្មោះរបស់អ្នក: </label>
+                        <input type="text" placeholder="ឈ្មោះរបស់អ្នក">
+
+                        <label for="">អ៊ីមែលរបស់អ្នក: </label>
+                        <input type="text" placeholder="អ៊ីមែលរបស់អ្នក">
+
+                        <label for="">សារ: </label>
+                        <textarea name="" id="" rows="3" placeholder="សំណួរ, សួឹស្ដី..."></textarea>
+                        <button type="submit" class="btn-message">ផ្ញើសារ</button>
+                    </form>
+                </div>
+                <div class="social">
+                    <p class="headerText">ព័ត៌មានបន្ថែម</p>
+                    <div class="social-item">
+                        <a href="https://web.facebook.com/yorn.somphors.479775" target="_blank"><div class="item">ហ្វេសប៊ុក</div></a>
+                        <a href="https://www.tiktok.com/@somphors940" target="_blank"><div class="item">តិកតុក</div></a>
+                        <a href="https://www.instagram.com/phors_akaza/?hl=en" target="_blank"><div class="item">អ៊ីនស្តាក្រាម</div></a>
+                        <a href="https://t.me/phoors" target="_blank"><div class="item">តេឡេក្រាម</div></a>
+                        <a href=""><div class="item">អ៊ីមែល</div></a>
+                        <a href=""><div class="item">ធ្វីតធ័រ</div></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <footer>
+        <ul>
+            <li>ទំនាក់ទំនង
+                <ul>
+                    <li><a href="">០៨១ ២៣៦ ៦៤៤</a></li>
+                    <li><a href="kh-Contact_Us.html">ការរជជែក</a></li>
+                    <li><a href="">ភ្នំពេញ កម្ពុជា</a></li>
+                    <li><a href="">អ៊ីមែល</a></li>
+                    <li><a href="">តេឡេក្រាម</a></li>
+                </ul>
+            </li>
+            <li>ចាប់អារម្មណ៍
+                <ul>
+                    <li><a href="">ដំណើរផ្សងព្រេង</a></li>
+                    <li><a href="">សិល្បៈ វប្បធម៌</a></li>
+                    <li><a href="">ឆ្នេរ, កោះ</a></li>
+                    <li><a href="">វិស្សមកាល</a></li>
+                    <li><a href="">អាហារ</a></li>
+                </ul>
+            </li>
+            <li>គោលដៅ
+                <ul>
+                    <li><a href="kh-Distenation_Asean.html">កញ្ចប់អាស៊ាន</a></li>
+                    <li><a href="kh-Distenation_Euroupe.html">កញ្ចប់​អឺរ៉ុប</a></li>
+                    <li><a href="kh-Distenation_Africa.html">កញ្ចប់អាហ្វ្រិក</a></li>
+                    <li><a href="kh-Distenation_Australia.html">កញ្ចប់​អូស្ត្រាលី</a></li>
+                    <li><a href="kh-Distenation_NorthAfrica.html">កញ្ចប់​ស្វីស</a></li>
+                </ul>
+            </li>
+            <li>តំណភ្ជាប់
+                <ul>
+                    <li><a href="kh-index.html">ទំព័រដើម</a></li>
+                    <li><a href="kh-aboutUs.html">អំពី</a></li>
+                    <li><a href="kh-ourBlog.html">ប្លុក</a></li>
+                    <li><a href="kh-Contact_Us.html">ទំនាក់ទំនង</a></li>
+                    <li><a href="kh-MyContact.html">ទំនាក់ទំនងខ្ញុំ</a></li>
+                </ul>
+            </li>
+        </ul>
+    </footer>
+
+    <marquee behavior="" direction="" class="marquee">
+        បង្កើតឡើងដោយនិស្សិត យ៉ន សម្ផស្ស / ជំនាញ៖ គ្រប់គ្រងប្រព័ន្ធព័ត៌មានវិទ្យា / វិទ្យាស្ថាន ស៊ីតិក / ឆ្នាំទី១ ឆមាសទី២ / មុខវិជ្ជា៖ ការអភិវឌ្ឍន៍គេហទំព័រ ១ / បង្រៀនដោយគ្រូ រី វិសាន / គម្រោង៖ គេហទំព័រកក់ដំណើរកម្សាន្ត។
+
+    <script>
+        // Form Login
+        const form = document.getElementById("form");
+        const email = document.getElementById("email");
+        const pass = document.getElementById("form");
+        function loginBtn(){
+            form.classList.add("showForm");
+        }
+        function closeBtn(){
+            form.classList.remove("showForm");
+        }
+
+        //Information Form
+        function bookNowBtn(){
+            document.getElementById("formInformation").classList.remove("hidden");
+            document.body.style.overflowY = `hidden`;
+        }
+        function infoomationCloseBtn(){
+            document.getElementById("formInformation").classList.add("hidden");
+            document.body.style.overflowY = `scroll`;
+        }
+
+        //development
+
+        function developItem(){
+            document.getElementById("formdevelop").classList.remove("hidden")
+            document.body.style.overflowY = `hidden`;
+        }
+        function btnOk(){
+            document.getElementById("formdevelop").classList.add("hidden")
+            document.body.style.overflowY = `scroll`;
+        }
+    </script>
+</body>
+</html>

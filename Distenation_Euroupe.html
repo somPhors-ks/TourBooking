@@ -1,0 +1,2422 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Distenation_Euroupe</title>
+    <link rel="stylesheet" href="Distenation_Style.css">
+</head>
+<body>
+    
+    <header>
+        <a class="logo" href="#">Logo</a>
+        <input type="checkbox" id="menu">
+        <label for="menu">Menu</label>
+        <nav class="navbar">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li>
+                    <a href="#">Destination</a>
+                    <ul>
+                        <li><a href="Distenation_Euroupe.html"><span class="tap"></span> Europe</a></li>
+                        <li><a href="Distenation_Australia.html"><span class="tap"></span> Australia</a></li>
+                        <li><a href="Distenation_Asean.html"><span class="tap"></span> Asia</a></li>
+                        <li><a href="Distenation_NorthAfrica.html"><span class="tap"></span>Switzerland</a></li>
+                        <li><a href="Distenation_Africa.html"><span class="tap"></span>Africa</a></li>
+                    </ul>
+                </li>
+                <li><a href="aboutUs.html">About</a></li>
+                <li><a href="ourBlog.html">Blog</a></li>
+                <li><a href="#">Contact</a>
+                    <ul>
+                        <li><a href="Contact_Us.html"><span class="tap"></span> Contact Us</a></li>
+                        <li><a href="MyContact.html"><span class="tap"></span> Contact Me</a></li>
+                    </ul>
+                </li>
+                <li class="btn"><a href="#">Language</a>
+                    <ul>
+                        <li><a href="kh-Distenation_Euroupe.html"><span class="tap"></span> Khmer</a></li>
+                        <li><a href="Distenation_Euroupe.html"><span class="tap"></span> English</a></li>
+                    </ul>
+                </li>
+                <li class="btn"><button class="btn-login" onclick="loginBtn()">Login</button></li>
+            </ul>
+        </nav>
+
+        <div class="form formHidden" id="form">
+            <p>Login</p>
+            <form>
+                <label>Email: </label>
+                <input id="email" type="email" placeholder="Enter Your Email..." required>
+    
+                <label>Password: </label>
+                <input id="pass" type="password" placeholder="Enter Your Password..." required>
+    
+                <button class="btn-login" type="submit" onclick="btnLogin()">Login</button>
+                <p>-------------- or --------------</p>
+    
+                <div class="toOthers">
+                    <button id="facebook">Login With Facebook</button>
+                    <button id="google">Login With Google</button>
+                    <button id="apple">Login With Apple</button>
+                </div>
+                <butaton onclick="closeBtn()" id="close">Close</butaton>
+            </form>
+        </div>
+    </header>
+
+    <div class="coverPage">
+        <div class="container">
+            <p>We're Here to Take You</p>
+            <p id="text2">To The place You Will Love</p>
+        </div>
+    </div>
+
+    <style>
+        .coverPage{
+            position: relative;
+            background-image: url(Image/eoupe-cover.jpg);
+            background-position: center;
+            background-repeat: no-repeat;
+            background-size: cover;
+            width: 100%;
+            height: 500px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            animation-name: fade;
+            animation-duration: 2s;
+        }
+        @media(max-width:900px){
+            .coverPage{
+                height: 400px;
+            }
+        }
+        @media(max-width:700px){
+            .coverPage{
+                height: 350px;
+            }
+            .coverPage .container p{
+                font-size: 45px;
+            }
+            .coverPage .container #text2{
+                font-size: 24px;
+            }
+        }
+        @media(max-width:500px){
+            .coverPage{
+                height: 200px;
+            }
+            .coverPage .container p{
+                font-size: 30px;
+            }
+            .coverPage .container #text2{
+                font-size: 16px;
+                margin-top: -10px;
+            }
+        }
+    </style>
+
+    <div class="coutryName">
+        <ul>
+            <li><a href="#tojapan">Russia</a></li>
+            <li><a href="#tonepal">Germany</a></li>
+            <li><a href="#tochina">Italy</a></li>
+            <li><a href="#toturkey">Spain</a></li>
+            <li><button>See More></button></li>
+        </ul>
+    </div>
+
+    <section class="mainCountry">
+        <div class="headertext">
+            <p id="tojapan" class="Text">Explore in Russia</p>
+        </div>
+        <div class="container">
+            <div class="choice">
+                <ul>
+                    <li><button id="btn_Choice_All" onclick="btn_Choice_All()">Popular</button></li>
+                    <li><button id="btn_Choice_Islands" onclick="btn_Choice_Islands()">Islands</button></li>
+                    <li><button id="btn_Choice_Mountains" onclick="btn_Choice_Mountains()">Mountains</button></li>
+                    <li><button id="btn_Choice_Temple" onclick="btn_Choice_Temple()">Temple</button></li>
+                </ul>
+            </div>
+            <div class="item choiceItem" id="choiceItemAll">
+                <button class="prev slide-btn" onclick="prevSlide()">&#10094</button>
+                <button class="next slide-btn" onclick="nextSlide()">&#10095</button>
+                <div class="card">
+                    <div class="image">
+                        <img src="Image/russia-popular-KARELIA.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">KARELIA</p>
+                        <div class="rating">
+                            <p>Rating Star: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">booknow</button>
+                            <p>$75 Per Person.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="image">
+                        <img src="Image/russia-popular-KAZAN.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">KAZAN</p>
+                        <div class="rating">
+                            <p>Rating Star: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">booknow</button>
+                            <p>$75 Per Person.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="image">
+                        <img src="Image/russia-popular-LAKE BAIKAL.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">LAKE BAIKAL</p>
+                        <div class="rating">
+                            <p>Rating Star: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">booknow</button>
+                            <p>$75 Per Person.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="image">
+                        <img src="Image/russia-popular-SOCHI.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">SOCHI</p>
+                        <div class="rating">
+                            <p>Rating Star: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">booknow</button>
+                            <p>$75 Per Person.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="image">
+                        <img src="Image/russia-popular-SOLOVKI.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">SOLOVKI</p>
+                        <div class="rating">
+                            <p>Rating Star: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">booknow</button>
+                            <p>$75 Per Person.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="image">
+                        <img src="Image/russia-popular-TRANS-SIBERIAN RAILWAY.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">SIBERIAN RAILWAY</p>
+                        <div class="rating">
+                            <p>Rating Star: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">booknow</button>
+                            <p>$75 Per Person.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="item choiceItem2" id="choiceItemIsland">
+                <button class="prev slide-btn" onclick="prevSlide2()">&#10094</button>
+                <button class="next slide-btn" onclick="nextSlide2()">&#10095</button>
+                <div class="card2">
+                    <div class="image">
+                        <img src="Image/russia-island-Big Diomede island.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Big Diomede island</p>
+                        <div class="rating">
+                            <p>Rating Star: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">booknow</button>
+                            <p>$75 Per Person.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card2">
+                    <div class="image">
+                        <img src="Image/russia-island-Franz Joseph Land.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Franz Joseph Land</p>
+                        <div class="rating">
+                            <p>Rating Star: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">booknow</button>
+                            <p>$75 Per Person.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card2">
+                    <div class="image">
+                        <img src="Image/russia-island-Kizhi island.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Kizhi island</p>
+                        <div class="rating">
+                            <p>Rating Star: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">booknow</button>
+                            <p>$75 Per Person.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card2">
+                    <div class="image">
+                        <img src="Image/russia-island-Moneron island.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Moneron island</p>
+                        <div class="rating">
+                            <p>Rating Star: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">booknow</button>
+                            <p>$75 Per Person.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card2">
+                    <div class="image">
+                        <img src="Image/russia-island-The Solovetsky islands.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">The Solovetsky islands</p>
+                        <div class="rating">
+                            <p>Rating Star: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">booknow</button>
+                            <p>$75 Per Person.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card2">
+                    <div class="image">
+                        <img src="Image/russia-island-Wrangel island.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Wrangel island</p>
+                        <div class="rating">
+                            <p>Rating Star: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">booknow</button>
+                            <p>$75 Per Person.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="item choiceItem3" id="choiceItemMount">
+                <button class="prev slide-btn" onclick="prevSlide3()">&#10094</button>
+                <button class="next slide-btn" onclick="nextSlide3()">&#10095</button>
+                <div class="card3">
+                    <div class="image">
+                        <img src="Image/russia-mount-Bolshoi Tkhach.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Bolshoi Tkhach</p>
+                        <div class="rating">
+                            <p>Rating Star: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">booknow</button>
+                            <p>$75 Per Person.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card3">
+                    <div class="image">
+                        <img src="Image/russia-mount-Narodnaya.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Narodnaya</p>
+                        <div class="rating">
+                            <p>Rating Star: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">booknow</button>
+                            <p>$75 Per Person.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card3">
+                    <div class="image">
+                        <img src="Image/russia-mount-Munku-Sardyk.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Munku-Sardyk</p>
+                        <div class="rating">
+                            <p>Rating Star: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">booknow</button>
+                            <p>$75 Per Person.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card3">
+                    <div class="image">
+                        <img src="Image/russia-mount-Kyzyl-Taiga.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Kyzyl-Taiga</p>
+                        <div class="rating">
+                            <p>Rating Star: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">booknow</button>
+                            <p>$75 Per Person.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card3">
+                    <div class="image">
+                        <img src="Image/russia-mount-Klyuchevskaya Sopka.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Klyuchevskaya Sopka</p>
+                        <div class="rating">
+                            <p>Rating Star: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">booknow</button>
+                            <p>$75 Per Person.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card3">
+                    <div class="image">
+                        <img src="Image/russia-mount-Dykhtau.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Dykhtau</p>
+                        <div class="rating">
+                            <p>Rating Star: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">booknow</button>
+                            <p>$75 Per Person.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="item choiceItem4" id="choiceItemTemple">
+                <button class="prev slide-btn" onclick="prevSlide4()">&#10094</button>
+                <button class="next slide-btn" onclick="nextSlide4()">&#10095</button>
+                <div class="card4">
+                    <div class="image">
+                        <img src="Image/russia-temple-Golden Ring.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Golden Ring Temple</p>
+                        <div class="rating">
+                            <p>Rating Star: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">booknow</button>
+                            <p>$75 Per Person.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card4">
+                    <div class="image">
+                        <img src="Image/russia-temple-Health and Beauty Tourism.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Health and Beauty Tourism</p>
+                        <div class="rating">
+                            <p>Rating Star: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">booknow</button>
+                            <p>$75 Per Person.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card4">
+                    <div class="image">
+                        <img src="Image/russia-temple-Hero Cities of Russia.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Hero Cities of Russia</p>
+                        <div class="rating">
+                            <p>Rating Star: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">booknow</button>
+                            <p>$75 Per Person.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card4">
+                    <div class="image">
+                        <img src="Image/russia-temple-Monasteries in the History of Russia.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Monasteries in the History</p>
+                        <div class="rating">
+                            <p>Rating Star: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">booknow</button>
+                            <p>$75 Per Person.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card4">
+                    <div class="image">
+                        <img src="Image/russia-temple-Religious Tourism, Russia.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Religious Tourism</p>
+                        <div class="rating">
+                            <p>Rating Star: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">booknow</button>
+                            <p>$75 Per Person.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card4">
+                    <div class="image">
+                        <img src="Image/russia-temple-The Path of the Great Battles.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">The Path of the Great Battles</p>
+                        <div class="rating">
+                            <p>Rating Star: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">booknow</button>
+                            <p>$75 Per Person.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="mainCountry">
+        <div class="headertext">
+            <p id="tonepal" class="Text">Explore in Germany</p>
+        </div>
+        <div class="container2">
+            <div class="choice">
+                <ul>
+                    <li><button id="btn_Choice_All2" onclick="btn_Choice_All2()">Popular</button></li>
+                    <li><button id="btn_Choice_Mountains2" onclick="btn_Choice_Mountains2()">Mountains</button></li>
+                    <li><button id="btn_Choice_Temple2" onclick="btn_Choice_Temple2()">Temple</button></li>
+                </ul>
+            </div>
+            <div class="item choiceItemsec2" id="choiceItemAll2">
+                <button class="prev slide-btn" onclick="prevSlidesec2()">&#10094;</button>
+                <button class="next slide-btn" onclick="nextSlidesec2()">&#10095;</button>
+                <div class="card">
+                    <div class="image">
+                        <img src="Image/gemany-popular-Bavarian Forest National Park.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Bavarian Forest National Park</p>
+                        <div class="rating">
+                            <p>Rating Star: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">booknow</button>
+                            <p>$75 Per Person.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="image">
+                        <img src="Image/gemany-popular-Lake Königssee.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Lake Königssee</p>
+                        <div class="rating">
+                            <p>Rating Star: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">booknow</button>
+                            <p>$75 Per Person.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="image">
+                        <img src="Image/gemany-popular-Neuschwanstein Castle.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Neuschwanstein Castle</p>
+                        <div class="rating">
+                            <p>Rating Star: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">booknow</button>
+                            <p>$75 Per Person.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="image">
+                        <img src="Image/gemany-popular-Regensburg, Eastern Bavaria.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Regensburg</p>
+                        <div class="rating">
+                            <p>Rating Star: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">booknow</button>
+                            <p>$75 Per Person.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="image">
+                        <img src="Image/gemany-popular-Rothenburg ob der Tauber.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Rothenburg ob der Tauber</p>
+                        <div class="rating">
+                            <p>Rating Star: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">booknow</button>
+                            <p>$75 Per Person.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="image">
+                        <img src="Image/gemany-popular-The Black Forest.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">The Black Forest</p>
+                        <div class="rating">
+                            <p>Rating Star: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">booknow</button>
+                            <p>$75 Per Person.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="item choiceItem3sec2" id="choiceItemMount2">
+                <button class="prev slide-btn" onclick="prevSlide3sec2()">&#10094;</button>
+                <button class="next slide-btn" onclick="nextSlide3sec2()">&#10095;</button>
+                <div class="card3">
+                    <div class="image">
+                        <img src="Image/gemany-mount-Bavarian Alps.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Bavarian Alps</p>
+                        <div class="rating">
+                            <p>Rating Star: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">booknow</button>
+                            <p>$75 Per Person.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card3">
+                    <div class="image">
+                        <img src="Image/gemany-mount-Berchtesgaden Alps.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Berchtesgaden Alps</p>
+                        <div class="rating">
+                            <p>Rating Star: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">booknow</button>
+                            <p>$75 Per Person.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card3">
+                    <div class="image">
+                        <img src="Image/gemany-mount-Harz Mountains.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Harz Mountains</p>
+                        <div class="rating">
+                            <p>Rating Star: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">booknow</button>
+                            <p>$75 Per Person.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card3">
+                    <div class="image">
+                        <img src="Image/gemany-mount-Ore Mountains.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Ore Mountains</p>
+                        <div class="rating">
+                            <p>Rating Star: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">booknow</button>
+                            <p>$75 Per Person.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card3">
+                    <div class="image">
+                        <img src="Image/gemany-mount-Wetterstein Mountains.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Wetterstein Mountains</p>
+                        <div class="rating">
+                            <p>Rating Star: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">booknow</button>
+                            <p>$75 Per Person.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card3">
+                    <div class="image">
+                        <img src="Image/gemany-mount-Zugspitze.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Zugspitze</p>
+                        <div class="rating">
+                            <p>Rating Star: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">booknow</button>
+                            <p>$75 Per Person.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="item choiceItem4sec2" id="choiceItemTemple2">
+                <button class="prev slide-btn" onclick="prevSlide4sec2()">&#10094;</button>
+                <button class="next slide-btn" onclick="nextSlide4sec2()">&#10095;</button>
+                <div class="card4">
+                    <div class="image">
+                        <img src="Image/gemany-temple-Carolingian Westwork.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Carolingian Westwork</p>
+                        <div class="rating">
+                            <p>Rating Star: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">booknow</button>
+                            <p>$75 Per Person.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card4">
+                    <div class="image">
+                        <img src="Image/gemany-temple-Das Heiligtum.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Das Heiligtum</p>
+                        <div class="rating">
+                            <p>Rating Star: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">booknow</button>
+                            <p>$75 Per Person.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card4">
+                    <div class="image">
+                        <img src="Image/gemany-temple-Der Tempel.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Der Tempel</p>
+                        <div class="rating">
+                            <p>Rating Star: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">booknow</button>
+                            <p>$75 Per Person.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card4">
+                    <div class="image">
+                        <img src="Image/gemany-temple-Die Synagoge.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Die Synagoge</p>
+                        <div class="rating">
+                            <p>Rating Star: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">booknow</button>
+                            <p>$75 Per Person.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card4">
+                    <div class="image">
+                        <img src="Image/gemany-temple-Sri Hindu Mandir.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Sri Hindu Mandir</p>
+                        <div class="rating">
+                            <p>Rating Star: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">booknow</button>
+                            <p>$75 Per Person.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card4">
+                    <div class="image">
+                        <img src="Image/gemany-temple-Walhalla.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Walhalla Temple</p>
+                        <div class="rating">
+                            <p>Rating Star: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">booknow</button>
+                            <p>$75 Per Person.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>  
+    </section>
+
+    <section class="mainCountry">
+        <div class="headertext">
+            <p id="tochina" class="Text">Explore in Italy</p>
+        </div>
+        <div class="container3">
+            <div class="choice">
+                <ul>
+                    <li><button id="btn_Choice_AllChina" onclick="btn_Choice_AllChina()">Popular</button></li>
+                    <li><button id="btn_Choice_IslandsChina" onclick="btn_Choice_IslandsChina()">Islands</button></li>
+                    <li><button id="btn_Choice_MountainsChina" onclick="btn_Choice_MountainsChina()">Mountains</button></li>
+                    <li><button id="btn_Choice_TempleChina" onclick="btn_Choice_TempleChina()">Temple</button></li>
+                </ul>
+            </div>
+            <div class="item" id="choiceItemAllsec3">
+                <button class="prev slide-btn" onclick=" prevSlide1_sec3()">&#10094</button>
+                <button class="next slide-btn" onclick="nextSlide1_sec3()">&#10095</button>
+                <div class="card-sec">
+                    <div class="image">
+                        <img src="Image/italy-popular-Amalfi Coast.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Amalfi Coast</p>
+                        <div class="rating">
+                            <p>Rating Star: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">booknow</button>
+                            <p>$75 Per Person.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-sec">
+                    <div class="image">
+                        <img src="Image/italy-popular-Florence.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Florence</p>
+                        <div class="rating">
+                            <p>Rating Star: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">booknow</button>
+                            <p>$75 Per Person.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-sec">
+                    <div class="image">
+                        <img src="Image/italy-popular-Lake Como.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Lake Como</p>
+                        <div class="rating">
+                            <p>Rating Star: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">booknow</button>
+                            <p>$75 Per Person.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-sec">
+                    <div class="image">
+                        <img src="Image/italy-popular-Milan.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Milan</p>
+                        <div class="rating">
+                            <p>Rating Star: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">booknow</button>
+                            <p>$75 Per Person.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-sec">
+                    <div class="image">
+                        <img src="Image/italy-popular-Rome.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Rome</p>
+                        <div class="rating">
+                            <p>Rating Star: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">booknow</button>
+                            <p>$75 Per Person.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-sec">
+                    <div class="image">
+                        <img src="Image/italy-popular-Venice.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Venice</p>
+                        <div class="rating">
+                            <p>Rating Star: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">booknow</button>
+                            <p>$75 Per Person.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="item" id="choiceItemIslandsec3">
+                <button class="prev slide-btn" onclick="prevSlide2_sec3()">&#10094</button>
+                <button class="next slide-btn" onclick="nextSlide2_sec3()">&#10095</button>
+                <div class="card-sec2">
+                    <div class="image">
+                        <img src="Image/italy-island-Capri.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Capri</p>
+                        <div class="rating">
+                            <p>Rating Star: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">booknow</button>
+                            <p>$75 Per Person.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-sec2">
+                    <div class="image">
+                        <img src="Image/italy-island-Elba.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Elba</p>
+                        <div class="rating">
+                            <p>Rating Star: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">booknow</button>
+                            <p>$75 Per Person.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-sec2">
+                    <div class="image">
+                        <img src="Image/italy-island-Giglio.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Giglio</p>
+                        <div class="rating">
+                            <p>Rating Star: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">booknow</button>
+                            <p>$75 Per Person.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-sec2">
+                    <div class="image">
+                        <img src="Image/italy-island-Levanzo.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Levanzo</p>
+                        <div class="rating">
+                            <p>Rating Star: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">booknow</button>
+                            <p>$75 Per Person.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-sec2">
+                    <div class="image">
+                        <img src="Image/italy-island-Ortigia.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Ortigia</p>
+                        <div class="rating">
+                            <p>Rating Star: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">booknow</button>
+                            <p>$75 Per Person.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-sec2">
+                    <div class="image">
+                        <img src="Image/italy-island-Ponza.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Ponza</p>
+                        <div class="rating">
+                            <p>Rating Star: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">booknow</button>
+                            <p>$75 Per Person.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="item" id="choiceItemMountsec3">
+                <button class="prev slide-btn" onclick="prevSlide3_sec3()">&#10094</button>
+                <button class="next slide-btn" onclick="nextSlide3_sec3()">&#10095</button>
+                <div class="card-sec3">
+                    <div class="image">
+                        <img src="Image/italy-mount-Bessanèse.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Bessanèse Mountain</p>
+                        <div class="rating">
+                            <p>Rating Star: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">booknow</button>
+                            <p>$75 Per Person.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-sec3">
+                    <div class="image">
+                        <img src="Image/italy-mount-Breithorn.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Breithorn</p>
+                        <div class="rating">
+                            <p>Rating Star: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">booknow</button>
+                            <p>$75 Per Person.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-sec3">
+                    <div class="image">
+                        <img src="Image/italy-mount-Grandes Jorasses.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Grandes Jorasses</p>
+                        <div class="rating">
+                            <p>Rating Star: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">booknow</button>
+                            <p>$75 Per Person.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-sec3">
+                    <div class="image">
+                        <img src="Image/italy-mount-La Spedla.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">La Spedla</p>
+                        <div class="rating">
+                            <p>Rating Star: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">booknow</button>
+                            <p>$75 Per Person.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-sec3">
+                    <div class="image">
+                        <img src="Image/italy-mount-Mont Blanc.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Mont Blanc Mountain</p>
+                        <div class="rating">
+                            <p>Rating Star: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">booknow</button>
+                            <p>$75 Per Person.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-sec3">
+                    <div class="image">
+                        <img src="Image/italy-mount-Grenzgipfel.avif" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Grenzgipfel</p>
+                        <div class="rating">
+                            <p>Rating Star: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">booknow</button>
+                            <p>$75 Per Person.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="item" id="choiceItemTemplesec3">
+                <button class="prev slide-btn" onclick="prevSlide4_sec3()">&#10094;</button>
+                <button class="next slide-btn" onclick="nextSlide4_sec3()">&#10095;</button>
+                <div class="card-sec4">
+                    <div class="image">
+                        <img src="Image/italy-temple-Temple of Bellona, Ostia.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Temple of Bellona, Ostia</p>
+                        <div class="rating">
+                            <p>Rating Star: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">booknow</button>
+                            <p>$75 Per Person.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-sec4">
+                    <div class="image">
+                        <img src="Image/italy-temple-Temple of Clitumnus.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Temple of Clitumnus</p>
+                        <div class="rating">
+                            <p>Rating Star: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">booknow</button>
+                            <p>$75 Per Person.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-sec4">
+                    <div class="image">
+                        <img src="Image/italy-temple-Temple of Divus Augustus, Nola.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Temple of Divus Augustus, Nola</p>
+                        <div class="rating">
+                            <p>Rating Star: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">booknow</button>
+                            <p>$75 Per Person.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-sec4">
+                    <div class="image">
+                        <img src="Image/italy-temple-Temple of Pompeii.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Temple of Pompeii</p>
+                        <div class="rating">
+                            <p>Rating Star: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">booknow</button>
+                            <p>$75 Per Person.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-sec4">
+                    <div class="image">
+                        <img src="Image/italy-temple-Temple of Minerva, Assisi.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">emple of Minerva, Assisi</p>
+                        <div class="rating">
+                            <p>Rating Star: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">booknow</button>
+                            <p>$75 Per Person.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-sec4">
+                    <div class="image">
+                        <img src="Image/italy-temple-Temple of Vesta, Tivoli.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Temple of Vesta, Tivoli</p>
+                        <div class="rating">
+                            <p>Rating Star: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">booknow</button>
+                            <p>$75 Per Person.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="mainCountry">
+        <div class="headertext">
+            <p id="toturkey" class="Text">Explore in Spain</p>
+        </div>
+        <div class="container4">
+            <div class="choice">
+                <ul>
+                    <li><button id="btn_Choice_AllTurkey" onclick="btn_Choice_AllTurkey()">Popular</button></li>
+                    <li><button id="btn_Choice_IslandsTurkey" onclick="btn_Choice_IslandsTurkey()">Islands</button></li>
+                    <li><button id="btn_Choice_MountainsTurkey" onclick="btn_Choice_MountainsTurkey()">Mountains</button></li>
+                    <li><button id="btn_Choice_TempleTurkey" onclick="btn_Choice_TempleTurkey()">Temple</button></li>
+                </ul>
+            </div>
+            <div class="item" id="choiceItemAllsec4turkey">
+                <button class="prev slide-btn" onclick=" prevSlide1_sec4Turkey()">&#10094</button>
+                <button class="next slide-btn" onclick="nextSlide1_sec4Turkey()">&#10095</button>
+                <div class="card-sec">
+                    <div class="image">
+                        <img src="Image/spain-popular-Barcelona.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Barcelona</p>
+                        <div class="rating">
+                            <p>Rating Star: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">booknow</button>
+                            <p>$75 Per Person.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-sec">
+                    <div class="image">
+                        <img src="Image/spain-popular-Bilbao.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Bilbao</p>
+                        <div class="rating">
+                            <p>Rating Star: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">booknow</button>
+                            <p>$75 Per Person.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-sec">
+                    <div class="image">
+                        <img src="Image/spain-popular-Granada.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Granada</p>
+                        <div class="rating">
+                            <p>Rating Star: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">booknow</button>
+                            <p>$75 Per Person.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-sec">
+                    <div class="image">
+                        <img src="Image/spain-popular-Madrid.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Madrid</p>
+                        <div class="rating">
+                            <p>Rating Star: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">booknow</button>
+                            <p>$75 Per Person.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-sec">
+                    <div class="image">
+                        <img src="Image/spain-popular-San Sebasatian.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">San Sebasatian</p>
+                        <div class="rating">
+                            <p>Rating Star: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">booknow</button>
+                            <p>$75 Per Person.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-sec">
+                    <div class="image">
+                        <img src="Image/spain-popular-Seville.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Seville</p>
+                        <div class="rating">
+                            <p>Rating Star: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">booknow</button>
+                            <p>$75 Per Person.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="item" id="choiceItemPopularsec4turkey">
+                <button class="prev slide-btn" onclick="nextSlide2_sec4Turkey()">&#10094</button>
+                <button class="next slide-btn" onclick="prevSlide2_sec4Turkey()">&#10095</button>
+                <div class="card-sec2">
+                    <div class="image">
+                        <img src="Image/spain-island-Cíes Islands.avif" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Cíes Islands</p>
+                        <div class="rating">
+                            <p>Rating Star: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">booknow</button>
+                            <p>$75 Per Person.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-sec2">
+                    <div class="image">
+                        <img src="Image/spain-island-Fuerteventura.avif" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Fuerteventura</p>
+                        <div class="rating">
+                            <p>Rating Star: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">booknow</button>
+                            <p>$75 Per Person.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-sec2">
+                    <div class="image">
+                        <img src="Image/spain-island-La Palma.avif" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">La Palma</p>
+                        <div class="rating">
+                            <p>Rating Star: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">booknow</button>
+                            <p>$75 Per Person.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-sec2">
+                    <div class="image">
+                        <img src="Image/spain-island-Ibiza.avif" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Ibiza</p>
+                        <div class="rating">
+                            <p>Rating Star: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">booknow</button>
+                            <p>$75 Per Person.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-sec2">
+                    <div class="image">
+                        <img src="Image/spain-island-Seville.avif" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Seville</p>
+                        <div class="rating">
+                            <p>Rating Star: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">booknow</button>
+                            <p>$75 Per Person.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-sec2">
+                    <div class="image">
+                        <img src="Image/spain-island-Tenerife.avif" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Tenerife</p>
+                        <div class="rating">
+                            <p>Rating Star: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">booknow</button>
+                            <p>$75 Per Person.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="item" id="choiceItemMountsec4turkey">
+                <button class="prev slide-btn" onclick="prevSlide3_sec4Turkey()">&#10094</button>
+                <button class="next slide-btn" onclick="nextSlide3_sec4Turkey()">&#10095</button>
+                <div class="card-sec3">
+                    <div class="image">
+                        <img src="Image/spain-mount-a giant of fire.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">a giant of fire</p>
+                        <div class="rating">
+                            <p>Rating Star: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">booknow</button>
+                            <p>$75 Per Person.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-sec3">
+                    <div class="image">
+                        <img src="Image/spain-mount-Almanzor.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Almanzor Mountains</p>
+                        <div class="rating">
+                            <p>Rating Star: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">booknow</button>
+                            <p>$75 Per Person.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-sec3">
+                    <div class="image">
+                        <img src="Image/spain-mount-Anayet and its ibones.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Anayet and its ibones</p>
+                        <div class="rating">
+                            <p>Rating Star: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">booknow</button>
+                            <p>$75 Per Person.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-sec3">
+                    <div class="image">
+                        <img src="Image/spain-mount-Montserrat.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Montserrat Mountain</p>
+                        <div class="rating">
+                            <p>Rating Star: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">booknow</button>
+                            <p>$75 Per Person.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-sec3">
+                    <div class="image">
+                        <img src="Image/spain-mount-Naranjo de Bulnes.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Naranjo de Bulnes</p>
+                        <div class="rating">
+                            <p>Rating Star: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">booknow</button>
+                            <p>$75 Per Person.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-sec3">
+                    <div class="image">
+                        <img src="Image/spain-mount-Pedraforca.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Pedraforca Mountain</p>
+                        <div class="rating">
+                            <p>Rating Star: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">booknow</button>
+                            <p>$75 Per Person.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="item" id="choiceItemTemplesec4turkey">
+                <button class="prev slide-btn" onclick="prevSlide4_sec4Turkey()">&#10094;</button>
+                <button class="next slide-btn" onclick="nextSlide4_sec4Turkey()">&#10095;</button>
+                <div class="card-sec4">
+                    <div class="image">
+                        <img src="Image/spain-temple-Catedral de Burgos.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Catedral de Burgos</p>
+                        <div class="rating">
+                            <p>Rating Star: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">booknow</button>
+                            <p>$75 Per Person.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-sec4">
+                    <div class="image">
+                        <img src="Image/spain-temple-Catedral de Toledo.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Catedral de Toledo</p>
+                        <div class="rating">
+                            <p>Rating Star: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">booknow</button>
+                            <p>$75 Per Person.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-sec4">
+                    <div class="image">
+                        <img src="Image/spain-temple-Expiatori de la Sagrada Família.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Expiatori de la Sagrada Família</p>
+                        <div class="rating">
+                            <p>Rating Star: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">booknow</button>
+                            <p>$75 Per Person.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-sec4">
+                    <div class="image">
+                        <img src="Image/spain-temple-San Lorenzo.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">San Lorenzo</p>
+                        <div class="rating">
+                            <p>Rating Star: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">booknow</button>
+                            <p>$75 Per Person.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-sec4">
+                    <div class="image">
+                        <img src="Image/spain-temple-Santiago de Compostela.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Santiago de Compostela</p>
+                        <div class="rating">
+                            <p>Rating Star: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">booknow</button>
+                            <p>$75 Per Person.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-sec4">
+                    <div class="image">
+                        <img src="Image/spain-temple-Zaragoza.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Zaragoza Temple</p>
+                        <div class="rating">
+                            <p>Rating Star: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">booknow</button>
+                            <p>$75 Per Person.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <ul>
+            <li>Contact
+                <ul>
+                    <li><a href="">081 236 644</a></li>
+                    <li><a href="">Email</a></li>
+                    <li><a href="">Chat With Us</a></li>
+                    <li><a href="">Phnom Pehn, Cambodia</a></li>
+                </ul>
+            </li>
+            <li>Interests
+                <ul>
+                    <li><a href="">Adenture Travel</a></li>
+                    <li><a href="">Art and Culture</a></li>
+                    <li><a href="">Beaches, Islands</a></li>
+                    <li><a href="">Family Holiday</a></li>
+                    <li><a href="">Foods, Drinks</a></li>
+                </ul>
+            </li>
+            <li>Destination
+                <ul>
+                    <li><a href="Distenation_Asean.html">Asean</a></li>
+                    <li><a href="Distenation_Euroupe.html">Europe</a></li>
+                    <li><a href="Distenation_Africa.html">Africa</a></li>
+                    <li><a href="Distenation_Australia.html">Australia</a></li>
+                    <li><a href="Distenation_NorthAfrica.html">Switzerland</a></li>
+                </ul>
+            </li>
+            <li>Quick Links
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="aboutUs.html">About</a></li>
+                    <li><a href="ourBlog.html">Blog</a></li>
+                    <li><a href="Contact_Us.html">Contact</a></li>
+                    <li><a href="MyContact.html">Contact Me</a></li>
+                </ul>
+            </li>
+        </ul>
+    </footer>
+    
+    <form class="quoteContainer hidden" id="formInformation">
+        <div class="logo">
+            <p id="logo">LOGO</p>
+            <p>Complete the details below to receive your personalised quote from our travel</p>
+            <hr>
+        </div>
+        <div class="container">
+            <div class="infomation">
+                <label for="">Travel Date</label>
+                <input type="date" required>
+                <label for="">Personal Details</label>
+                <input type="text" placeholder="First Name" required>
+                <input type="text" placeholder="Last Name" required>
+                <input type="email" placeholder="Email" required>
+                <!-- <input type="phone" placeholder="Phone Number" required> -->
+            </div>
+            <div class="infomation">
+
+                <label for="">Please tick all that apply</label>
+                <div class="check">
+                    <input type="checkbox" name="Travelled" id=""><label for="">Travelled with Trafalgar before</label>
+                </div>
+                <div class="check">
+                    <input type="checkbox" name="Travelled" id=""><label for="">Working with travel agent</label>
+                </div>
+                <hr>
+                <div class="check">
+                    <input type="checkbox" name="Travelled" id=""><label for="">Keep update on the lastest</label>
+                </div>
+            </div>
+        </div>
+        <div class="btnsobmit">
+            <button id="formClose" onclick="infoomationCloseBtn()">Close</button>
+            <button id="submit">Submit</button>
+        </div>
+    </form>
+
+    <div class="inDevelop hidden" id="formdevelop">
+        <p>In Development</p>
+        <button onclick="btnOk()">ok</button>
+    </div>
+
+    <script src="DistenationScript.js"></script>
+</body>
+</html>

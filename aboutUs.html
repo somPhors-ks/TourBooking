@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us</title>
+    <link rel="stylesheet" href="aboutUsStyle.css">
+</head>
+<body>
+    
+    <header>
+        <a class="logo" href="#">Logo</a>
+        <input type="checkbox" id="menu">
+        <label for="menu">Menu</label>
+        <nav class="navbar">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li>
+                    <a href="#">Destination</a>
+                    <ul>
+                        <li><a href="Distenation_Euroupe.html"><span class="tap"></span> Europe</a></li>
+                        <li><a href="Distenation_Australia.html"><span class="tap"></span> Australia</a></li>
+                        <li><a href="Distenation_Asean.html"><span class="tap"></span> Asia</a></li>
+                        <li><a href="Distenation_NorthAfrica.html"><span class="tap"></span>Switzerland</a></li>
+                        <li><a href="Distenation_Africa.html"><span class="tap"></span>Africa</a></li>
+                    </ul>
+                </li>
+                <li id="inPage"><a href="aboutUs.html">About</a></li>
+                <li><a href="ourBlog.html">Blog</a></li>
+                <li><a href="#">Contact</a>
+                    <ul>
+                        <li><a href="Contact_Us.html"><span class="tap"></span> Contact Us</a></li>
+                        <li><a href="MyContact.html"><span class="tap"></span> Contact Me</a></li>
+                    </ul>
+                </li>
+                <li class="btn"><a href="#">Language</a>
+                    <ul>
+                        <li><a href="kh-aboutUs.html"><span class="tap"></span> Khmer</a></li>
+                        <li><a href="aboutUs.html"><span class="tap"></span> English</a></li>
+                    </ul>
+                </li>
+                <li class="btn"><button class="btn-login" onclick="loginBtn()">Login</button></li>
+            </ul>
+        </nav>
+
+        <div class="form formHidden" id="form">
+            <p>Login</p>
+            <form>
+                <label>Email: </label>
+                <input id="email" type="email" placeholder="Enter Your Email..." required>
+    
+                <label>Password: </label>
+                <input id="pass" type="password" placeholder="Enter Your Password..." required>
+    
+                <button class="btn-login" type="submit" onclick="btnLogin()">Login</button>
+                <p>-------------- or --------------</p>
+    
+                <div class="toOthers">
+                    <button id="facebook">Login With Facebook</button>
+                    <button id="google">Login With Google</button>
+                    <button id="apple">Login With Apple</button>
+                </div>
+                <butaton onclick="closeBtn()" id="close">Close</butaton>
+            </form>
+        </div>
+    </header>
+
+    <div class="cover">
+        <p class="cover_text">About Us</p>
+        <p class="text_1">We're Here to Take You</p>
+        <p class="text_2">To The Place You'll Love</p>
+    </div>
+
+    <main>
+        <div class="unforgettable">
+            <p class="header_text">Unforgettable travel experiences</p>
+            <p class="text">
+                No matter where your travels take you, Our offers the best way to connect with your destination. Make memories all over the globe with our locally-vetted, expertly-curated experiences. From must-see iconic attractions to unexpected under-the-radar gems, we have something for everyone.
+            </p>
+        </div>
+
+        <div class="video">
+            <iframe class="ifram" src="https://www.youtube.com/embed/-gZC02MG_fo" frameborder="0" width="100%" height="500px"></iframe>
+        </div>
+
+        <div class="unforgettable">
+            <p class="header_text">Maximize your trip</p>
+            <p class="text">
+                We take the stress out of trip planning. Access everything in our app so you can focus on enjoying the moment, not taking care of logistics. Explore what you want to do, then count on our flexible policies and 24/7, multilingual customer support whenever you need.
+            </p>
+        </div>
+
+        <div class="unforgettable">
+            <p class="header_text">Find the best sights</p>
+            <p class="text">
+                Choose from over 150,000 experiences in 12,000 cities, including hard-to-book attractions and easy-to-miss surprises. With insights from like-minded travelers and millions of verified reviews, you’ll find the tips and insights you need to have an unforgettable experience
+            </p>
+        </div>
+
+        <div class="unforgettable">
+            <p class="header_text">Plan ahead or be spontaneous</p>
+            <p class="text">
+                 We’ve sold over 200 million tickets to the world’s travelers. From last-minute decisions to months-in-advance planning, you can travel how you need. Book in advance when you can, and even if your plans change, enjoy free cancellation up to 24 hours in advance, no questions asked.
+            </p>
+        </div>
+
+        <div class="image">
+            <img src="Image/aboutUsImage1.png" alt="" width="100%">
+        </div>
+
+        <div class="unforgettable">
+            <p class="header_text">Originals by Our</p>
+            <p class="text">
+                Experience the world more deeply with Originals by GetYourGuide, a collection of our most immersive and unforgettable experiences yet. Unlock the door to the Sistine Chapel before anyone else is allowed inside, dig into hidden restaurants on a tour led by your favorite Instagram foodie, or step onto the playing field and behind the scenes with sports legends..
+            </p>
+        </div>
+
+        <div class="unforgettable">
+            <p class="header_text">Our journey so far</p>
+            <p class="text">
+                Opening the world to everyone is at the heart of GetYourGuide. Founded by classmates Johannes, Tao, Martin, and Tobias in 2009, a travel mix-up sparked a revolutionary approach to tourism. When Johannes landed a day early in Beijing, he spent his time wandering the streets, not knowing where to go or what to do. It wasn’t until Tao arrived on the scene to act as a local guide that the duo was able to experience their destination fully. Back in Zurich, with a defined vision for the future, our founders decided to change the world of travel. The result? A platform that gathers the best activities across the globe, all in one place.
+            </p>
+        </div>
+
+        <div class="video">
+            <iframe class="ifram" src="https://www.youtube.com/embed/EDap9qxb96k" frameborder="0" width="100%" height="500px"></iframe>
+        </div>
+
+        <div class="join_us">
+            <button>Join Our Team</button>
+        </div>
+    </main>
+
+    <footer>
+        <ul>
+            <li>Contact
+                <ul>
+                    <li><a href="">081 236 644</a></li>
+                    <li><a href="">Email</a></li>
+                    <li><a href="">Chat With Us</a></li>
+                    <li><a href="">Phnom Pehn, Cambodia</a></li>
+                </ul>
+            </li>
+            <li>Interests
+                <ul>
+                    <li><a href="">Adenture Travel</a></li>
+                    <li><a href="">Art and Culture</a></li>
+                    <li><a href="">Beaches, Islands</a></li>
+                    <li><a href="">Family Holiday</a></li>
+                    <li><a href="">Foods, Drinks</a></li>
+                </ul>
+            </li>
+            <li>Destination
+                <ul>
+                    <li><a href="Distenation_Asean.html">Asean</a></li>
+                    <li><a href="Distenation_Euroupe.html">Europe</a></li>
+                    <li><a href="Distenation_Africa.html">Africa</a></li>
+                    <li><a href="Distenation_Australia.html">Australia</a></li>
+                    <li><a href="Distenation_NorthAfrica.html">Switzerland</a></li>
+                </ul>
+            </li>
+            <li>Quick Links
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="aboutUs.html">About</a></li>
+                    <li><a href="ourBlog.html">Blog</a></li>
+                    <li><a href="Contact_Us.html">Contact</a></li>
+                    <li><a href="MyContact.html">Contact Me</a></li>
+                </ul>
+            </li>
+        </ul>
+    </footer>
+
+    <script>
+        // Form Login
+        const form = document.getElementById("form");
+        const email = document.getElementById("email");
+        const pass = document.getElementById("form");
+        function loginBtn(){
+            form.classList.add("showForm");
+        }
+        function closeBtn(){
+            form.classList.remove("showForm");
+        }
+
+        //Information Form
+        function bookNowBtn(){
+            document.getElementById("formInformation").classList.remove("hidden");
+            document.body.style.overflowY = `hidden`;
+        }
+        function infoomationCloseBtn(){
+            document.getElementById("formInformation").classList.add("hidden");
+            document.body.style.overflowY = `scroll`;
+        }
+
+        //development
+
+        function developItem(){
+            document.getElementById("formdevelop").classList.remove("hidden")
+            document.body.style.overflowY = `hidden`;
+        }
+        function btnOk(){
+            document.getElementById("formdevelop").classList.add("hidden")
+            document.body.style.overflowY = `scroll`;
+        }
+    </script>
+</body>
+</html>

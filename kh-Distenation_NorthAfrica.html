@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Switzerland</title>
+    <link rel="stylesheet" href="kh-Distenation_AustraliaStyle.css">
+</head>
+<body>
+    
+    <header>
+        <a class="logo" href="#">Logo</a>
+        <input type="checkbox" id="menu">
+        <label for="menu">ម៉ីនុយ</label>
+        <nav class="navbar">
+            <ul>
+                <li><a href="kh-index.html">ទំព័រដើម</a></li>
+                <li>
+                    <a href="#">គោលដៅ</a>
+                    <ul>
+                        <li><a href="kh-Distenation_Euroupe.html"><span class="tap"></span>អឺរ៉ុប</a></li>
+                        <li><a href="kh-Distenation_Australia.html"><span class="tap"></span>អូស្រ្តាលី</a></li>
+                        <li><a href="kh-Distenation_Asean.html"><span class="tap"></span>អាស៊ី</a></li>
+                        <li><a href="kh-Distenation_NorthAfrica.html"><span class="tap"></span>ស្វីស</a></li>
+                        <li><a href="kh-Distenation_Africa.html"><span class="tap"></span>អាហ្រិក</a></li>
+                    </ul>
+                </li>
+                <li id="inPage"><a href="kh-aboutUs.html">អំពី</a></li>
+                <li><a href="kh-ourBlog.html">ប្លុក</a></li>
+                <li><a href="#">ទំនាក់ទំនង</a>
+                    <ul>
+                        <li><a href="kh-Contact_Us.html"><span class="tap"></span>ទំនាក់ទំនងយើង</a></li>
+                        <li><a href="kh-MyContact.html"><span class="tap"></span>ទំនាក់ទំនងខ្ញុំ</a></li>
+                    </ul>
+                </li>
+                <li class="btn"><a href="#">ភាសា</a>
+                    <ul>
+                        <li><a href="kh-Distenation_NorthAfrica.html"><span class="tap"></span>ខ្មែរ</a></li>
+                        <li><a href="Distenation_NorthAfrica.html"><span class="tap"></span>អង់គ្លេស</a></li>
+                    </ul>
+                </li>
+                <li class="btn"><button class="btn-login" onclick="loginBtn()">Login</button></li>
+            </ul>
+        </nav>
+
+        <div class="form formHidden" id="form">
+            <form>
+                <label>អ៊ីមែល: </label>
+                <input id="email" type="email" placeholder="Enter Your Email..." required>
+    
+                <label>លេខសម្ងាត់: </label>
+                <input id="pass" type="password" placeholder="Enter Your Password..." required>
+    
+                <button class="btn-login" type="submit" onclick="btnLogin()">Login</button>
+                <p>-------------- ឬ --------------</p>
+    
+                <div class="toOthers">
+                    <button id="facebook">ចូលជាមួយ Facebook</button>
+                    <button id="google">ចូលជាមួយ Google</button>
+                    <button id="apple">ចូលជាមួយ Apple</button>
+                </div>
+                <butaton onclick="closeBtn()" id="close">បិទ</butaton>
+            </form>
+        </div>
+    </header>
+
+    <div class="coverPage"></div>
+    <style>
+        .coverPage{
+            position: relative;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-top: 50px;
+            width: 100%;
+            height: 450px;
+            background-image: url(Image/swit-cover.jpg);
+            background-position: center;
+            background-size: cover;
+            background-repeat: no-repeat;
+        }
+        .assessible{
+            position: relative;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-top: 50px;
+            width: 100%;
+            height: 450px;
+            background-image: url(Image/swi-assisseble.jpg);
+            background-position: center;
+            background-size: cover;
+            background-repeat: no-repeat;
+            border-radius: 18px;
+            cursor: pointer;
+        }
+        @media (max-width:900pc) {
+            .assessible{
+                height: 250px;
+                margin-top: 5px;
+            }
+            .assessible .text p{
+                font-size: 18px;
+            }
+            .assessible .text button{
+                padding: 2px 25px;
+                font-size: 12px;
+            }
+        }
+
+        @media(max-width:600px){
+            .coverPage{
+                height: 200px;
+            }
+        }
+        @media(max-width:600px){
+            .assessible{
+                width: 92%;
+                margin: auto;
+                height: 150px;
+            }
+            .assessible .text p{
+                font-size: 14px;
+            }
+            .assessible .text button{
+                display: none;
+                font-size: 6px;
+                height: 20px;
+                width: 60px;
+                padding: 2px;
+            }
+        }
+    </style>
+
+    <main>
+        <div class="box_header">
+            <div class="box" onclick="loginBtn()">
+                <img src="Image/swit-box-image1.jpg" alt="">
+                <p>មកហើយនិយាយថាថ្ងៃល្អ</p>
+            </div>
+            <div class="box" onclick="loginBtn()">
+                <img src="Image/swit-box-image2.jpg" alt="">
+                <p>អ្វីដែលកំពុងដំណើរការ</p>
+            </div>
+            <div class="box" onclick="loginBtn()">
+                <img src="Image/swit-box-image3.jpg" alt="">
+                <p>ផែនការ​ធ្វើដំណើរ</p>
+            </div>
+            <div class="box" onclick="loginBtn()">
+                <img src="Image/swit-box-image4.jpg" alt="">
+                <p>កញ្ចប់ធ្វើដំណើរ</p>
+            </div>
+        </div>
+
+        <div class="assessible" onclick="loginBtn()">
+            <div class="text">
+                <p style="color: rgb(248, 0, 0);">
+                    ធ្វើដំណើរនៅជុំវិញប្រទេសស្វីស
+                </p>
+                <button>ស្វែងយល់បន្ថែម</button>
+            </div>
+        </div>
+
+        <div class="topPlace">
+            <p class="header-Text">កន្លែងល្អបំផុតត្រូវទៅលេង ស្វីស</p>
+            <div class="containerTopPlace">
+
+                <div class="partItem">
+                    <div class="card" onclick="loginBtn()">
+                        <img src="Image/swi-bestPlace- Montreux.jpeg" alt="">
+                        <p>ម៉ុងត្រេអួរ</p>
+                    </div>
+                    <div class="card" onclick="loginBtn()">
+                        <img src="Image/swi-bestPlace-beauty of Sion.jpeg" alt="">  
+                        <p>សម្រស់នៃស៊ីយ៉ូន</p>
+                    </div>
+                </div>
+
+                <div class="partItem">
+                    <div class="card" onclick="loginBtn()">
+                        <img src="Image/swi-bestPlace-Head to Bern.jpeg" alt="">
+                        <p>ទីក្រុងប៊ែន</p>
+                    </div>
+                    <div class="card" onclick="loginBtn()">
+                        <img src="Image/swi-bestPlace-Start with Winterthur.jpeg" alt="">
+                        <p>វីនធើរ</p>
+                    </div>
+                </div>
+
+                <div class="partItem">
+                    <div class="card" onclick="loginBtn()">
+                        <img src="Image/swi-bestPlace-the Rhine Falls.jpeg" alt="">
+                        <p>ទឹកធ្លាក់ រីន</p>
+                    </div>
+                    <div class="card" onclick="loginBtn()">
+                        <img src="Image/swi-bestPlace-Zurich’s Old Town.jpeg" alt="">
+                        <p>ទីក្រុងចាស់ ហ្ស៊ូរីច</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="topPlace">
+            <p class="header-Text">រឿងសំខាន់ៗដែលត្រូវធ្វើនៅ ស្វីស</p>
+            <div class="containerTopPlace">
+
+                <div class="partItem">
+                    <div class="card" onclick="loginBtn()">
+                        <img src="Image/swit-todo-All aboard the chocolate train from Montreux.jpg" alt="">
+                        <p>នៅលើរថភ្លើងសូកូឡា</p>
+                    </div>
+                    <div class="card" onclick="loginBtn()">
+                        <img src="Image/swit-todo-Best Family Holiday.jpg" alt="">  
+                        <p>វិស្សមកាលគ្រួសារល្អបំផុត</p>
+                    </div>
+                </div>
+
+                <div class="partItem">
+                    <div class="card" onclick="loginBtn()">
+                        <img src="Image/swit-todo-Get the Lindt experience in Lucerne.jpg" alt="">
+                        <p>បទពិសោធន៍នៅ លូសឺន</p>
+                    </div>
+                    <div class="card" onclick="loginBtn()">
+                        <img src="Image/swit-todo-Tour Lake Lucerne.jpg" alt="">
+                        <p>បឹងទេសចរណ៍ លូសឺន</p>
+                    </div>
+                </div>
+
+                <div class="partItem">
+                    <div class="card" onclick="loginBtn()">
+                        <img src="Image/swit-todo-Visit Lucerne's colourful old town.jpg" alt="">
+                        <p>ទស្សនា លូសឺន</p>
+                    </div>
+                    <div class="card" onclick="loginBtn()">
+                        <img src="Image/swit-todo-Ziplining in Grindelwald.jpg" alt="">
+                        <p>ជិះស្គីលើទឹកកក</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="articles">
+            <p class="headerText">អត្ថបទច្រើនទៀត</p>
+            <div class="item_container">
+                <div class="card" onclick="loginBtn()">
+                    <p class="text1">រឿងដែលត្រូវធ្វើ</p>
+                    <img src="Image/swit-article-image1.jpg" alt="">
+                    <p class="text2">ដំណើរកម្សាន្តទាំង៥សម្រាប់អាហារ</p>
+                </div>
+                <div class="card" onclick="loginBtn()">
+                    <p class="text1">រឿងដែលត្រូវធ្វើ</p>
+                    <img src="Image/swit-article-image2.jpg" alt="">
+                    <p class="text2">ជិះស្គីទឹកកក</p>
+                </div>
+                <div class="card" onclick="loginBtn()">
+                    <p class="text1">រឿងដែលត្រូវធ្វើ</p>
+                    <img src="Image/swit-article-image3.jpg" alt="">
+                    <p class="text2">ដើរនៅប្រទេសស្វីស</p>
+                </div>
+                <div class="card" onclick="loginBtn()">
+                    <p class="text1">រឿងដែលត្រូវធ្វើ</p>
+                    <img src="Image/swit-article-image4.jpg" alt="">
+                    <p class="text2">ទៅភោជនីយដ្ឋាន</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <ul>
+            <li>ទំនាក់ទំនង
+                <ul>
+                    <li><a href="">០៨១ ២៣៦ ៦៤៤</a></li>
+                    <li><a href="kh-Contact_Us.html">ការរជជែក</a></li>
+                    <li><a href="">ភ្នំពេញ កម្ពុជា</a></li>
+                    <li><a href="">អ៊ីមែល</a></li>
+                    <li><a href="">តេឡេក្រាម</a></li>
+                </ul>
+            </li>
+            <li>ចាប់អារម្មណ៍
+                <ul>
+                    <li><a href="">ដំណើរផ្សងព្រេង</a></li>
+                    <li><a href="">សិល្បៈ វប្បធម៌</a></li>
+                    <li><a href="">ឆ្នេរ, កោះ</a></li>
+                    <li><a href="">វិស្សមកាល</a></li>
+                    <li><a href="">អាហារ</a></li>
+                </ul>
+            </li>
+            <li>គោលដៅ
+                <ul>
+                    <li><a href="kh-Distenation_Asean.html">កញ្ចប់អាស៊ាន</a></li>
+                    <li><a href="kh-Distenation_Euroupe.html">កញ្ចប់​អឺរ៉ុប</a></li>
+                    <li><a href="kh-Distenation_Africa.html">កញ្ចប់អាហ្វ្រិក</a></li>
+                    <li><a href="kh-Distenation_Australia.html">កញ្ចប់​អូស្ត្រាលី</a></li>
+                    <li><a href="kh-Distenation_NorthAfrica.html">កញ្ចប់​ស្វីស</a></li>
+                </ul>
+            </li>
+            <li>តំណភ្ជាប់
+                <ul>
+                    <li><a href="kh-index.html">ទំព័រដើម</a></li>
+                    <li><a href="kh-aboutUs.html">អំពី</a></li>
+                    <li><a href="kh-ourBlog.html">ប្លុក</a></li>
+                    <li><a href="kh-Contact_Us.html">ទំនាក់ទំនង</a></li>
+                    <li><a href="kh-MyContact.html">ទំនាក់ទំនងខ្ញុំ</a></li>
+                </ul>
+            </li>
+        </ul>
+    </footer>
+    <div class="development" id="development">
+        កំពុងស្ថិតក្នុងការអភិវឌ្ឍន៍
+        <button onclick="btn_ok()">យល់ព្រម</button>
+    </div>
+    <script>
+        document.getElementById("development").style.display = `none`;
+
+        function loginBtn(){
+            document.getElementById("development").style.display = `flex`;
+            document.body.style.overflow = `hidden`;
+        }
+        function btn_ok(){
+            document.getElementById("development").style.display = `none`;
+            document.body.style.overflow = `scroll`;
+        }
+    </script>
+</body>
+</html>

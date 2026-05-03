@@ -1,0 +1,717 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    text-transform: capitalize;
+    font-family: Thmey;
+}
+html{
+    scroll-behavior: smooth;
+}
+@font-face {
+    font-family: Thmey;
+    src: url(font/Kh\ OreangOv\ Thmey[Version1.20].ttf);
+}
+@font-face {
+    font-family: FREESCPT;
+    src: url(font/FREESCPT.TTF);
+}
+body{
+    font-family: Thmey;
+    background-color: #efefef;
+}
+body button:hover{
+    box-shadow: 5px 5px 5px rgba(49, 49, 49, 0.5);
+}
+header{
+    position: fixed;
+    left: 0; right: 0; top: 0;
+    background-color: white;
+    box-shadow: 0 5px 10px rgba(80, 80, 80, 0.1);
+    padding: 0px 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    z-index: 1000;
+}
+header .navbar{
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+header .logo{
+    font-size: 1.6rem;
+    font-weight: bold;
+    color: black;
+}
+header .navbar ul{
+    list-style-type: none;
+}
+header .navbar ul li{
+    position: relative;
+    float: left;
+    font-weight: 600;
+}
+header .navbar ul li a{
+    display: block;
+    font-size: 20px;
+    color: black;
+    padding: 15px;
+    transition: all 0.5s;
+}
+header .navbar ul li a:hover{
+    background: rgb(15, 15, 52);
+    color: #efefef;
+    transition: all 0.5s;
+}
+header .navbar ul li ul{
+    position: absolute;
+    display: none;
+    left: 0;
+    width: 200px;
+    background-color: #ffffff;
+}
+header .navbar ul li ul li{
+    width: 100%;
+    border-top: 1px solid rgba(0, 0, 0, 0.1);
+}
+header .navbar ul li:focus-within > ul,
+header .navbar ul li:hover > ul{
+    display: initial;
+}
+header .navbar .btn-login{
+    padding: 2px 25px;
+    background-color: #0f1437;
+    color: #efefef;
+    border-radius: 12px;
+    cursor: pointer;
+    font-size: 16px;
+    margin-left: 10px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    transition: all .5s;
+    text-align: center;
+}
+header .navbar .btn-login:hover{
+    background-color: #0f1437;
+    transition: all .5s;
+    box-shadow: 5px 5px 5px rgba(54, 54, 54, 0.6);
+}
+#menu{
+    display: none;
+}
+header label{
+    font-size: 20px;
+    cursor: pointer;
+    color: black;
+    display: none;
+}
+
+.form{
+    position: fixed;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    width: 400px;
+    height: 500px;
+    border-radius: 12px;
+    background-color: #ffffff;
+    z-index: 1200;
+    padding: 15px;
+    transition: all 0.5s;
+}
+.formHidden{
+    display: none;
+}
+.showForm{
+    display: block;
+}
+.form p{
+    font-size: 26px;
+    font-weight: 600;
+}
+.form form{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+}
+.form form input{
+    border: solid rgba(102, 102, 102, 0.76) 2px;
+    padding: 5px;
+    border-radius: 6px;
+}
+.form form .btn-login, .form form .toOthers button{
+    margin-top: 30px;
+    background-color: #0f1437;
+    color: white;
+    font-weight: bold;
+    padding: 5px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.5s;
+}
+.form form p{
+    font-size: 16px;
+    text-align: center;
+    color: #484849c5;
+}
+.form form .toOthers button{
+    margin-top: 5px;
+}
+.form form .toOthers #facebook{
+    background-color: #202a8b;
+}
+.form form .toOthers #google{
+    background-color: #9c1265;
+}
+.form form .toOthers #apple{
+    background-color: #0f7511;
+}
+.form form .btn-login:hover{
+    background-color: #101c73;
+    transition: all 0.5s;
+}
+.form form label{
+    margin-top: 10px;
+    display: block;
+}
+.form form .toOthers{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.form form #close{
+    position: absolute;
+    background-color: #0f1437;
+    color: #ffffff;
+    bottom: 10px;
+    right: 20px;
+    padding: 2px 25px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.5s;
+}
+
+.cover{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+    align-items: center;
+    height: 220px;
+    margin-bottom: 30px;
+}
+.cover .header_text{
+    font-size: 58px;
+    margin-bottom: -20px;
+}
+
+
+.search{
+    margin: auto;
+    background-color: #ffffff;
+    padding:10px;
+    width: 800px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.search .searchpart input{
+    width: 50%;
+    height: 30px;
+    border: hsla(0, 0%, 0%, 0.2) solid 2px;
+    padding: 4px;
+    border-radius: 6px;
+    margin: 2px;
+}
+.search .searchpart{
+    display: flex;
+    width: 50%;
+}
+.search a{
+    width: 50%;
+}
+.search a button{
+    width: 100%;
+    height: 30px;
+    border-radius: 6px;
+    border: none;
+    background: rgb(15, 15, 52);
+    color: #ffffff;
+    cursor: pointer;
+    transition: all 0.5s ease-in-out;
+}
+.search a button:hover{
+    background: rgb(38, 38, 140);
+    transition: all 0.5s ease-in-out;
+}
+.search a button:active{
+    background: rgb(255, 255, 255);
+    color: black;
+}
+main .soloTrip{
+    display: flex;
+    justify-content: center;
+    align-self: center;
+    width: 90%;
+    margin: auto;
+    margin-top: 30px;
+}
+main .soloTrip .image{
+    width: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+main .soloTrip .image img{
+    border-radius: 16px;
+}
+main .soloTrip .text{
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 20px;
+}
+main .soloTrip .text .header_text{
+    text-align: left;
+    width: 100%;
+    font-size: 30px;
+    font-weight: 600;
+}
+main .soloTrip .text .text-1{
+    text-align: justify;
+    width: 100%;
+}
+
+main .itineraries{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 90%;
+    margin: auto;
+    padding-top: 40px;
+}
+main .itineraries .header_text{
+    width: 100%;
+    text-align: left;
+    font-size: 30px;
+    font-weight: 600;
+}
+main .itineraries .item_continer{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+main .itineraries .item_continer .item{
+    width: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+main .itineraries .item_continer .item .card{
+    width: 50%;
+    margin: 8px;
+    box-shadow: 0 0 5px rgba(51, 51, 51, 0.5);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+    border-radius: 20px;
+    transition: all 0.5s ease-in-out;
+}
+main .itineraries .item_continer .item .card img{
+    width: 100%;
+    border-radius: 10px;
+}
+main .itineraries .item_continer .item .card .profile_container{
+    width: 100%;
+    padding-top: 10px;
+}
+main .itineraries .item_continer .item .card .profile{
+    display: flex;
+    align-items: center;
+}
+main .itineraries .item_continer .item .card .profile img{
+    width: 45px;
+    border-radius: 50%;
+    margin-right: 20px;
+}
+main .itineraries .item_continer .item .card .profile .name{
+    font-size: 18px;
+}
+main .itineraries .item_continer .item .card:hover{
+    transform: scale(1.02);
+    transition: all 0.5s ease-in-out;
+    cursor: pointer;
+}
+
+main .exploreByInterest{
+    width: 90%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+main .exploreByInterest-text{
+    width: 90%;
+    margin: auto;
+    padding-top: 30px;
+}
+main .exploreByInterest-text .header_text{
+    font-size: 30px;
+    width: 100%;
+    text-align: left;
+    font-weight: 600;
+}
+main .exploreByInterest{
+    width: 90%;
+    margin: auto;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+main .exploreByInterest .item{
+    width: 32%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+main .exploreByInterest .item .card{
+    width: 100%;
+    box-shadow: 0 0 10px rgba(44, 44, 44, 0.4);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 16px;
+    margin: 10px;
+    transition: all 0.5s ease-in-out;
+}
+main .exploreByInterest .item .card img{
+    width: 100%;
+    border-radius: 16px 16px 0 0;
+}
+main .exploreByInterest .item .card .name{
+    font-size: 26px;
+}
+main .exploreByInterest .item .card:hover{
+    transform: scale(1.02);
+    transition: all 0.5s ease-in-out;
+    cursor: pointer;
+}
+
+.getComback{
+    width: 90%;
+    margin: auto;
+    background-image: url(Image/aboutUs-cover.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin-top: 30px;
+    height: 300px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 18px;
+}
+.getComback .header_text{
+    font-size: 30px;
+    color: white;
+    font-weight: 600;
+}
+.getComback button{
+    background-color: #0f1437;
+    padding: 5px 20px;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 6px;
+    transition: all 0.5s ease-in-out;
+}
+
+footer{
+    position: relative;
+    width: 100%;
+    background-color: #B2B2B2;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding:  30px 0 30px 0;
+    margin-top: 35px;
+}
+footer ul{
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: start;
+}
+footer ul li ul{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+}
+footer ul li{
+    font-size: 26px;
+    margin: 30px;
+    font-weight: 600;
+}
+footer ul li ul li{
+    margin: 0;
+}
+footer ul li ul li a{
+    display: block;
+    color: #000000;
+    font-size: 18px;
+    margin: 0;
+    font-weight: normal;
+}
+footer ul li ul li a:hover{
+    color: #7b7b7b;
+}
+
+.message{
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: white;
+    box-shadow: 0 0 8px rgba(0, 0, 0, 0.2);
+    width: 180px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+    border-radius: 8px;
+}
+.message button{
+    background-color:#0f1437;
+    border-radius: 6px;
+    border: none;
+    color: white;
+    padding: 2px 30px;
+    cursor: pointer;
+    transition: all 0.5s ease-in-out;
+}
+.none{
+    display: none;
+}
+
+@media(max-width:900px){
+    header{
+        padding: 0 20px;
+    }
+    header label{
+        display: initial;
+    }
+    header .navbar{
+        display: none;
+        position: absolute;
+        width: 250px;
+        top: 100%; right: 0;
+        background-color: #ffffff;
+        border-top: 1px solid rgba(0, 0, 0, 0.1);
+    }
+    header .navbar ul li{
+        width: 100%;
+    }
+    header .navbar ul li ul{
+        position: relative;
+        width: 100%;
+    }
+    header .navbar ul li ul li{
+        background-color: hsl(0, 0%, 85%);
+        font-size: 16px;
+    }
+    header .navbar ul li ul li .tap{
+        margin-left: 15px;
+    }
+    #menu:checked ~ .navbar{
+        display: initial;
+    }
+
+    .cover{
+        height: 180px;
+    }
+    .search{
+        flex-direction: column;
+        width: 80%;
+    }
+    .search .searchpart{
+        width: 100%;
+    }
+
+    main .soloTrip{
+        flex-direction: column-reverse;
+    }
+    main .soloTrip .text{
+        padding: 0px;
+    }
+    main .soloTrip .image{
+        width: 100%;
+    }
+    main .soloTrip .text{
+        width: 100%;
+    }
+
+    main .itineraries .item_continer{
+        flex-direction: column;
+    }
+    main .itineraries .item_continer .item{
+        width: 100%;
+    }
+
+    main .exploreByInterest{
+        flex-direction: column;
+    }
+    main .exploreByInterest .item{
+        width: 100%;
+        flex-direction: row;
+    }
+    main .exploreByInterest .item .card .name{
+        font-size: 20px;
+    }
+
+    footer{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        padding-left: 30px;
+    }
+    footer ul{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        
+    }
+    footer ul li{
+        width: 40%;
+    }
+    footer ul li ul{
+        display: flex;
+        flex-direction: column;
+        justify-content: start;
+        align-items: start;
+    }
+    footer ul li ul li{
+        width: 100%;
+    }
+
+    .getComback .header_text{
+        font-size: 25px;
+    }
+}
+
+@media(max-width:700px){
+    footer{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        padding-left: 0px;
+    }
+    footer ul{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin: 10px;
+        
+    }
+    footer ul li{
+        width: 30%;
+    }
+    footer ul li ul{
+        display: flex;
+        flex-direction: column;
+        justify-content: start;
+        align-items: start;
+    }
+    footer ul li ul li a{
+        display: block;
+        width: 100%;
+        font-size: 14px;
+    }
+
+    .getComback{
+        height: 210px;
+    }
+    .getComback .header_text{
+        font-size: 22px;
+        width: 70%;
+        text-align: center;
+    }
+}
+
+@media(max-width:500px){
+    header .navbar{
+        width: 60%;
+    }
+    header .logo{
+        font-size: 20px;
+    }
+    .search{
+        flex-direction: column;
+        width: 98%;
+    }
+
+    main .itineraries .item_continer .item{
+        flex-direction: column;
+    }
+    main .itineraries .item_continer .item .card{
+        width: 100%;
+    }
+    main .itineraries .header_text{
+        font-size: 20px;
+    }
+
+    main .soloTrip .text .header_text{
+        font-size: 20px;
+    }
+
+    main .exploreByInterest .item{
+        width: 100%;
+        flex-direction: column;
+    }
+
+    footer{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        padding-left: 0px;
+    }
+}
+
+@media(max-width:400px){
+    footer ul{
+        width: 100%;
+        margin: 10px;
+        
+    }
+    footer ul li{
+        font-size: 20px;
+    }
+    footer ul li ul li a{
+        display: block;
+        width: 100%;
+        font-size: 12px;
+        margin: -2px;
+    }
+}

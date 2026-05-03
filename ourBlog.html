@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our_Blog</title>
+    <link rel="stylesheet" href="ourBlogStyle.css">
+</head>
+<body>
+    
+    <header>
+        <a class="logo" href="#">Logo</a>
+        <input type="checkbox" id="menu">
+        <label for="menu">Menu</label>
+        <nav class="navbar">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li>
+                    <a href="#">Destination</a>
+                    <ul>
+                        <li><a href="Distenation_Euroupe.html"><span class="tap"></span> Europe</a></li>
+                        <li><a href="Distenation_Australia.html"><span class="tap"></span> Australia</a></li>
+                        <li><a href="Distenation_Asean.html"><span class="tap"></span> Asia</a></li>
+                        <li><a href="Distenation_NorthAfrica.html"><span class="tap"></span>Switzerland</a></li>
+                        <li><a href="Distenation_Africa.html"><span class="tap"></span>Africa</a></li>
+                    </ul>
+                </li>
+                <li><a href="aboutUs.html">About</a></li>
+                <li><a href="ourBlog.html">Blog</a></li>
+                <li><a href="#">Contact</a>
+                    <ul>
+                        <li><a href="Contact_Us.html"><span class="tap"></span> Contact Us</a></li>
+                        <li><a href="MyContact.html"><span class="tap"></span> Contact Me</a></li>
+                    </ul>
+                </li>
+                <li class="btn"><a href="#">Language</a>
+                    <ul>
+                        <li><a href="kh-ourBlog.html"><span class="tap"></span> Khmer</a></li>
+                        <li><a href="ourBlog.html"><span class="tap"></span> English</a></li>
+                    </ul>
+                </li>
+                <li class="btn"><button class="btn-login" onclick="loginBtn()">Login</button></li>
+            </ul>
+        </nav>
+
+        <div class="form formHidden" id="form">
+            <p>Login</p>
+            <form>
+                <label>Email: </label>
+                <input id="email" type="email" placeholder="Enter Your Email..." required>
+    
+                <label>Password: </label>
+                <input id="pass" type="password" placeholder="Enter Your Password..." required>
+    
+                <button class="btn-login" type="submit" onclick="btnLogin()">Login</button>
+                <p>-------------- or --------------</p>
+    
+                <div class="toOthers">
+                    <button id="facebook">Login With Facebook</button>
+                    <button id="google">Login With Google</button>
+                    <button id="apple">Login With Apple</button>
+                </div>
+                <butaton onclick="closeBtn()" id="close">Close</butaton>
+            </form>
+        </div>
+    </header>
+
+    <div class="cover">
+        <p class="header_text">Our Blog</p>
+        <p class="text">Travel Blog & Stories</p>
+    </div>
+
+    <div class="search">
+        <div class="searchpart">
+            <input type="text" placeholder="Search Treavel...">
+            <input type="text" placeholder="Categories">
+        </div>
+        <div class="searchpart">
+            <input type="text" placeholder="Most Popular">
+            <a href="#"><button type="submit">Explore</button></a>
+        </div>
+    </div>
+
+    <main>
+        <div class="soloTrip">
+            <div class="image">
+                <img src="Image/OurPageSoloTrip.jpg" alt="" width="100%">
+            </div>
+            <div class="text">
+                <p class="header_text">How to Prepare for First Solo Trip</p>
+                <p class="text-1">
+                    Traveling alone is an exciting challenge! Here are essential tips to help you enjoy a safe and unforgettable solo adventure.
+                </p>
+            </div>
+        </div>
+
+        <div class="itineraries">
+            <p class="header_text">Itineraries curated by our insiders</p>
+            <div class="item_continer">
+                <div class="item">
+                    <div class="card" onclick="shoMessage()">
+                        <img src="Image/OurPageFoodsInFrance.jpg" alt="" width="100%">
+                        <div class="profile_container">
+                            <p class="text">3days in San Francisco for Foodies</p>
+                            <div class="profile">
+                                <img class="pro_image" src="Image/profile-4.jpg" alt="">
+                                <p class="name">Joronai Kmeow</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card" onclick="shoMessage()">
+                        <img src="Image/ourOageRome.jpg" alt="" width="100%">
+                        <div class="profile_container">
+                            <p class="text">3days in Rome for Families</p>
+                            <div class="profile">
+                                <img class="pro_image" src="Image/profile-3.jpg" alt="">
+                                <p class="name">Bopha Seiha</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="item">
+                    <div class="card" onclick="shoMessage()">
+                        <img src="Image/ourPageLondon.jpg" alt="" width="100%">
+                        <div class="profile_container">
+                            <p class="text">3days in London for the First Time</p>
+                            <div class="profile">
+                                <img class="pro_image" src="Image/profile-2.jpg" alt="">
+                                <p class="name">Kanha Soneat</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card" onclick="shoMessage()">
+                        <img src="Image/ourPageParis.jpg" alt="" width="100%">
+                        <div class="profile_container">
+                            <p class="text">3days in Paris for the First Time</p>
+                            <div class="profile">
+                                <img class="pro_image" src="Image/profile-1.jpg" alt="">
+                                <p class="name">Sovat Muni</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="exploreByInterest-text">
+            <p class="header_text">Explore By Interest</p>
+        </div>
+        <div class="exploreByInterest">
+            
+            <div class="item">
+                <div class="card" onclick="shoMessage()">
+                    <img src="Image/our1-artAndCurlture.jpg" alt="">
+                    <p class="name">Art and Culture</p>
+                </div>
+                <div class="card" onclick="shoMessage()">
+                    <img src="Image/our4-foodAndDrink.jpg" alt="">
+                    <p class="name">Foods and Drink</p>
+                </div>
+            </div>
+
+            <div class="item">
+                <div class="card" onclick="shoMessage()">
+                    <img src="Image/our2-nationalpark.jpg" alt="">
+                    <p class="name">National Park</p>
+                </div>
+                <div class="card" onclick="shoMessage()">
+                    <img src="Image/our5-sea.jpg" alt="">
+                    <p class="name">Sea</p>
+                </div>
+            </div>
+
+            <div class="item">
+                <div class="card" onclick="shoMessage()">
+                    <img src="Image/our3-musuem.jpg" alt="">
+                    <p class="name">Musuem</p>
+                </div>
+                <div class="card" onclick="shoMessage()">
+                    <img src="Image/our6-city.jpg" alt="">
+                    <p class="name">City</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="itineraries">
+            <p class="header_text">Top stories from around the world</p>
+            <div class="item_continer">
+                <div class="item">
+                    <div class="card" onclick="shoMessage()">
+                        <img src="Image/our-1Bioluminescent Bays.jpg" alt="" width="100%">
+                        <div class="profile_container">
+                            <p class="text">9 of the Best Bioluminescent in World</p>
+                            <div class="profile">
+                                <img class="pro_image" src="Image/profile-5.jpg" alt="">
+                                <p class="name">Palla</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card" onclick="shoMessage()">
+                        <img src="Image/our-2.jpg" alt="" width="100%">
+                        <div class="profile_container">
+                            <p class="text">15 of the Top Stargazing Experiences</p>
+                            <div class="profile">
+                                <img class="pro_image" src="Image/profile-6.jpg" alt="">
+                                <p class="name">But Heyha</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="item">
+                    <div class="card" onclick="shoMessage()">
+                        <img src="Image/our-3wednesday.jpg" alt="" width="100%">
+                        <div class="profile_container">
+                            <p class="text">Travel Like Wednesday at These Gothic</p>
+                            <div class="profile">
+                                <img class="pro_image" src="Image/profile-7.gif" alt="">
+                                <p class="name">Muy Muy</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card" onclick="shoMessage()">
+                        <img src="Image/our-4noth-africa.jpg" alt="" width="100%">
+                        <div class="profile_container">
+                            <p class="text">Where To Go Fossil Hunting in America</p>
+                            <div class="profile">
+                                <img class="pro_image" src="Image/profile-8.jpg" alt="">
+                                <p class="name">Chan Muny</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+         <div class="exploreByInterest-text">
+            <p class="header_text">Featured articles</p>
+        </div>
+        <div class="exploreByInterest">
+            
+            <div class="item">
+                <div class="card" onclick="shoMessage()">
+                    <img src="Image/blog-teamwork.jpg" alt="">
+                    <p class="name">Teamwork</p>
+                </div>
+                <div class="card" onclick="shoMessage()">
+                    <img src="Image/blog-ourJourney.jpg" alt="">
+                    <p class="name">Our Journey</p>
+                </div>
+            </div>
+
+            <div class="item">
+                <div class="card" onclick="shoMessage()">
+                    <img src="Image/blog-career.jpg" alt="">
+                    <p class="name">Our career Growth</p>
+                </div>
+                <div class="card" onclick="shoMessage()">
+                    <img src="Image/blog-welcome.jpg" alt="">
+                    <p class="name">Welcome</p>
+                </div>
+            </div>
+
+            <div class="item">
+                <div class="card" onclick="shoMessage()">
+                    <img src="Image/blog-discover.jpg" alt="">
+                    <p class="name">Discover</p>
+                </div>
+                <div class="card" onclick="shoMessage()">
+                    <img src="Image/blog-data-analyst.jpg" alt="">
+                    <p class="name">Data Analyst</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="itineraries">
+            <p class="header_text">Responsible Travel</p>
+            <div class="item_continer">
+                <div class="item">
+                    <div class="card" onclick="shoMessage()">
+                        <img src="Image/blog-5 of the Best Sustainable Travel.jpg" alt="" width="100%">
+                        <div class="profile_container">
+                            <p class="text">5 of the Best Sustainable Travel</p>
+                            <div class="profile">
+                                <img class="pro_image" src="Image/profile-8.jpg" alt="">
+                                <p class="name">John</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card" onclick="shoMessage()">
+                        <img src="Image/blog-6 ways to Minimize Tourism.jpg" alt="" width="100%">
+                        <div class="profile_container">
+                            <p class="text">6 ways to Minimize Tourism.jpg</p>
+                            <div class="profile">
+                                <img class="pro_image" src="Image/profile-1.jpg" alt="">
+                                <p class="name">Liza</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="item">
+                    <div class="card" onclick="shoMessage()">
+                        <img src="Image/blog-Plinia, The Jazz Singer in Dublin.jpg" alt="" width="100%">
+                        <div class="profile_container">
+                            <p class="text">Plinia, The Jazz Singer in Dublin.jpg</p>
+                            <div class="profile">
+                                <img class="pro_image" src="Image/profile-2.jpg" alt="">
+                                <p class="name">Plinia</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card" onclick="shoMessage()">
+                        <img src="Image/blog-The Swimming Traveler in Seoul.jpg" alt="" width="100%">
+                        <div class="profile_container">
+                            <p class="text">The Swimming Traveler in Seoul</p>
+                            <div class="profile">
+                                <img class="pro_image" src="Image/profile-4.jpg" alt="">
+                                <p class="name">Ho jon</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="getComback">
+            <p class="header_text">Did not Find What are You Looking for? No Worries!</p>
+            <button>Get Explore’s Comeback ></button>
+        </div>
+    </main>
+
+    <div class="message none" id="message">
+        <p>In Development</p>
+        <button onclick="btn_messageClose()">OK</button>
+    </div>
+    
+    <footer>
+        <ul>
+            <li>Contact
+                <ul>
+                    <li><a href="">081 236 644</a></li>
+                    <li><a href="">Email</a></li>
+                    <li><a href="">Chat With Us</a></li>
+                    <li><a href="">Phnom Pehn, Cambodia</a></li>
+                </ul>
+            </li>
+            <li>Interests
+                <ul>
+                    <li><a href="">Adenture Travel</a></li>
+                    <li><a href="">Art and Culture</a></li>
+                    <li><a href="">Beaches, Islands</a></li>
+                    <li><a href="">Family Holiday</a></li>
+                    <li><a href="">Foods, Drinks</a></li>
+                </ul>
+            </li>
+            <li>Destination
+                <ul>
+                    <li><a href="Distenation_Asean.html">Asean</a></li>
+                    <li><a href="Distenation_Euroupe.html">Europe</a></li>
+                    <li><a href="Distenation_Africa.html">Africa</a></li>
+                    <li><a href="Distenation_Australia.html">Australia</a></li>
+                    <li><a href="Distenation_NorthAfrica.html">Switzerland</a></li>
+                </ul>
+            </li>
+            <li>Quick Links
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="aboutUs.html">About</a></li>
+                    <li><a href="ourBlog.html">Blog</a></li>
+                    <li><a href="Contact_Us.html">Contact</a></li>
+                    <li><a href="MyContact.html">Contact Me</a></li>
+                </ul>
+            </li>
+        </ul>
+    </footer>
+    
+    <script>
+        // Form Login
+        const form = document.getElementById("form");
+        const email = document.getElementById("email");
+        const pass = document.getElementById("form");
+        function loginBtn(){
+            form.classList.add("showForm");
+        }
+        function closeBtn(){
+            form.classList.remove("showForm");
+        }
+
+        //Information Form
+        function bookNowBtn(){
+            document.getElementById("formInformation").classList.remove("hidden");
+            document.body.style.overflowY = `hidden`;
+        }
+        function infoomationCloseBtn(){
+            document.getElementById("formInformation").classList.add("hidden");
+            document.body.style.overflowY = `scroll`;
+        }
+
+        //development
+
+        function developItem(){
+            document.getElementById("formdevelop").classList.remove("hidden")
+            document.body.style.overflowY = `hidden`;
+        }
+        function btnOk(){
+            document.getElementById("formdevelop").classList.add("hidden")
+            document.body.style.overflowY = `scroll`;
+        }
+
+
+        function shoMessage(){
+            document.getElementById("message").classList.remove("none");
+            document.body.style.overflow = `hidden`;
+        }
+        function btn_messageClose(){
+            document.getElementById("message").classList.add("none");
+            document.body.style.overflow = `scroll`;
+        }
+    </script>
+</body>
+</html>

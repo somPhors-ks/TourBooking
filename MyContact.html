@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Me</title>
+    <link rel="stylesheet" href="Mycontact.css">
+</head>
+<body>
+    
+    <header>
+        <a class="logo" href="#">Logo</a>
+        <input type="checkbox" id="menu">
+        <label for="menu">Menu</label>
+        <nav class="navbar">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li>
+                    <a href="#">Destination</a>
+                    <ul>
+                        <li><a href="Distenation_Euroupe.html"><span class="tap"></span> Europe</a></li>
+                        <li><a href="Distenation_Australia.html"><span class="tap"></span> Australia</a></li>
+                        <li><a href="Distenation_Asean.html"><span class="tap"></span> Asia</a></li>
+                        <li><a href="Distenation_NorthAfrica.html"><span class="tap"></span>Switzerland</a></li>
+                        <li><a href="Distenation_Africa.html"><span class="tap"></span>Africa</a></li>
+                    </ul>
+                </li>
+                <li><a href="aboutUs.html">About</a></li>
+                <li><a href="ourBlog.html">Blog</a></li>
+                <li><a href="#">Contact</a>
+                    <ul>
+                        <li><a href="Contact_Us.html"><span class="tap"></span> Contact Us</a></li>
+                        <li><a href="MyContact.html"><span class="tap"></span> Contact Me</a></li>
+                    </ul>
+                </li>
+                <li class="btn"><a href="#">Language</a>
+                    <ul>
+                        <li><a href="kh-MyContact.html"><span class="tap"></span> Khmer</a></li>
+                        <li><a href="MyContact.html"><span class="tap"></span> English</a></li>
+                    </ul>
+                </li>
+                <li class="btn"><button class="btn-login" onclick="loginBtn()">Login</button></li>
+            </ul>
+        </nav>
+
+        <div class="form formHidden" id="form">
+            <p>Login</p>
+            <form>
+                <label>Email: </label>
+                <input id="email" type="email" placeholder="Enter Your Email..." required>
+    
+                <label>Password: </label>
+                <input id="pass" type="password" placeholder="Enter Your Password..." required>
+    
+                <button class="btn-login" type="submit" onclick="btnLogin()">Login</button>
+                <p>-------------- or --------------</p>
+    
+                <div class="toOthers">
+                    <button id="facebook">Login With Facebook</button>
+                    <button id="google">Login With Google</button>
+                    <button id="apple">Login With Apple</button>
+                </div>
+                <butaton onclick="closeBtn()" id="close">Close</butaton>
+            </form>
+        </div>
+    </header>
+
+    <div class="contianer-info">
+        <p class="headerText main-text">My Contact</p>
+        <div class="information">
+            <div class="item-1">
+                <div class="image">
+                    <!-- <img src="Image/mypic1.jpg" alt=""> -->
+                    <div class="image-bg"></div>
+                </div>
+                <div class="info">
+                    <p class="headerText">Contact me</p>
+                    <div class="info-item">081 236 644</div>
+                    <div class="info-item">Phnom Pehn</div>
+                    <div class="info-item">Email</div>
+                    <div class="info-item">Telegram</div>
+                </div>
+            </div>
+
+            <div class="item-2">
+                <div class="name">
+                    <p class="headerText">Yorn Somphors</p>
+                    <div class="text-animation">
+                        I Am a-<span class="animation"></span>
+                    </div>
+                    <p align="justify">
+                        <span style="margin-left: 40px;"></span>
+                        I'm a Management Information System student who loves programming. I enjoy coding, creating new systems, and learning how technology can solve real problems.
+                    </p>
+                </div>
+                <div class="add">
+                    <p class="headerText">My Info</p>
+                    <div class="info-item">
+                        <p class="">Address:</p>
+                        <p class="">Phnom Pehn</p>
+                    </div>
+                    <div class="info-item">
+                        <p class="">City: </p>
+                        <p class="">Phnom Pehn</p>
+                    </div>
+                    <div class="info-item">
+                        <p class="">Country: </p>
+                        <p class="">Cambodia</p>
+                    </div>
+                    <div class="info-item">
+                        <p class="">Home Town: </p>
+                        <p class="">Takeo</p>
+                    </div>
+                    <div class="info-item">
+                        <p class="">Job: </p>
+                        <p class="">Student</p>
+                    </div>
+                    <div class="info-item">
+                        <p class="">Phone: </p>
+                        <p class="">081 236 644</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="item-3">
+                <div class="form-info">
+                    <p class="headerText">Sent a Message</p>
+                    <form action="">
+                        <label for="">Your Name: </label>
+                        <input type="text" placeholder="Enter Name">
+
+                        <label for="">Your Email: </label>
+                        <input type="text" placeholder="Enter Email">
+
+                        <label for="">Message: </label>
+                        <textarea name="" id="" rows="4" placeholder="Question, Hello..."></textarea>
+                        <button type="submit" class="btn-message">Send Message</button>
+                    </form>
+                </div>
+                <div class="social">
+                    <p class="headerText">More Info</p>
+                    <div class="social-item">
+                        <a href="https://web.facebook.com/yorn.somphors.479775" target="_blank"><div class="item">Facebook</div></a>
+                        <a href="https://www.tiktok.com/@somphors940" target="_blank"><div class="item">TikTok</div></a>
+                        <a href="https://www.instagram.com/phors_akaza/?hl=en" target="_blank"><div class="item">Instagram</div></a>
+                        <a href="https://t.me/phoors" target="_blank"><div class="item">Telegram</div></a>
+                        <a href=""><div class="item">Email</div></a>
+                        <a href=""><div class="item">Twitter</div></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+
+
+    <footer>
+        <ul>
+            <li>Contact
+                <ul>
+                    <li><a href="">081 236 644</a></li>
+                    <li><a href="">Email</a></li>
+                    <li><a href="">Chat With Us</a></li>
+                    <li><a href="">Phnom Pehn, Cambodia</a></li>
+                </ul>
+            </li>
+            <li>Interests
+                <ul>
+                    <li><a href="">Adenture Travel</a></li>
+                    <li><a href="">Art and Culture</a></li>
+                    <li><a href="">Beaches, Islands</a></li>
+                    <li><a href="">Family Holiday</a></li>
+                    <li><a href="">Foods, Drinks</a></li>
+                </ul>
+            </li>
+            <li>Destination
+                <ul>
+                    <li><a href="Distenation_Asean.html">Asean</a></li>
+                    <li><a href="Distenation_Euroupe.html">Europe</a></li>
+                    <li><a href="Distenation_Africa.html">Africa</a></li>
+                    <li><a href="Distenation_Australia.html">Australia</a></li>
+                    <li><a href="Distenation_NorthAfrica.html">Switzerland</a></li>
+                </ul>
+            </li>
+            <li>Quick Links
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="aboutUs.html">About</a></li>
+                    <li><a href="ourBlog.html">Blog</a></li>
+                    <li><a href="Contact_Us.html">Contact</a></li>
+                    <li><a href="MyContact.html">Contact Me</a></li>
+                </ul>
+            </li>
+        </ul>
+    </footer>
+
+    <marquee behavior="" direction="" class="marquee">
+        Develop by student Yorn Somphors / Major: Management Information System / SETEC Institute / 1st year, 2nd semester / subject: Web Develoment I / Teach by teacher Ry Visan / Project: Tour Booking Website (Final Project).
+    </marquee>
+
+    <script>
+        // Form Login
+        const form = document.getElementById("form");
+        const email = document.getElementById("email");
+        const pass = document.getElementById("form");
+        function loginBtn(){
+            form.classList.add("showForm");
+        }
+        function closeBtn(){
+            form.classList.remove("showForm");
+        }
+
+        //Information Form
+        function bookNowBtn(){
+            document.getElementById("formInformation").classList.remove("hidden");
+            document.body.style.overflowY = `hidden`;
+        }
+        function infoomationCloseBtn(){
+            document.getElementById("formInformation").classList.add("hidden");
+            document.body.style.overflowY = `scroll`;
+        }
+
+        //development
+
+        function developItem(){
+            document.getElementById("formdevelop").classList.remove("hidden")
+            document.body.style.overflowY = `hidden`;
+        }
+        function btnOk(){
+            document.getElementById("formdevelop").classList.add("hidden")
+            document.body.style.overflowY = `scroll`;
+        }
+    </script>
+</body>
+</html>

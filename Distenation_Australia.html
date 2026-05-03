@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Distenation_Australia</title>
+    <link rel="stylesheet" href="Distenation_AustraliaStyle.css">
+</head>
+<body>
+    
+    <header>
+        <a class="logo" href="#">Logo</a>
+        <input type="checkbox" id="menu">
+        <label for="menu">Menu</label>
+        <nav class="navbar">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li>
+                    <a href="#">Destination</a>
+                    <ul>
+                        <li><a href="Distenation_Euroupe.html"><span class="tap"></span> Europe</a></li>
+                        <li><a href="Distenation_Australia.html"><span class="tap"></span> Australia</a></li>
+                        <li><a href="Distenation_Asean.html"><span class="tap"></span> Asia</a></li>
+                        <li><a href="Distenation_NorthAfrica.html"><span class="tap"></span>Switzerland</a></li>
+                        <li><a href="Distenation_Africa.html"><span class="tap"></span>Africa</a></li>
+                    </ul>
+                </li>
+                <li><a href="aboutUs.html">About</a></li>
+                <li><a href="ourBlog.html">Blog</a></li>
+                <li><a href="#">Contact</a>
+                    <ul>
+                        <li><a href="Contact_Us.html"><span class="tap"></span> Contact Us</a></li>
+                        <li><a href="MyContact.html"><span class="tap"></span> Contact Me</a></li>
+                    </ul>
+                </li>
+                <li class="btn"><a href="#">Language</a>
+                    <ul>
+                        <li><a href="kh-Distenation_Australia.html"><span class="tap"></span> Khmer</a></li>
+                        <li><a href="Distenation_Australia.html"><span class="tap"></span> English</a></li>
+                    </ul>
+                </li>
+                <li class="btn"><button class="btn-login" onclick="loginBtn()">Login</button></li>
+            </ul>
+        </nav>
+
+        <div class="form formHidden" id="form">
+            <p>Login</p>
+            <form>
+                <label>Email: </label>
+                <input id="email" type="email" placeholder="Enter Your Email..." required>
+    
+                <label>Password: </label>
+                <input id="pass" type="password" placeholder="Enter Your Password..." required>
+    
+                <button class="btn-login" type="submit" onclick="btnLogin()">Login</button>
+                <p>-------------- or --------------</p>
+    
+                <div class="toOthers">
+                    <button id="facebook">Login With Facebook</button>
+                    <button id="google">Login With Google</button>
+                    <button id="apple">Login With Apple</button>
+                </div>
+                <butaton onclick="closeBtn()" id="close">Close</butaton>
+            </form>
+        </div>
+    </header>
+
+    <div class="coverPage"></div>
+
+    <main>
+        <div class="box_header">
+            <div class="box" onclick="loginBtn()">
+                <img src="Image/australia-box-header1.jpg" alt="">
+                <p>Come and say G'day</p>
+            </div>
+            <div class="box" onclick="loginBtn()">
+                <img src="Image/australia-box-header2.jpg" alt="">
+                <p>What's On</p>
+            </div>
+            <div class="box" onclick="loginBtn()">
+                <img src="Image/australia-box-header3.jpg" alt="">
+                <p>Trips and itineraries</p>
+            </div>
+            <div class="box" onclick="loginBtn()">
+                <img src="Image/australia-box-header4.jpg" alt="">
+                <p>Travel packages</p>
+            </div>
+        </div>
+
+        <div class="assessible" onclick="loginBtn()">
+            <div class="text">
+                <p>
+                    Accessible travel around Australia
+                </p>
+                <button>Learn More</button>
+            </div>
+        </div>
+
+        <div class="topPlace">
+            <p class="header-Text">Top Place to go in Australia</p>
+            <div class="containerTopPlace">
+
+                <div class="partItem">
+                    <div class="card" onclick="loginBtn()">
+                        <img src="Image/australia-topplace-Ski.jpg" alt="">
+                        <p>Perisher Ski Resort</p>
+                    </div>
+                    <div class="card" onclick="loginBtn()">
+                        <img src="Image/australia-topplace-Hobart.jpg" alt="">  
+                        <p>Hobart</p>
+                    </div>
+                </div>
+
+                <div class="partItem">
+                    <div class="card" onclick="loginBtn()">
+                        <img src="Image/australia-topplace-Brisbane.jpg" alt="">
+                        <p>Brisbane</p>
+                    </div>
+                    <div class="card" onclick="loginBtn()">
+                        <img src="Image/australia-topplace-Sydney.jpg" alt="">
+                        <p>Sydney</p>
+                    </div>
+                </div>
+
+                <div class="partItem">
+                    <div class="card" onclick="loginBtn()">
+                        <img src="Image/australia-topplace-The Indian Pacific.jpg" alt="">
+                        <p>The Indian Pacific</p>
+                    </div>
+                    <div class="card" onclick="loginBtn()">
+                        <img src="Image/australia-topplace-The Kimberley.jpg" alt="">
+                        <p>The Kimberley</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="topPlace">
+            <p class="header-Text">Top things to do in Australia</p>
+            <div class="containerTopPlace">
+
+                <div class="partItem">
+                    <div class="card" onclick="loginBtn()">
+                        <img src="Image/australia-topplace-Remarkable Rocks.jpg" alt="">
+                        <p>Remarkable Rocks</p>
+                    </div>
+                    <div class="card" onclick="loginBtn()">
+                        <img src="Image/australia-topplace-Fill your own seafood basket.jpg" alt="">  
+                        <p>Own seafood basket</p>
+                    </div>
+                </div>
+
+                <div class="partItem">
+                    <div class="card" onclick="loginBtn()">
+                        <img src="Image/australia-topplace-Join a horse race.jpg" alt="">
+                        <p>Join a horse race</p>
+                    </div>
+                    <div class="card" onclick="loginBtn()">
+                        <img src="Image/australia-topplace-Mornington Peninsula.jpg" alt="">
+                        <p>Mornington</p>
+                    </div>
+                </div>
+
+                <div class="partItem">
+                    <div class="card" onclick="loginBtn()">
+                        <img src="Image/australia-topplace-A spiritual journey in the outback.jpg" alt="">
+                        <p>Journey-outback</p>
+                    </div>
+                    <div class="card" onclick="loginBtn()">
+                        <img src="Image/australia-topplace-Raymond Island.jpg" alt="">
+                        <p>Raymond Island</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="articles">
+            <p class="headerText">More articles like this</p>
+            <div class="item_container">
+                <div class="card" onclick="loginBtn()">
+                    <p class="text1">Things to do</p>
+                    <img src="Image/australia-article-image1.jpg" alt="">
+                    <p class="text2">Winery Experiences Australia</p>
+                </div>
+                <div class="card" onclick="loginBtn()">
+                    <p class="text1">Things to do</p>
+                    <img src="Image/australia-article-image2.jpg" alt="">
+                    <p class="text2">with these 5 foodie road trips</p>
+                </div>
+                <div class="card" onclick="loginBtn()">
+                    <p class="text1">Things to do</p>
+                    <img src="Image/australia-article-image3.jpg" alt="">
+                    <p class="text2">Australia's bucket list food</p>
+                </div>
+                <div class="card" onclick="loginBtn()">
+                    <p class="text1">Things to do</p>
+                    <img src="Image/australia-article-image4.jpg" alt="">
+                    <p class="text2">Shuck fresh oysters</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <ul>
+            <li>Contact
+                <ul>
+                    <li><a href="">081 236 644</a></li>
+                    <li><a href="">Email</a></li>
+                    <li><a href="">Chat With Us</a></li>
+                    <li><a href="">Phnom Pehn, Cambodia</a></li>
+                </ul>
+            </li>
+            <li>Interests
+                <ul>
+                    <li><a href="">Adenture Travel</a></li>
+                    <li><a href="">Art and Culture</a></li>
+                    <li><a href="">Beaches, Islands</a></li>
+                    <li><a href="">Family Holiday</a></li>
+                    <li><a href="">Foods, Drinks</a></li>
+                </ul>
+            </li>
+            <li>Destination
+                <ul>
+                    <li><a href="Distenation_Asean.html">Asean</a></li>
+                    <li><a href="Distenation_Euroupe.html">Europe</a></li>
+                    <li><a href="Distenation_Africa.html">Africa</a></li>
+                    <li><a href="Distenation_Australia.html">Australia</a></li>
+                    <li><a href="Distenation_NorthAfrica.html">Switzerland</a></li>
+                </ul>
+            </li>
+            <li>Quick Links
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="aboutUs.html">About</a></li>
+                    <li><a href="ourBlog.html">Blog</a></li>
+                    <li><a href="Contact_Us.html">Contact</a></li>
+                    <li><a href="MyContact.html">Contact Me</a></li>
+                </ul>
+            </li>
+        </ul>
+    </footer>
+    
+    <div class="development" id="development">
+        In Development
+        <button onclick="btn_ok()">OK</button>
+    </div>
+    <script>
+        document.getElementById("development").style.display = `none`;
+
+        function loginBtn(){
+            document.getElementById("development").style.display = `flex`;
+            document.body.style.overflow = `hidden`;
+        }
+        function btn_ok(){
+            document.getElementById("development").style.display = `none`;
+            document.body.style.overflow = `scroll`;
+        }
+    </script>
+</body>
+</html>

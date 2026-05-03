@@ -1,0 +1,2376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Distenation_Asean</title>
+    <link rel="stylesheet" href="kh-Distenation_Style.css">
+</head>
+<body>
+    
+    <header>
+        <a class="logo" href="#">Logo</a>
+        <input type="checkbox" id="menu">
+        <label for="menu">ម៉ីនុយ</label>
+        <nav class="navbar">
+            <ul>
+                <li><a href="kh-index.html">ទំព័រដើម</a></li>
+                <li>
+                    <a href="#">គោលដៅ</a>
+                    <ul>
+                        <li><a href="kh-Distenation_Euroupe.html"><span class="tap"></span>អឺរ៉ុប</a></li>
+                        <li><a href="kh-Distenation_Australia.html"><span class="tap"></span>អូស្រ្តាលី</a></li>
+                        <li><a href="kh-Distenation_Asean.html"><span class="tap"></span>អាស៊ី</a></li>
+                        <li><a href="kh-Distenation_NorthAfrica.html"><span class="tap"></span>ស្វីស</a></li>
+                        <li><a href="kh-Distenation_Africa.html"><span class="tap"></span>អាហ្រិក</a></li>
+                    </ul>
+                </li>
+                <li id="inPage"><a href="kh-aboutUs.html">អំពី</a></li>
+                <li><a href="kh-ourBlog.html">ប្លុក</a></li>
+                <li><a href="#">ទំនាក់ទំនង</a>
+                    <ul>
+                        <li><a href="kh-Contact_Us.html"><span class="tap"></span>ទំនាក់ទំនងយើង</a></li>
+                        <li><a href="kh-MyContact.html"><span class="tap"></span>ទំនាក់ទំនងខ្ញុំ</a></li>
+                    </ul>
+                </li>
+                <li class="btn"><a href="#">ភាសា</a>
+                    <ul>
+                        <li><a href="kh-Distenation_Asean.html"><span class="tap"></span>ខ្មែរ</a></li>
+                        <li><a href="Distenation_Asean.html"><span class="tap"></span>អង់គ្លេស</a></li>
+                    </ul>
+                </li>
+                <li class="btn"><button class="btn-login" onclick="loginBtn()">Login</button></li>
+            </ul>
+        </nav>
+
+        <div class="form formHidden" id="form">
+            <form>
+                <label>អ៊ីមែល: </label>
+                <input id="email" type="email" placeholder="Enter Your Email..." required>
+    
+                <label>លេខសម្ងាត់: </label>
+                <input id="pass" type="password" placeholder="Enter Your Password..." required>
+    
+                <button class="btn-login" type="submit" onclick="btnLogin()">Login</button>
+                <p>-------------- ឬ --------------</p>
+    
+                <div class="toOthers">
+                    <button id="facebook">ចូលជាមួយ Facebook</button>
+                    <button id="google">ចូលជាមួយ Google</button>
+                    <button id="apple">ចូលជាមួយ Apple</button>
+                </div>
+                <butaton onclick="closeBtn()" id="close">បិទ</butaton>
+            </form>
+        </div>
+    </header>
+
+    <div class="coverPage">
+        <div class="container">
+            <p>យើងនៅទីនេះដើម្បីនាំអ្នក</p>
+            <p id="text2">ទៅកាន់កន្លែងដែលអ្នកនឹងស្រឡាញ់</p>
+        </div>
+    </div>
+
+    <div class="coutryName">
+        <ul>
+            <li><a href="#tojapan">ជប៉ុន</a></li>
+            <li><a href="#tonepal">នេប៉ាល់</a></li>
+            <li><a href="#tochina">ប្រទេសចិន</a></li>
+            <li><a href="#toturkey">តួកគី</a></li>
+            <li><button>មើលបន្ថែម></button></li>
+        </ul>
+    </div>
+
+    <section class="mainCountry">
+        <div class="headertext">
+            <p id="tojapan" class="Text">ស្វែងយល់នៅប្រទេសជប៉ុន</p>
+        </div>
+        <div class="container">
+            <div class="choice">
+                <ul>
+                    <li><button id="btn_Choice_All" onclick="btn_Choice_All()">ល្បីៗ</button></li>
+                    <li><button id="btn_Choice_Islands" onclick="btn_Choice_Islands()">កោះ</button></li>
+                    <li><button id="btn_Choice_Mountains" onclick="btn_Choice_Mountains()">ភ្នំ</button></li>
+                    <li><button id="btn_Choice_Temple" onclick="btn_Choice_Temple()">ប្រាសាទ</button></li>
+                </ul>
+            </div>
+            <div class="item choiceItem" id="choiceItemAll">
+                <button class="prev slide-btn" onclick="prevSlide()">&#10094;</button>
+                <button class="next slide-btn" onclick="nextSlide()">&#10095;</button>
+                <div class="card">
+                    <div class="image">
+                        <img src="Image/asiaImage_Mount Daisen.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Mount Daisen</p>
+                        <div class="rating">
+                            <p>វាយតម្លៃ: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">កក់ឥឡូវនេះ</button>
+                            <p>៧៥ ដុល្លារ ក្នុងម្នាក់</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="image">
+                        <img src="Image/asiaImage_Miyako-Jima Islands.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Miyako-Jima Islands</p>
+                        <div class="rating">
+                            <p>វាយតម្លៃ: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">កក់ឥឡូវនេះ</button>
+                            <p>៧៥ ដុល្លារ ក្នុងម្នាក់</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="image">
+                        <img src="Image/asiaImage_Kiyomizu-dera Temple.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Kiyomizu-dera Temple</p>
+                        <div class="rating">
+                            <p>វាយតម្លៃ: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">កក់ឥឡូវនេះ</button>
+                            <p>៧៥ ដុល្លារ ក្នុងម្នាក់</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="image">
+                        <img src="Image/asiaImage_Okinawa Islands.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Okinawa Islands</p>
+                        <div class="rating">
+                            <p>វាយតម្លៃ: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">កក់ឥឡូវនេះ</button>
+                            <p>៧៥ ដុល្លារ ក្នុងម្នាក់</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="image">
+                        <img src="Image/asiaImage_Tenryu-ji temple.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Tenryu-ji temple</p>
+                        <div class="rating">
+                            <p>វាយតម្លៃ: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">កក់ឥឡូវនេះ</button>
+                            <p>៧៥ ដុល្លារ ក្នុងម្នាក់</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="image">
+                        <img src="Image/asiaImage_Mount Tate.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Mount Tate</p>
+                        <div class="rating">
+                            <p>វាយតម្លៃ: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">កក់ឥឡូវនេះ</button>
+                            <p>៧៥ ដុល្លារ ក្នុងម្នាក់</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="item choiceItem2" id="choiceItemIsland">
+                <button class="prev slide-btn" onclick="prevSlide2()">&#10094</button>
+                <button class="next slide-btn" onclick="nextSlide2()">&#10095</button>
+                <div class="card2">
+                    <div class="image">
+                        <img src="Image/asiaImage_Miyako-Jima Islands.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Miyako-Jima Islands</p>
+                        <div class="rating">
+                            <p>វាយតម្លៃ: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">កក់ឥឡូវនេះ</button>
+                            <p>៧៥ ដុល្លារ ក្នុងម្នាក់</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card2">
+                    <div class="image">
+                        <img src="Image/asiaImage_Kouri Islands.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Kouri Islands</p>
+                        <div class="rating">
+                            <p>វាយតម្លៃ: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">កក់ឥឡូវនេះ</button>
+                            <p>៧៥ ដុល្លារ ក្នុងម្នាក់</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card2">
+                    <div class="image">
+                        <img src="Image/asiaImage_Kudaka Islands.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Kudaka Islands</p>
+                        <div class="rating">
+                            <p>វាយតម្លៃ: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">កក់ឥឡូវនេះ</button>
+                            <p>៧៥ ដុល្លារ ក្នុងម្នាក់</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card2">
+                    <div class="image">
+                        <img src="Image/asiaImage_Zamami Island.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Zamami Island</p>
+                        <div class="rating">
+                            <p>វាយតម្លៃ: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">កក់ឥឡូវនេះ</button>
+                            <p>៧៥ ដុល្លារ ក្នុងម្នាក់</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card2">
+                    <div class="image">
+                        <img src="Image/asiaImage_Okinawa Islands.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Okinawa Islands</p>
+                        <div class="rating">
+                            <p>វាយតម្លៃ: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">កក់ឥឡូវនេះ</button>
+                            <p>៧៥ ដុល្លារ ក្នុងម្នាក់</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card2">
+                    <div class="image">
+                        <img src="Image/asiaImage_Tokashiki Islands.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Tokashiki Islands</p>
+                        <div class="rating">
+                            <p>វាយតម្លៃ: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">កក់ឥឡូវនេះ</button>
+                            <p>៧៥ ដុល្លារ ក្នុងម្នាក់</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="item choiceItem3" id="choiceItemMount">
+                <button class="prev slide-btn" onclick="prevSlide3()">&#10094</button>
+                <button class="next slide-btn" onclick="nextSlide3()">&#10095</button>
+                <div class="card3">
+                    <div class="image">
+                        <img src="Image/asiaImage_Mount Bandai.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Mount Bandai</p>
+                        <div class="rating">
+                            <p>វាយតម្លៃ: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">កក់ឥឡូវនេះ</button>
+                            <p>៧៥ ដុល្លារ ក្នុងម្នាក់</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card3">
+                    <div class="image">
+                        <img src="Image/asiaImage_Mount Daisen.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Mount Daisen</p>
+                        <div class="rating">
+                            <p>វាយតម្លៃ: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">កក់ឥឡូវនេះ</button>
+                            <p>៧៥ ដុល្លារ ក្នុងម្នាក់</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card3">
+                    <div class="image">
+                        <img src="Image/asiaImage_Mount Fuji.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Mount Fuji</p>
+                        <div class="rating">
+                            <p>វាយតម្លៃ: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">កក់ឥឡូវនេះ</button>
+                            <p>៧៥ ដុល្លារ ក្នុងម្នាក់</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card3">
+                    <div class="image">
+                        <img src="Image/asiaImage_Mount Hotaka.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Mount Hotaka</p>
+                        <div class="rating">
+                            <p>វាយតម្លៃ: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">កក់ឥឡូវនេះ</button>
+                            <p>៧៥ ដុល្លារ ក្នុងម្នាក់</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card3">
+                    <div class="image">
+                        <img src="Image/asiaImage_Mount Norikura.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Mount Norikura</p>
+                        <div class="rating">
+                            <p>វាយតម្លៃ: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">កក់ឥឡូវនេះ</button>
+                            <p>៧៥ ដុល្លារ ក្នុងម្នាក់</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card3">
+                    <div class="image">
+                        <img src="Image/asiaImage_Mount Tate.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Mount Tate</p>
+                        <div class="rating">
+                            <p>វាយតម្លៃ: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">កក់ឥឡូវនេះ</button>
+                            <p>៧៥ ដុល្លារ ក្នុងម្នាក់</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="item choiceItem4" id="choiceItemTemple">
+                <button class="prev slide-btn" onclick="prevSlide4()">&#10094</button>
+                <button class="next slide-btn" onclick="nextSlide4()">&#10095</button>
+                <div class="card4">
+                    <div class="image">
+                        <img src="Image/asiaImage_Byodo-In Temple.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Byodo-In Temple</p>
+                        <div class="rating">
+                            <p>វាយតម្លៃ: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">កក់ឥឡូវនេះ</button>
+                            <p>៧៥ ដុល្លារ ក្នុងម្នាក់</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card4">
+                    <div class="image">
+                        <img src="Image/asiaImage_Tenryu-ji temple.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Tenryu-ji temple</p>
+                        <div class="rating">
+                            <p>វាយតម្លៃ: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">កក់ឥឡូវនេះ</button>
+                            <p>៧៥ ដុល្លារ ក្នុងម្នាក់</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card4">
+                    <div class="image">
+                        <img src="Image/asiaImage_Sensō-ji Temple.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Sensō-ji Temple</p>
+                        <div class="rating">
+                            <p>វាយតម្លៃ: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">កក់ឥឡូវនេះ</button>
+                            <p>៧៥ ដុល្លារ ក្នុងម្នាក់</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card4">
+                    <div class="image">
+                        <img src="Image/asiaImage_Enryaku-ji Temple.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Enryaku-ji Temple</p>
+                        <div class="rating">
+                            <p>វាយតម្លៃ: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">កក់ឥឡូវនេះ</button>
+                            <p>៧៥ ដុល្លារ ក្នុងម្នាក់</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card4">
+                    <div class="image">
+                        <img src="Image/asiaImage_Kiyomizu-dera Temple.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Kiyomizu-dera Temple</p>
+                        <div class="rating">
+                            <p>វាយតម្លៃ: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">កក់ឥឡូវនេះ</button>
+                            <p>៧៥ ដុល្លារ ក្នុងម្នាក់</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card4">
+                    <div class="image">
+                        <img src="Image/asiaImage_Toshodai-ji Temple.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Toshodai-ji Temple</p>
+                        <div class="rating">
+                            <p>វាយតម្លៃ: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">កក់ឥឡូវនេះ</button>
+                            <p>៧៥ ដុល្លារ ក្នុងម្នាក់</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="mainCountry">
+        <div class="headertext">
+            <p id="tonepal" class="Text">ស្វែងយល់នៅប្រទេសនេប៉ាល់</p>
+        </div>
+        <div class="container2">
+            <div class="choice">
+                <ul>
+                    <li><button id="btn_Choice_All2" onclick="btn_Choice_All2()">ល្បីៗ</button></li>
+                    <li><button id="btn_Choice_Mountains2" onclick="btn_Choice_Mountains2()">ភ្នំ</button></li>
+                    <li><button id="btn_Choice_Temple2" onclick="btn_Choice_Temple2()">ប្រាសាទ</button></li>
+                </ul>
+            </div>
+            <div class="item choiceItemsec2" id="choiceItemAll2">
+                <button class="prev slide-btn" onclick="prevSlidesec2()">&#10094;</button>
+                <button class="next slide-btn" onclick="nextSlidesec2()">&#10095;</button>
+                <div class="card">
+                    <div class="image">
+                        <img src="Image/Mount Everest-Nepal.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Mount Daisen</p>
+                        <div class="rating">
+                            <p>វាយតម្លៃ: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">កក់ឥឡូវនេះ</button>
+                            <p>៧៥ ដុល្លារ ក្នុងម្នាក់</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="image">
+                        <img src="Image/Kathmandu, Nepal-Temple.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Miyako-Jima Islands</p>
+                        <div class="rating">
+                            <p>វាយតម្លៃ: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">កក់ឥឡូវនេះ</button>
+                            <p>៧៥ ដុល្លារ ក្នុងម្នាក់</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="image">
+                        <img src="Image/cho-oyu-Mount-Nepal.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Kiyomizu-dera Temple</p>
+                        <div class="rating">
+                            <p>វាយតម្លៃ: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">កក់ឥឡូវនេះ</button>
+                            <p>៧៥ ដុល្លារ ក្នុងម្នាក់</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="image">
+                        <img src="Image/Lumbini-Temple-Nepal.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Okinawa Islands</p>
+                        <div class="rating">
+                            <p>វាយតម្លៃ: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">កក់ឥឡូវនេះ</button>
+                            <p>៧៥ ដុល្លារ ក្នុងម្នាក់</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="image">
+                        <img src="Image/manaslu-Mount-Nepal.png" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Tenryu-ji temple</p>
+                        <div class="rating">
+                            <p>វាយតម្លៃ: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">កក់ឥឡូវនេះ</button>
+                            <p>៧៥ ដុល្លារ ក្នុងម្នាក់</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="image">
+                        <img src="Image/Muktinath Temple, Nepal.png" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Mount Tate</p>
+                        <div class="rating">
+                            <p>វាយតម្លៃ: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">កក់ឥឡូវនេះ</button>
+                            <p>៧៥ ដុល្លារ ក្នុងម្នាក់</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="item choiceItem3sec2" id="choiceItemMount2">
+                <button class="prev slide-btn" onclick="prevSlide3sec2()">&#10094;</button>
+                <button class="next slide-btn" onclick="nextSlide3sec2()">&#10095;</button>
+                <div class="card3">
+                    <div class="image">
+                        <img src="Image/cho-oyu-Mount-Nepal.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Mount cho-oyu</p>
+                        <div class="rating">
+                            <p>វាយតម្លៃ: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">កក់ឥឡូវនេះ</button>
+                            <p>៧៥ ដុល្លារ ក្នុងម្នាក់</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card3">
+                    <div class="image">
+                        <img src="Image/manaslu-Mount-Nepal.png" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Mount manaslu</p>
+                        <div class="rating">
+                            <p>វាយតម្លៃ: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">កក់ឥឡូវនេះ</button>
+                            <p>៧៥ ដុល្លារ ក្នុងម្នាក់</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card3">
+                    <div class="image">
+                        <img src="Image/Mount Everest-Nepal.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Mount Everest</p>
+                        <div class="rating">
+                            <p>វាយតម្លៃ: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">កក់ឥឡូវនេះ</button>
+                            <p>៧៥ ដុល្លារ ក្នុងម្នាក់</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card3">
+                    <div class="image">
+                        <img src="Image/Dhaulagiri-Mount-Nepal.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Mount Dhaulagiri</p>
+                        <div class="rating">
+                            <p>វាយតម្លៃ: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">កក់ឥឡូវនេះ</button>
+                            <p>៧៥ ដុល្លារ ក្នុងម្នាក់</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card3">
+                    <div class="image">
+                        <img src="Image/Annapurna I-Mount-Nepal.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Mount Annapurna I</p>
+                        <div class="rating">
+                            <p>វាយតម្លៃ: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">កក់ឥឡូវនេះ</button>
+                            <p>៧៥ ដុល្លារ ក្នុងម្នាក់</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card3">
+                    <div class="image">
+                        <img src="Image/Kanchenjunga-Mount-Nepal.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Mount Kanchenjunga</p>
+                        <div class="rating">
+                            <p>វាយតម្លៃ: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">កក់ឥឡូវនេះ</button>
+                            <p>៧៥ ដុល្លារ ក្នុងម្នាក់</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="item choiceItem4sec2" id="choiceItemTemple2">
+                <button class="prev slide-btn" onclick="prevSlide4sec2()">&#10094;</button>
+                <button class="next slide-btn" onclick="nextSlide4sec2()">&#10095;</button>
+                <div class="card4">
+                    <div class="image">
+                        <img src="Image/Kathmandu, Nepal-Temple.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Kathmandu Temple</p>
+                        <div class="rating">
+                            <p>វាយតម្លៃ: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">កក់ឥឡូវនេះ</button>
+                            <p>៧៥ ដុល្លារ ក្នុងម្នាក់</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card4">
+                    <div class="image">
+                        <img src="Image/Lumbini-Temple-Nepal.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Lumbini temple</p>
+                        <div class="rating">
+                            <p>វាយតម្លៃ: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">កក់ឥឡូវនេះ</button>
+                            <p>៧៥ ដុល្លារ ក្នុងម្នាក់</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card4">
+                    <div class="image">
+                        <img src="Image/Maya Devi-Temple-Nepal.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Maya Devi Temple</p>
+                        <div class="rating">
+                            <p>វាយតម្លៃ: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">កក់ឥឡូវនេះ</button>
+                            <p>៧៥ ដុល្លារ ក្នុងម្នាក់</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card4">
+                    <div class="image">
+                        <img src="Image/Muktinath Temple, Nepal.png" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Muktinath Temple</p>
+                        <div class="rating">
+                            <p>វាយតម្លៃ: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">កក់ឥឡូវនេះ</button>
+                            <p>៧៥ ដុល្លារ ក្នុងម្នាក់</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card4">
+                    <div class="image">
+                        <img src="Image/Buddha Stupa-Temple-Nepal.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Buddha Stupa Temple</p>
+                        <div class="rating">
+                            <p>វាយតម្លៃ: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">កក់ឥឡូវនេះ</button>
+                            <p>៧៥ ដុល្លារ ក្នុងម្នាក់</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card4">
+                    <div class="image">
+                        <img src="Image/Swayambhu Mahachaitya-Temple-Nepal.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Swayambhu Mahachaitya Temple</p>
+                        <div class="rating">
+                            <p>វាយតម្លៃ: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">កក់ឥឡូវនេះ</button>
+                            <p>៧៥ ដុល្លារ ក្នុងម្នាក់</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>  
+    </section>
+
+    <section class="mainCountry">
+        <div class="headertext">
+            <p id="tochina" class="Text">ស្វែងយល់នៅប្រទេសចិន</p>
+        </div>
+        <div class="container3">
+            <div class="choice">
+                <ul>
+                    <li><button id="btn_Choice_AllChina" onclick="btn_Choice_AllChina()">ទាំងអស់</button></li>
+                    <li><button id="btn_Choice_IslandsChina" onclick="btn_Choice_IslandsChina()">ល្បីៗ</button></li>
+                    <li><button id="btn_Choice_MountainsChina" onclick="btn_Choice_MountainsChina()">ភ្នំ</button></li>
+                    <li><button id="btn_Choice_TempleChina" onclick="btn_Choice_TempleChina()">ប្រាសាទ</button></li>
+                </ul>
+            </div>
+            <div class="item" id="choiceItemAllsec3">
+                <button class="prev slide-btn" onclick=" prevSlide1_sec3()">&#10094;</button>
+                <button class="next slide-btn" onclick="nextSlide1_sec3()">&#10095;</button>
+                <div class="card-sec">
+                    <div class="image">
+                        <img src="Image/China-Guilin, Guangxi Province.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Guilin, Guangxi Province</p>
+                        <div class="rating">
+                            <p>វាយតម្លៃ: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">កក់ឥឡូវនេះ</button>
+                            <p>៧៥ ដុល្លារ ក្នុងម្នាក់</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-sec">
+                    <div class="image">
+                        <img src="Image/China-mount-Mount Hengshan.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Mount Hengshan</p>
+                        <div class="rating">
+                            <p>វាយតម្លៃ: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">កក់ឥឡូវនេះ</button>
+                            <p>៧៥ ដុល្លារ ក្នុងម្នាក់</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-sec">
+                    <div class="image">
+                        <img src="Image/China-tem-Double Dragon Chinese Temple.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Double Dragon Chinese Temple</p>
+                        <div class="rating">
+                            <p>វាយតម្លៃ: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">កក់ឥឡូវនេះ</button>
+                            <p>៧៥ ដុល្លារ ក្នុងម្នាក់</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-sec">
+                    <div class="image">
+                        <img src="Image/China-tem-Guangzhou.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Guangzhou Temple</p>
+                        <div class="rating">
+                            <p>វាយតម្លៃ: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">កក់ឥឡូវនេះ</button>
+                            <p>៧៥ ដុល្លារ ក្នុងម្នាក់</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-sec">
+                    <div class="image">
+                        <img src="Image/China-mount-Emei Mountain.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Emei Mountain</p>
+                        <div class="rating">
+                            <p>វាយតម្លៃ: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">កក់ឥឡូវនេះ</button>
+                            <p>៧៥ ដុល្លារ ក្នុងម្នាក់</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-sec">
+                    <div class="image">
+                        <img src="Image/China-Phuong Hoang Ancient Town.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Phuong Hoang Ancient Town</p>
+                        <div class="rating">
+                            <p>វាយតម្លៃ: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">កក់ឥឡូវនេះ</button>
+                            <p>៧៥ ដុល្លារ ក្នុងម្នាក់</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="item" id="choiceItemIslandsec3">
+                <button class="prev slide-btn" onclick="prevSlide2_sec3()">&#10094</button>
+                <button class="next slide-btn" onclick="nextSlide2_sec3()">&#10095</button>
+                <div class="card-sec2">
+                    <div class="image">
+                        <img src="Image/China-Guilin, Guangxi Province.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Guilin, Guangxi Province</p>
+                        <div class="rating">
+                            <p>វាយតម្លៃ: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">កក់ឥឡូវនេះ</button>
+                            <p>៧៥ ដុល្លារ ក្នុងម្នាក់</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-sec2">
+                    <div class="image">
+                        <img src="Image/China-Phuong Hoang Ancient Town.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Phuong Hoang Ancient Town</p>
+                        <div class="rating">
+                            <p>វាយតម្លៃ: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">កក់ឥឡូវនេះ</button>
+                            <p>៧៥ ដុល្លារ ក្នុងម្នាក់</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-sec2">
+                    <div class="image">
+                        <img src="Image/China-The Great Wall of China.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">The Great Wall of China</p>
+                        <div class="rating">
+                            <p>វាយតម្លៃ: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">កក់ឥឡូវនេះ</button>
+                            <p>៧៥ ដុល្លារ ក្នុងម្នាក់</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-sec2">
+                    <div class="image">
+                        <img src="Image/China-Tibet, Southwest China.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Tibet, Southwest</p>
+                        <div class="rating">
+                            <p>វាយតម្លៃ: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">កក់ឥឡូវនេះ</button>
+                            <p>៧៥ ដុល្លារ ក្នុងម្នាក់</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-sec2">
+                    <div class="image">
+                        <img src="Image/China-Zhangjiajie, Hunan province.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Zhangjiajie</p>
+                        <div class="rating">
+                            <p>វាយតម្លៃ: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">កក់ឥឡូវនេះ</button>
+                            <p>៧៥ ដុល្លារ ក្នុងម្នាក់</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-sec2">
+                    <div class="image">
+                        <img src="Image/China-Zhangye, Gansu Province.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Zhangye, Gansu Province</p>
+                        <div class="rating">
+                            <p>វាយតម្លៃ: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">កក់ឥឡូវនេះ</button>
+                            <p>៧៥ ដុល្លារ ក្នុងម្នាក់</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="item" id="choiceItemMountsec3">
+                <button class="prev slide-btn" onclick="prevSlide3_sec3()">&#10094</button>
+                <button class="next slide-btn" onclick="nextSlide3_sec3()">&#10095</button>
+                <div class="card-sec3">
+                    <div class="image">
+                        <img src="Image/China-mount-Emei Mountain.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Emei Mountain</p>
+                        <div class="rating">
+                            <p>វាយតម្លៃ: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">កក់ឥឡូវនេះ</button>
+                            <p>៧៥ ដុល្លារ ក្នុងម្នាក់</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-sec3">
+                    <div class="image">
+                        <img src="Image/China-mount-Mount Everest.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Mount Everest</p>
+                        <div class="rating">
+                            <p>វាយតម្លៃ: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">កក់ឥឡូវនេះ</button>
+                            <p>៧៥ ដុល្លារ ក្នុងម្នាក់</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-sec3">
+                    <div class="image">
+                        <img src="Image/China-mount-Mount Hengshan.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Mount Hengshan</p>
+                        <div class="rating">
+                            <p>វាយតម្លៃ: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">កក់ឥឡូវនេះ</button>
+                            <p>៧៥ ដុល្លារ ក្នុងម្នាក់</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-sec3">
+                    <div class="image">
+                        <img src="Image/China-mount-Mount Huashan.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Mount Huashan</p>
+                        <div class="rating">
+                            <p>វាយតម្លៃ: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">កក់ឥឡូវនេះ</button>
+                            <p>៧៥ ដុល្លារ ក្នុងម្នាក់</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-sec3">
+                    <div class="image">
+                        <img src="Image/China-mount-The Jade Dragon Snow Mountain.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">The Jade Dragon Snow Mountain</p>
+                        <div class="rating">
+                            <p>វាយតម្លៃ: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">កក់ឥឡូវនេះ</button>
+                            <p>៧៥ ដុល្លារ ក្នុងម្នាក់</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-sec3">
+                    <div class="image">
+                        <img src="Image/China-mount-Mount Huangshan.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Mount Huangshan</p>
+                        <div class="rating">
+                            <p>វាយតម្លៃ: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">កក់ឥឡូវនេះ</button>
+                            <p>៧៥ ដុល្លារ ក្នុងម្នាក់</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="item" id="choiceItemTemplesec3">
+                <button class="prev slide-btn" onclick="prevSlide4_sec3()">&#10094;</button>
+                <button class="next slide-btn" onclick="nextSlide4_sec3()">&#10095;</button>
+                <div class="card-sec4">
+                    <div class="image">
+                        <img src="Image/China-tem-Blue Dragon Temple.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Blue Dragon Temple</p>
+                        <div class="rating">
+                            <p>វាយតម្លៃ: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">កក់ឥឡូវនេះ</button>
+                            <p>៧៥ ដុល្លារ ក្នុងម្នាក់</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-sec4">
+                    <div class="image">
+                        <img src="Image/China-tem-Chenghuang Miao.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Chenghuang Miao temple</p>
+                        <div class="rating">
+                            <p>វាយតម្លៃ: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">កក់ឥឡូវនេះ</button>
+                            <p>៧៥ ដុល្លារ ក្នុងម្នាក់</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-sec4">
+                    <div class="image">
+                        <img src="Image/China-tem-Double Dragon Chinese Temple.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Double Dragon Chinese Temple</p>
+                        <div class="rating">
+                            <p>វាយតម្លៃ: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">កក់ឥឡូវនេះ</button>
+                            <p>៧៥ ដុល្លារ ក្នុងម្នាក់</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-sec4">
+                    <div class="image">
+                        <img src="Image/China-tem-Guangzhou.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Guangzhou Temple</p>
+                        <div class="rating">
+                            <p>វាយតម្លៃ: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">កក់ឥឡូវនេះ</button>
+                            <p>៧៥ ដុល្លារ ក្នុងម្នាក់</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-sec4">
+                    <div class="image">
+                        <img src="Image/China-tem-Temple of Heaven Park.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Temple of Heaven Park</p>
+                        <div class="rating">
+                            <p>វាយតម្លៃ: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">កក់ឥឡូវនេះ</button>
+                            <p>៧៥ ដុល្លារ ក្នុងម្នាក់</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-sec4">
+                    <div class="image">
+                        <img src="Image/China-tem-Yufo Si.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">tem-Yufo Si Temple</p>
+                        <div class="rating">
+                            <p>វាយតម្លៃ: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">កក់ឥឡូវនេះ</button>
+                            <p>៧៥ ដុល្លារ ក្នុងម្នាក់</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="mainCountry">
+        <div class="headertext">
+            <p id="toturkey" class="Text">ស្វែងយល់នៅប្រទេសទួរគី</p>
+        </div>
+        <div class="container4">
+            <div class="choice">
+                <ul>
+                    <li><button id="btn_Choice_AllTurkey" onclick="btn_Choice_AllTurkey()">ទាំងអស់</button></li>
+                    <li><button id="btn_Choice_IslandsTurkey" onclick="btn_Choice_IslandsTurkey()">ល្បីៗ</button></li>
+                    <li><button id="btn_Choice_MountainsTurkey" onclick="btn_Choice_MountainsTurkey()">ភ្នំ</button></li>
+                    <li><button id="btn_Choice_TempleTurkey" onclick="btn_Choice_TempleTurkey()">ប្រាសាទ</button></li>
+                </ul>
+            </div>
+            <div class="item" id="choiceItemAllsec4turkey">
+                <button class="prev slide-btn" onclick=" prevSlide1_sec4Turkey()">&#10094;</button>
+                <button class="next slide-btn" onclick="nextSlide1_sec4Turkey()">&#10095;</button>
+                <div class="card-sec">
+                    <div class="image">
+                        <img src="Image/turkeytem-Temple of Hadrian, Ephesus.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">turkeytem-Temple of Hadrian</p>
+                        <div class="rating">
+                            <p>វាយតម្លៃ: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">កក់ឥឡូវនេះ</button>
+                            <p>៧៥ ដុល្លារ ក្នុងម្នាក់</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-sec">
+                    <div class="image">
+                        <img src="Image/turkey-Cilo Sat Mountain.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Cilo Sat Mountain</p>
+                        <div class="rating">
+                            <p>វាយតម្លៃ: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">កក់ឥឡូវនេះ</button>
+                            <p>៧៥ ដុល្លារ ក្នុងម្នាក់</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-sec">
+                    <div class="image">
+                        <img src="Image/Turkey-Pergamum.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Pergamum</p>
+                        <div class="rating">
+                            <p>វាយតម្លៃ: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">កក់ឥឡូវនេះ</button>
+                            <p>៧៥ ដុល្លារ ក្នុងម្នាក់</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-sec">
+                    <div class="image">
+                        <img src="Image/turkey-Suphan Mountain.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Suphan Mountain</p>
+                        <div class="rating">
+                            <p>វាយតម្លៃ: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">កក់ឥឡូវនេះ</button>
+                            <p>៧៥ ដុល្លារ ក្នុងម្នាក់</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-sec">
+                    <div class="image">
+                        <img src="Image/turkeytem-Temple of Apollo, Side.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Temple of Apollo, Side</p>
+                        <div class="rating">
+                            <p>វាយតម្លៃ: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">កក់ឥឡូវនេះ</button>
+                            <p>៧៥ ដុល្លារ ក្នុងម្នាក់</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-sec">
+                    <div class="image">
+                        <img src="Image/Turkey-Ephesus.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Ephesus</p>
+                        <div class="rating">
+                            <p>វាយតម្លៃ: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">កក់ឥឡូវនេះ</button>
+                            <p>៧៥ ដុល្លារ ក្នុងម្នាក់</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="item" id="choiceItemPopularsec4turkey">
+                <button class="prev slide-btn" onclick="nextSlide2_sec4Turkey()">&#10094</button>
+                <button class="next slide-btn" onclick="prevSlide2_sec4Turkey()">&#10095</button>
+                <div class="card-sec2">
+                    <div class="image">
+                        <img src="Image/Turkey-Cappadocia.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Cappadocia</p>
+                        <div class="rating">
+                            <p>វាយតម្លៃ: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">កក់ឥឡូវនេះ</button>
+                            <p>៧៥ ដុល្លារ ក្នុងម្នាក់</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-sec2">
+                    <div class="image">
+                        <img src="Image/Turkey-Ephesus.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Ephesus</p>
+                        <div class="rating">
+                            <p>វាយតម្លៃ: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">កក់ឥឡូវនេះ</button>
+                            <p>៧៥ ដុល្លារ ក្នុងម្នាក់</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-sec2">
+                    <div class="image">
+                        <img src="Image/Turkey-Fethiye.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Fethiye</p>
+                        <div class="rating">
+                            <p>វាយតម្លៃ: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">កក់ឥឡូវនេះ</button>
+                            <p>៧៥ ដុល្លារ ក្នុងម្នាក់</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-sec2">
+                    <div class="image">
+                        <img src="Image/Turkey-Pamukkale.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Pamukkale</p>
+                        <div class="rating">
+                            <p>វាយតម្លៃ: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">កក់ឥឡូវនេះ</button>
+                            <p>៧៥ ដុល្លារ ក្នុងម្នាក់</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-sec2">
+                    <div class="image">
+                        <img src="Image/Turkey-Pergamum.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Pergamum</p>
+                        <div class="rating">
+                            <p>វាយតម្លៃ: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">កក់ឥឡូវនេះ</button>
+                            <p>៧៥ ដុល្លារ ក្នុងម្នាក់</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-sec2">
+                    <div class="image">
+                        <img src="Image/Turkey-Safranbolu.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Safranbolu</p>
+                        <div class="rating">
+                            <p>វាយតម្លៃ: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">កក់ឥឡូវនេះ</button>
+                            <p>៧៥ ដុល្លារ ក្នុងម្នាក់</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="item" id="choiceItemMountsec4turkey">
+                <button class="prev slide-btn" onclick="prevSlide3_sec4Turkey()">&#10094</button>
+                <button class="next slide-btn" onclick="nextSlide3_sec4Turkey()">&#10095</button>
+                <div class="card-sec3">
+                    <div class="image">
+                        <img src="Image/turkey-Mountain Ararat.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Mountain Ararat</p>
+                        <div class="rating">
+                            <p>វាយតម្លៃ: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">កក់ឥឡូវនេះ</button>
+                            <p>៧៥ ដុល្លារ ក្នុងម្នាក់</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-sec3">
+                    <div class="image">
+                        <img src="Image/turkey-Kackar Mountains.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Kackar Mountains</p>
+                        <div class="rating">
+                            <p>វាយតម្លៃ: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">កក់ឥឡូវនេះ</button>
+                            <p>៧៥ ដុល្លារ ក្នុងម្នាក់</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-sec3">
+                    <div class="image">
+                        <img src="Image/turkey-Ranges Mountain.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Ranges Mountain</p>
+                        <div class="rating">
+                            <p>វាយតម្លៃ: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">កក់ឥឡូវនេះ</button>
+                            <p>៧៥ ដុល្លារ ក្នុងម្នាក់</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-sec3">
+                    <div class="image">
+                        <img src="Image/turkey-Suphan Mountain.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Suphan Mountain</p>
+                        <div class="rating">
+                            <p>វាយតម្លៃ: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">កក់ឥឡូវនេះ</button>
+                            <p>៧៥ ដុល្លារ ក្នុងម្នាក់</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-sec3">
+                    <div class="image">
+                        <img src="Image/turkey-Erciyes Mountain.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Erciyes Mountain</p>
+                        <div class="rating">
+                            <p>វាយតម្លៃ: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">កក់ឥឡូវនេះ</button>
+                            <p>៧៥ ដុល្លារ ក្នុងម្នាក់</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-sec3">
+                    <div class="image">
+                        <img src="Image/turkey-Cilo Sat Mountain.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Cilo Sat Mountain</p>
+                        <div class="rating">
+                            <p>វាយតម្លៃ: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">កក់ឥឡូវនេះ</button>
+                            <p>៧៥ ដុល្លារ ក្នុងម្នាក់</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="item" id="choiceItemTemplesec4turkey">
+                <button class="prev slide-btn" onclick="prevSlide4_sec4Turkey()">&#10094;</button>
+                <button class="next slide-btn" onclick="nextSlide4_sec4Turkey()">&#10095;</button>
+                <div class="card-sec4">
+                    <div class="image">
+                        <img src="Image/turkeytem-Temple of Apollo, Side.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Temple of Apollo, Side</p>
+                        <div class="rating">
+                            <p>វាយតម្លៃ: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">កក់ឥឡូវនេះ</button>
+                            <p>៧៥ ដុល្លារ ក្នុងម្នាក់</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-sec4">
+                    <div class="image">
+                        <img src="Image/turkeytem-Temple of Apollo.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Temple of Apollo</p>
+                        <div class="rating">
+                            <p>វាយតម្លៃ: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">កក់ឥឡូវនេះ</button>
+                            <p>៧៥ ដុល្លារ ក្នុងម្នាក់</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-sec4">
+                    <div class="image">
+                        <img src="Image/turkeytem-Temple of Artemis, Kusadasi.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Temple of Artemis, Kusadasi</p>
+                        <div class="rating">
+                            <p>វាយតម្លៃ: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">កក់ឥឡូវនេះ</button>
+                            <p>៧៥ ដុល្លារ ក្នុងម្នាក់</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-sec4">
+                    <div class="image">
+                        <img src="Image/turkeytem-Temple of Augustus, Ankara.jpeg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Temple of Augustus, Ankara</p>
+                        <div class="rating">
+                            <p>វាយតម្លៃ: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">កក់ឥឡូវនេះ</button>
+                            <p>៧៥ ដុល្លារ ក្នុងម្នាក់</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-sec4">
+                    <div class="image">
+                        <img src="Image/turkeytem-Temple of Hadrian, Ephesus.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Temple of Hadrian, Ephesus</p>
+                        <div class="rating">
+                            <p>វាយតម្លៃ: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">កក់ឥឡូវនេះ</button>
+                            <p>៧៥ ដុល្លារ ក្នុងម្នាក់</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-sec4">
+                    <div class="image">
+                        <img src="Image/turkeytem- Gobekli Tepe Temple.jpg" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="name">Gobekli Tepe Temple</p>
+                        <div class="rating">
+                            <p>វាយតម្លៃ: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlue.png" alt="">
+                                <img src="Image/stariconBlack.png" alt="">
+                            </div>
+                        </div>
+                        <div class="booknow">
+                            <button onclick="bookNowBtn()">កក់ឥឡូវនេះ</button>
+                            <p>៧៥ ដុល្លារ ក្នុងម្នាក់</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <ul>
+            <li>ទំនាក់ទំនង
+                <ul>
+                    <li><a href="">០៨១ ២៣៦ ៦៤៤</a></li>
+                    <li><a href="kh-Contact_Us.html">ការរជជែក</a></li>
+                    <li><a href="">ភ្នំពេញ កម្ពុជា</a></li>
+                    <li><a href="">អ៊ីមែល</a></li>
+                    <li><a href="">តេឡេក្រាម</a></li>
+                </ul>
+            </li>
+            <li>ចាប់អារម្មណ៍
+                <ul>
+                    <li><a href="">ដំណើរផ្សងព្រេង</a></li>
+                    <li><a href="">សិល្បៈ វប្បធម៌</a></li>
+                    <li><a href="">ឆ្នេរ, កោះ</a></li>
+                    <li><a href="">វិស្សមកាល</a></li>
+                    <li><a href="">អាហារ</a></li>
+                </ul>
+            </li>
+            <li>គោលដៅ
+                <ul>
+                    <li><a href="kh-Distenation_Asean.html">កញ្ចប់អាស៊ាន</a></li>
+                    <li><a href="kh-Distenation_Euroupe.html">កញ្ចប់​អឺរ៉ុប</a></li>
+                    <li><a href="kh-Distenation_Africa.html">កញ្ចប់អាហ្វ្រិក</a></li>
+                    <li><a href="kh-Distenation_Australia.html">កញ្ចប់​អូស្ត្រាលី</a></li>
+                    <li><a href="kh-Distenation_NorthAfrica.html">កញ្ចប់​ស្វីស</a></li>
+                </ul>
+            </li>
+            <li>តំណភ្ជាប់
+                <ul>
+                    <li><a href="kh-index.html">ទំព័រដើម</a></li>
+                    <li><a href="kh-aboutUs.html">អំពី</a></li>
+                    <li><a href="kh-ourBlog.html">ប្លុក</a></li>
+                    <li><a href="kh-Contact_Us.html">ទំនាក់ទំនង</a></li>
+                    <li><a href="kh-MyContact.html">ទំនាក់ទំនងខ្ញុំ</a></li>
+                </ul>
+            </li>
+        </ul>
+    </footer>
+    
+    <form class="quoteContainer hidden" id="formInformation">
+        <div class="logo">
+            <p id="logo">LOGO</p>
+            <p>បំពេញព័ត៌មានលម្អិតខាងក្រោម ដើម្បីទទួលបានការកក់ដំណើរកម្សាន្តផ្ទាល់ខ្លួន</p>
+            <hr>
+        </div>
+        <div class="container">
+            <div class="infomation">
+                <label for="">កាលបរិច្ឆេទធ្វើដំណើរ</label>
+                <input type="date" required>
+                <label for="">ព័ត៌មានផ្ទាល់ខ្លួន</label>
+                <input type="text" placeholder="ឈ្មោះ" required>
+                <input type="text" placeholder="នាមត្រកូល" required>
+                <input type="email" placeholder="អុីមែល" required>
+                <!-- <input type="phone" placeholder="Phone Number" required> -->
+            </div>
+            <div class="infomation">
+
+                <label for="">សូមធីកទាំងអស់ដែលអនុវត្ត</label>
+                <div class="check">
+                    <input type="checkbox" name="Travelled" id=""><label for="">ធ្លាប់ធ្វើដំណើរជាមួយ Trafalgar ពីមុន</label>
+                </div>
+                <div class="check">
+                    <input type="checkbox" name="Travelled" id=""><label for="">ធ្វើការជាមួយភ្នាក់ងារទេសចរណ៍</label>
+                </div>
+                <hr>
+                <div class="check">
+                    <input type="checkbox" name="Travelled" id=""><label for="">បន្តធ្វើបច្ចុប្បន្នភាពព័ត៌មានថ្មីៗបំផុត</label>
+                </div>
+            </div>
+        </div>
+        <div class="btnsobmit">
+            <button id="formClose" onclick="infoomationCloseBtn()">បិទ</button>
+            <button id="submit">ដាក់ស្នើ</button>
+        </div>
+    </form>
+
+    <div class="inDevelop hidden" id="formdevelop">
+        <p>ស្ថិតក្នុងការអភិវឌ្ឍន៍</p>
+        <button onclick="btnOk()">ok</button>
+    </div>
+
+    <script src="kh-DistenationScript.js"></script>
+</body>
+</html>

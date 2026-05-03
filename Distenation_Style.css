@@ -1,0 +1,1459 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    text-transform: capitalize;
+    font-family: Thmey;
+}
+html{
+    scroll-behavior: smooth;
+}
+@font-face {
+    font-family: Thmey;
+    src: url(font/Kh\ OreangOv\ Thmey[Version1.20].ttf);
+}
+@font-face {
+    font-family: FREESCPT;
+    src: url(font/FREESCPT.TTF);
+}
+body{
+    font-family: Thmey;
+    background-color: #efefef;
+}
+body button:hover{
+    box-shadow: 5px 5px 5px rgba(49, 49, 49, 0.5);
+}
+
+header{
+    position: fixed;
+    left: 0; right: 0; top: 0;
+    background-color: white;
+    box-shadow: 0 5px 10px rgba(80, 80, 80, 0.1);
+    padding: 0px 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    z-index: 9999;
+    animation-name: fade;
+    animation-duration: 2s;
+}
+header .navbar{
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+header .logo{
+    font-size: 1.6rem;
+    font-weight: bold;
+    color: black;
+}
+header .navbar ul{
+    list-style-type: none;
+}
+header .navbar ul li{
+    position: relative;
+    float: left;
+    font-weight: 600;
+}
+header .navbar ul li a{
+    display: block;
+    font-size: 20px;
+    color: black;
+    padding: 15px;
+    transition: all 0.5s;
+}
+header .navbar ul li a:hover{
+    background: rgb(15, 15, 52);
+    color: #efefef;
+    transition: all 0.5s;
+}
+header .navbar ul li ul{
+    position: absolute;
+    display: none;
+    left: 0;
+    width: 200px;
+    background-color: #ffffff;
+}
+header .navbar ul li ul li{
+    width: 100%;
+    border-top: 1px solid rgba(0, 0, 0, 0.1);
+}
+header .navbar ul li:focus-within > ul,
+header .navbar ul li:hover > ul{
+    display: initial;
+}
+header .navbar .btn-login{
+    padding: 2px 25px;
+    background-color: #0f1437;
+    color: #efefef;
+    border-radius: 12px;
+    cursor: pointer;
+    font-size: 16px;
+    margin-left: 10px;
+    margin-top: 15px;
+    margin-bottom: 10px;
+    transition: all .5s;
+    text-align: center;
+}
+header .navbar .btn-login:hover{
+    background-color: #0f1437;
+    transition: all .5s;
+    box-shadow: 5px 5px 5px rgba(54, 54, 54, 0.6);
+}
+#menu{
+    display: none;
+}
+header label{
+    font-size: 20px;
+    cursor: pointer;
+    color: black;
+    display: none;
+}
+
+.form{
+    position: fixed;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    width: 400px;
+    height: 500px;
+    border-radius: 12px;
+    background-color: #ffffff;
+    z-index: 1200;
+    padding: 15px;
+    transition: all 0.5s;
+}
+.formHidden{
+    display: none;
+}
+.showForm{
+    display: block;
+}
+.form p{
+    font-size: 26px;
+    font-weight: 600;
+}
+.form form{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+}
+.form form input{
+    border: solid rgba(102, 102, 102, 0.76) 2px;
+    padding: 5px;
+    border-radius: 6px;
+}
+.form form .btn-login, .form form .toOthers button{
+    margin-top: 30px;
+    background-color: #0f1437;
+    color: white;
+    font-weight: bold;
+    padding: 5px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.5s;
+}
+.form form p{
+    font-size: 16px;
+    text-align: center;
+    color: #484849c5;
+}
+.form form .toOthers button{
+    margin-top: 5px;
+}
+.form form .toOthers #facebook{
+    background-color: #202a8b;
+}
+.form form .toOthers #google{
+    background-color: #9c1265;
+}
+.form form .toOthers #apple{
+    background-color: #0f7511;
+}
+.form form .btn-login:hover{
+    background-color: #101c73;
+    transition: all 0.5s;
+}
+.form form label{
+    margin-top: 10px;
+    display: block;
+}
+.form form .toOthers{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.form form #close{
+    position: absolute;
+    background-color: #0f1437;
+    color: #ffffff;
+    bottom: 10px;
+    right: 20px;
+    padding: 2px 25px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.5s;
+}
+
+.coverPage{
+    position: relative;
+    background-image: url(Image/asiaImage-cover.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 100%;
+    height: 500px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    animation-name: fade;
+    animation-duration: 2s;
+}
+.coverPage .container{
+    width: 100%;
+    position: absolute;
+    bottom: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.coverPage .container p{
+    color: #ffffff;
+    font-size: 60px;
+    margin: 0;
+    font-weight: 600;
+}
+.coverPage .container #text2{
+    font-size: 24px;
+    margin-top: -30px;
+    font-weight: 600;
+    color:#ffffff;
+}
+
+/* .coverPage .container .searchBar{
+    display: flex;
+    width: 100%;
+    align-items: center;
+    justify-content: center;
+}
+.coverPage .container .searchBar input{
+    padding: 10px;
+    border-radius: 6px;
+    margin: 5px;
+    width: 60%;
+}
+.coverPage .container .searchBar button{
+    background-color: #bf1414;
+} */
+
+.coutryName{
+    position: sticky;
+    top: 75px;
+    width: 900px;
+    background-color: #ffffff;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 30px;
+    box-shadow: 0px 0px 10px rgba(45, 45, 45, 0.5);
+    border-radius: 8px;
+    z-index: 1100;
+    animation-name: fade;
+    animation-duration: 2s;
+}
+.coutryName ul{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+}
+.coutryName ul li a{
+    display: block;
+    color: black;
+    transition: all 0.5s;
+}
+.coutryName ul li{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    list-style: none;
+    width: 20%;
+    border-radius: 6px;
+    transition: all 0.5s;
+    margin: 2px;
+}
+.coutryName ul li:hover{
+    background-color: #0f1437;
+    transition: all 0.5s;
+}
+.coutryName ul li:hover a{
+    color: white;
+    transition: all 0.5s;
+}
+.coutryName ul li button{
+    width: 100%;
+    background-color: #0f1437;
+    color: white;
+    transition: all 0.5s;
+    border-radius: 6px;
+    border: none;
+    padding: 2px;
+    cursor: pointer;
+}
+
+.mainCountry{
+    width: 90%;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 10px;
+    padding: 10px;
+    animation-name: fade;
+    animation-duration: 2s;
+}
+.mainCountry .headertext{
+    position: relative;
+    width: 100%;
+    height: 40px;
+}
+.mainCountry .headertext p{
+    position: absolute;
+    left: 0;
+    font-size: 24px;
+    font-weight: 600;
+}
+.mainCountry .container,
+.mainCountry .container2,
+.mainCountry .container3,
+.mainCountry .container4{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.mainCountry .container .choice,
+.mainCountry .container2 .choice,
+.mainCountry .container3 .choice,
+.mainCountry .container4 .choice{
+    /* position: sticky;
+    top: 130px; */
+    width: 50%;
+    padding: 10px 0px;
+    /* box-shadow: 0px 0px 10px rgba(45, 45, 45, 0.5);
+    border-radius: 8px;
+    background-color: #efefef; */
+}
+.mainCountry .container .choice ul,
+.mainCountry .container2 .choice ul,
+.mainCountry .container3 .choice ul,
+.mainCountry .container4 .choice ul{
+    list-style: none;
+    display: flex;
+    justify-content: space-around;
+    margin: 2px;
+}
+.mainCountry .container .choice ul li,
+.mainCountry .container2 .choice ul li,
+.mainCountry .container3 .choice ul li,
+.mainCountry .container4 .choice ul li{
+    width: 25%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.mainCountry .container .choice ul li button,
+.mainCountry .container2 .choice ul li button,
+.mainCountry .container3 .choice ul li button,
+.mainCountry .container4 .choice ul li button{
+    width: 90%;
+    border: none;
+    transition: all 0.5s;
+    border-radius: 6px;
+    cursor: pointer;
+}
+.mainCountry .container .choice ul li button:hover,
+.mainCountry .container2 .choice ul li button:hover,
+.mainCountry .container3 .choice ul li button:hover,
+.mainCountry .container4 .choice ul li button:hover{
+    background-color: #0f1437;
+    transition: all 0.5s;
+    color: #ffffff;
+}
+
+.mainCountry .container .item,
+.mainCountry .container2 .item,
+.mainCountry .container3 .item,
+.mainCountry .container4 .item{
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+    margin-top: 10px;
+}
+.mainCountry img{
+    width: 100%;
+    border-radius: 8px;
+}
+.mainCountry .container .item .card,
+.mainCountry .container .item .card2,
+.mainCountry .container .item .card3,
+.mainCountry .container .item .card4,
+
+.mainCountry .container2 .item .card,
+.mainCountry .container2 .item .card2,
+.mainCountry .container2 .item .card3,
+.mainCountry .container2 .item .card4,
+
+.mainCountry .container3 .item .card-sec,
+.mainCountry .container3 .item .card-sec2,
+.mainCountry .container3 .item .card-sec3,
+.mainCountry .container3 .item .card-sec4,
+
+.mainCountry .container4 .item .card-sec,
+.mainCountry .container4 .item .card-sec2,
+.mainCountry .container4 .item .card-sec3,
+.mainCountry .container4 .item .card-sec4{
+    width: 30%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 12px;
+    box-shadow: 0px 0px 10px rgba(45, 45, 45, 0.5);
+    padding: 15px;
+    transition: all 0.5s ease-in-out;
+}
+.mainCountry .container .item .card:hover,
+.mainCountry .container .item .card2:hover,
+.mainCountry .container .item .card3:hover,
+.mainCountry .container .item .card4:hover,
+
+.mainCountry .container2 .item .card:hover,
+.mainCountry .container2 .item .card2:hover,
+.mainCountry .container2 .item .card3:hover,
+.mainCountry .container2 .item .card4:hover,
+
+.mainCountry .container3 .item .card-sec:hover,
+.mainCountry .container3 .item .card-sec2:hover,
+.mainCountry .container3 .item .card-sec3:hover,
+.mainCountry .container3 .item .card-sec4:hover,
+
+.mainCountry .container4 .item .card-sec:hover,
+.mainCountry .container4 .item .card-sec2:hover,
+.mainCountry .container4 .item .card-sec3:hover,
+.mainCountry .container4 .item .card-sec4:hover{
+    transform: scale(1.03);
+    transition: all 0.5s ease-in-out;
+}
+.mainCountry .container .item .card .image,
+.mainCountry .container .item .card2 .image,
+.mainCountry .container .item .card3 .image,
+.mainCountry .container .item .card4 .image,
+
+.mainCountry .container2 .item .card .image,
+.mainCountry .container2 .item .card2 .image,
+.mainCountry .container2 .item .card3 .image,
+.mainCountry .container2 .item .card4 .image,
+
+.mainCountry .container3 .item .card-sec .image,
+.mainCountry .container3 .item .card-sec2 .image,
+.mainCountry .container3 .item .card-sec3 .image,
+.mainCountry .container3 .item .card-sec4 .image,
+
+.mainCountry .container4 .item .card-sec .image,
+.mainCountry .container4 .item .card-sec2 .image,
+.mainCountry .container4 .item .card-sec3 .image,
+.mainCountry .container4 .item .card-sec4 .image{
+    width: 100%;
+}
+.mainCountry .container .item .card .text,
+.mainCountry .container .item .card2 .text,
+.mainCountry .container .item .card3 .text,
+.mainCountry .container .item .card4 .text,
+
+.mainCountry .container2 .item .card .text,
+.mainCountry .container2 .item .card2 .text,
+.mainCountry .container2 .item .card3 .text,
+.mainCountry .container2 .item .card4 .text,
+
+.mainCountry .container3 .item .card-sec .text,
+.mainCountry .container3 .item .card-sec2 .text,
+.mainCountry .container3 .item .card-sec3 .text,
+.mainCountry .container3 .item .card-sec4 .text,
+
+.mainCountry .container4 .item .card-sec .text,
+.mainCountry .container4 .item .card-sec2 .text,
+.mainCountry .container4 .item .card-sec3 .text,
+.mainCountry .container4 .item .card-sec4 .text{
+    width: 100%;
+}
+.mainCountry .container .item .card .text .name,
+.mainCountry .container .item .card2 .text .name,
+.mainCountry .container .item .card3 .text .name,
+.mainCountry .container .item .card4 .text .name,
+
+.mainCountry .container2 .item .card .text .name,
+.mainCountry .container2 .item .card2 .text .name,
+.mainCountry .container2 .item .card3 .text .name,
+.mainCountry .container2 .item .card4 .text .name,
+
+.mainCountry .container3 .item .card-sec .text .name,
+.mainCountry .container3 .item .card-sec2 .text .name,
+.mainCountry .container3 .item .card-sec3 .text .name,
+.mainCountry .container3 .item .card-sec4 .text .name,
+
+.mainCountry .container4 .item .card-sec .text .name,
+.mainCountry .container4 .item .card-sec2 .text .name,
+.mainCountry .container4 .item .card-sec3 .text .name,
+.mainCountry .container4 .item .card-sec4 .text .name{
+    font-size: 20px;
+    font-weight: bold;
+}
+.mainCountry .container .item .card .text .rating,
+.mainCountry .container .item .card2 .text .rating,
+.mainCountry .container .item .card3 .text .rating,
+.mainCountry .container .item .card4 .text .rating,
+
+.mainCountry .container2 .item .card .text .rating,
+.mainCountry .container2 .item .card2 .text .rating,
+.mainCountry .container2 .item .card3 .text .rating,
+.mainCountry .container2 .item .card4 .text .rating,
+
+.mainCountry .container3 .item .card-sec .text .rating,
+.mainCountry .container3 .item .card-sec2 .text .rating,
+.mainCountry .container3 .item .card-sec3 .text .rating,
+.mainCountry .container3 .item .card-sec4 .text .rating,
+
+.mainCountry .container4 .item .card-sec .text .rating,
+.mainCountry .container4 .item .card-sec2 .text .rating,
+.mainCountry .container4 .item .card-sec3 .text .rating,
+.mainCountry .container4 .item .card-sec4 .text .rating{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 10px;
+}
+.mainCountry .container .item .card .text .star,
+.mainCountry .container .item .card2 .text .star,
+.mainCountry .container .item .card3 .text .star,
+.mainCountry .container .item .card4 .text .star,
+
+.mainCountry .container2 .item .card .text .star,
+.mainCountry .container2 .item .card2 .text .star,
+.mainCountry .container2 .item .card3 .text .star,
+.mainCountry .container2 .item .card4 .text .star,
+
+.mainCountry .container3 .item .card-sec .text .star,
+.mainCountry .container3 .item .card-sec2 .text .star,
+.mainCountry .container3 .item .card-sec3 .text .star,
+.mainCountry .container3 .item .card-sec4 .text .star,
+
+.mainCountry .container4 .item .card-sec .text .star,
+.mainCountry .container4 .item .card-sec2 .text .star,
+.mainCountry .container4 .item .card-sec3 .text .star,
+.mainCountry .container4 .item .card-sec4 .text .star{
+    display: flex;
+}
+.mainCountry .container .item .card .text .star img,
+.mainCountry .container .item .card2 .text .star img,
+.mainCountry .container .item .card3 .text .star img,
+.mainCountry .container .item .card4 .text .star img,
+
+.mainCountry .container2 .item .card .text .star img,
+.mainCountry .container2 .item .card2 .text .star img,
+.mainCountry .container2 .item .card3 .text .star img,
+.mainCountry .container2 .item .card4 .text .star img,
+
+.mainCountry .container3 .item .card-sec .text .star img,
+.mainCountry .container3 .item .card-sec2 .text .star img,
+.mainCountry .container3 .item .card-sec3 .text .star img,
+.mainCountry .container3 .item .card-sec4 .text .star img,
+
+.mainCountry .container4 .item .card-sec .text .star img,
+.mainCountry .container4 .item .card-sec2 .text .star img,
+.mainCountry .container4 .item .card-sec3 .text .star img,
+.mainCountry .container4 .item .card-sec4 .text .star img{
+    width: 18px;
+    height: 18px;
+    margin: 2px;
+}
+.mainCountry .container .item .card .text .booknow,
+.mainCountry .container .item .card2 .text .booknow,
+.mainCountry .container .item .card3 .text .booknow,
+.mainCountry .container .item .card4 .text .booknow,
+
+.mainCountry .container2 .item .card .text .booknow,
+.mainCountry .container2 .item .card2 .text .booknow,
+.mainCountry .container2 .item .card3 .text .booknow,
+.mainCountry .container2 .item .card4 .text .booknow,
+
+.mainCountry .container3 .item .card-sec .text .booknow,
+.mainCountry .container3 .item .card-sec2 .text .booknow,
+.mainCountry .container3 .item .card-sec3 .text .booknow,
+.mainCountry .container3 .item .card-sec4 .text .booknow,
+
+.mainCountry .container4 .item .card-sec .text .booknow,
+.mainCountry .container4 .item .card-sec2 .text .booknow,
+.mainCountry .container4 .item .card-sec3 .text .booknow,
+.mainCountry .container4 .item .card-sec4 .text .booknow{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.mainCountry .container .item .card .booknow button,
+.mainCountry .container .item .card2 .booknow button,
+.mainCountry .container .item .card3 .booknow button,
+.mainCountry .container .item .card4 .booknow button,
+
+.mainCountry .container2 .item .card .booknow button,
+.mainCountry .container2 .item .card2 .booknow button,
+.mainCountry .container2 .item .card3 .booknow button,
+.mainCountry .container2 .item .card4 .booknow button,
+
+.mainCountry .container3 .item .card-sec .booknow button,
+.mainCountry .container3 .item .card-sec2 .booknow button,
+.mainCountry .container3 .item .card-sec3 .booknow button,
+.mainCountry .container3 .item .card-sec4 .booknow button,
+
+.mainCountry .container4 .item .card-sec .booknow button,
+.mainCountry .container4 .item .card-sec2 .booknow button,
+.mainCountry .container4 .item .card-sec3 .booknow button,
+.mainCountry .container4 .item .card-sec4 .booknow button{
+    /* background-color:#0f1437; */
+    background-color:#0f1437;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 2px 25px;
+    cursor: pointer;
+    transition: 0.5s ease-in-out;
+}
+.mainCountry .slide-btn{
+    display: none;
+}
+
+
+footer{
+    position: relative;
+    width: 100%;
+    background-color: #B2B2B2;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding:  30px 0 30px 0;
+    margin-top: 35px;
+    animation-name: fade;
+    animation-duration: 2s;
+}
+footer ul{
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: start;
+}
+footer ul li ul{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+}
+footer ul li{
+    font-size: 26px;
+    margin: 30px;
+    font-weight: 600;
+}
+footer ul li ul li{
+    margin: 0;
+}
+footer ul li ul li a{
+    display: block;
+    color: #000000;
+    font-size: 18px;
+    margin: 0;
+    font-weight: normal;
+}
+footer ul li ul li a:hover{
+    color: #7b7b7b;
+}
+
+.message{
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: white;
+    box-shadow: 0 0 8px rgba(0, 0, 0, 0.2);
+    width: 180px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+    border-radius: 8px;
+}
+.message button{
+    background-color:#0f1437;
+    border-radius: 6px;
+    border: none;
+    color: white;
+    padding: 2px 30px;
+    cursor: pointer;
+    transition: all 0.5s ease-in-out;
+}
+.none{
+    display: none;
+}
+
+
+.quoteContainer{
+    width: 70%;
+    position: fixed;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    padding: 20px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    z-index: 1200;
+    box-shadow: 0 0 5px rgba(69, 69, 69, 0.6);
+}
+.quoteContainer .logo{
+    width: 100%;
+    padding: 10px;
+}
+.quoteContainer .logo #logo{
+    font-size: 20px;
+    color: #000000;
+}
+.quoteContainer .logo p{
+    font-size: 12px;
+    margin-top: -10px;
+    color: hsla(0, 0%, 0%, 0.5);
+}
+.quoteContainer .container{
+    width: 100%;
+    display: flex;
+    gap: 15px;
+}
+.quoteContainer .container .infomation{
+    width: 50%;
+    padding: 5px;
+    display: flex;
+    flex-direction: column;
+}
+.quoteContainer .container input {
+    padding: 5px;
+    border: 2px solid #d0d7ff;
+    border-radius: 6px;
+    width: 100%;
+    transition: 0.3s;
+    margin-bottom: 10px;
+}
+.quoteContainer .container .check{
+    display: flex;
+    justify-content: start;
+    align-items: center;
+}
+.quoteContainer .container .check input{
+    width: 25px;
+    margin: 0;
+}
+.quoteContainer .btnsobmit{
+    width: 100%;
+    margin-top: 20px;
+}
+.quoteContainer .btnsobmit button{
+    background-color: #0f1437;
+    color: #ffffff;
+    border: none;
+    border-radius: 6px;
+    width: 125px;
+    cursor: pointer;
+    transition: all .05s;
+}
+.quoteContainer .btnsobmit #submit{
+    background-color: #59093d;
+}
+
+.inDevelop{
+    position: fixed;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    background-color: #ffffff;
+    padding: 20px 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 12px;
+    box-shadow: 0px 0px 5px rgba(26, 26, 26, 0.5);
+}
+.inDevelop button{
+    background-color: #0f1437;
+    border: none;
+    border-radius: 6px;
+    color: #ffffff;
+    padding: 2px 30px;
+    cursor: pointer;
+}
+.hidden{
+display: none;
+}
+
+/* @keyframes fade{
+    from{
+        opacity: 0.2;
+        scale: 0.9;
+    }
+    to{
+        opacity: 1;
+        scale: 1;
+    }
+} */
+
+
+@media(max-width:1400px){
+    .mainCountry .container .item .card,
+    .mainCountry .container .item .card2,
+    .mainCountry .container .item .card3,
+    .mainCountry .container .item .card4,
+
+    .mainCountry .container2 .item .card,
+    .mainCountry .container2 .item .card2,
+    .mainCountry .container2 .item .card3,
+    .mainCountry .container2 .item .card4,
+
+    .mainCountry .container3 .item .card-sec,
+    .mainCountry .container3 .item .card-sec2,
+    .mainCountry .container3 .item .card-sec3,
+    .mainCountry .container3 .item .card-sec4,
+
+    .mainCountry .container4 .item .card-sec,
+    .mainCountry .container4 .item .card-sec2,
+    .mainCountry .container4 .item .card-sec3,
+    .mainCountry .container4 .item .card-sec4{
+        width: 300px;
+    }
+}
+@media(max-width:1200px){
+    .mainCountry .container .item .card,
+    .mainCountry .container .item .card2,
+    .mainCountry .container .item .card3,
+    .mainCountry .container .item .card4,
+
+    .mainCountry .container2 .item .card,
+    .mainCountry .container2 .item .card2,
+    .mainCountry .container2 .item .card3,
+    .mainCountry .container2 .item .card4,
+
+    .mainCountry .container3 .item .card-sec,
+    .mainCountry .container3 .item .card-sec2,
+    .mainCountry .container3 .item .card-sec3,
+    .mainCountry .container3 .item .card-sec4,
+
+    .mainCountry .container4 .item .card-sec,
+    .mainCountry .container4 .item .card-sec2,
+    .mainCountry .container4 .item .card-sec3,
+    .mainCountry .container4 .item .card-sec4{
+        width: 280px;
+    }
+}
+@media(max-width:1160px){
+    .mainCountry .container .item .card,
+    .mainCountry .container .item .card2,
+    .mainCountry .container .item .card3,
+    .mainCountry .container .item .card4,
+
+    .mainCountry .container2 .item .card,
+    .mainCountry .container2 .item .card2,
+    .mainCountry .container2 .item .card3,
+    .mainCountry .container2 .item .card4,
+
+    .mainCountry .container3 .item .card-sec,
+    .mainCountry .container3 .item .card-sec2,
+    .mainCountry .container3 .item .card-sec3,
+    .mainCountry .container3 .item .card-sec4,
+
+    .mainCountry .container4 .item .card-sec,
+    .mainCountry .container4 .item .card-sec2,
+    .mainCountry .container4 .item .card-sec3,
+    .mainCountry .container4 .item .card-sec4{
+        width: 250px;
+    }
+}
+
+
+@media(max-width:978px) {
+
+    .quoteContainer{
+        width: 80%;
+    }
+    .quoteContainer .container{
+        flex-direction: column;
+        width: 100%;
+    }
+    .quoteContainer .container .infomation{
+        width: 100%;
+    }
+}
+
+
+
+@media(max-width:955px){
+    .coutryName{
+        width: 700px;
+        top: 70px;
+    }
+    .mainCountry .container .item .card,
+    .mainCountry .container .item .card2,
+    .mainCountry .container .item .card3,
+    .mainCountry .container .item .card4,
+
+    .mainCountry .container2 .item .card,
+    .mainCountry .container2 .item .card2,
+    .mainCountry .container2 .item .card3,
+    .mainCountry .container2 .item .card4,
+
+    .mainCountry .container3 .item .card-sec,
+    .mainCountry .container3 .item .card-sec2,
+    .mainCountry .container3 .item .card-sec3,
+    .mainCountry .container3 .item .card-sec4,
+
+    .mainCountry .container4 .item .card-sec,
+    .mainCountry .container4 .item .card-sec2,
+    .mainCountry .container4 .item .card-sec3,
+    .mainCountry .container4 .item .card-sec4{
+        width: 45%;
+    }
+    .mainCountry .container .choice,
+    .mainCountry .container2 .choice,
+    .mainCountry .container3 .choice,
+    .mainCountry .container4 .choice{
+        width: 90%;
+    }
+}
+@media(max-width:870px){
+    .coutryName{
+        width: 700px;
+    }
+    .mainCountry .container .item .card,
+    .mainCountry .container .item .card2,
+    .mainCountry .container .item .card3,
+    .mainCountry .container .item .card4,
+
+    .mainCountry .container2 .item .card,
+    .mainCountry .container2 .item .card2,
+    .mainCountry .container2 .item .card3,
+    .mainCountry .container2 .item .card4,
+
+    .mainCountry .container3 .item .card-sec,
+    .mainCountry .container3 .item .card-sec2,
+    .mainCountry .container3 .item .card-sec3,
+    .mainCountry .container3 .item .card-sec4,
+
+    .mainCountry .container4 .item .card-sec,
+    .mainCountry .container4 .item .card-sec2,
+    .mainCountry .container4 .item .card-sec3,
+    .mainCountry .container4 .item .card-sec4{
+        width: 250px;
+    }
+    .mainCountry .headertext p{
+        font-size: 18px;
+    }
+    .mainCountry .container .choice button,
+    .mainCountry .container2 .choice button,
+    .mainCountry .container3 .choice button,
+    .mainCountry .container4 .choice button{
+        font-size: 12px;
+    }
+}
+
+@media(max-width:870px){
+    .mainCountry .container .item .card,
+    .mainCountry .container .item .card2,
+    .mainCountry .container .item .card3,
+    .mainCountry .container .item .card4,
+
+    .mainCountry .container2 .item .card,
+    .mainCountry .container2 .item .card2,
+    .mainCountry .container2 .item .card3,
+    .mainCountry .container2 .item .card4,
+
+    .mainCountry .container3 .item .card-sec,
+    .mainCountry .container3 .item .card-sec2,
+    .mainCountry .container3 .item .card-sec3,
+    .mainCountry .container3 .item .card-sec4,
+
+    .mainCountry .container4 .item .card-sec,
+    .mainCountry .container4 .item .card-sec2,
+    .mainCountry .container4 .item .card-sec3,
+    .mainCountry .container4 .item .card-sec4{
+        width: 48%;
+    }
+}
+
+
+/* Taplate */
+@media(max-width:900px){
+    header{
+        padding: 0 20px;
+    }
+    header label{
+        display: initial;
+    }
+    header .navbar{
+        display: none;
+        position: absolute;
+        width: 250px;
+        top: 100%; right: 0;
+        background-color: #ffffff;
+        border-top: 1px solid rgba(0, 0, 0, 0.1);
+    }
+    header .navbar ul li{
+        width: 100%;
+    }
+    header .navbar ul li ul{
+        position: relative;
+        width: 100%;
+    }
+    header .navbar ul li ul li{
+        background-color: hsl(0, 0%, 85%);
+        font-size: 16px;
+    }
+    header .navbar ul li ul li .tap{
+        margin-left: 15px;
+    }
+    #menu:checked ~ .navbar{
+        display: initial;
+    }
+
+    .coverPage{
+        height: 400px;
+    }
+    .coutryName{
+        top: 55px;
+    }
+
+    .mainCountry .container .choice,
+    .mainCountry .container2 .choice,
+    .mainCountry .container3 .choice,
+    .mainCountry .container4 .choice{
+        background-color: #efefef;
+    }
+
+    
+    footer{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        padding-left: 30px;
+    }
+    footer ul{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        
+    }
+    footer ul li{
+        width: 40%;
+    }
+    footer ul li ul{
+        display: flex;
+        flex-direction: column;
+        justify-content: start;
+        align-items: start;
+    }
+    footer ul li ul li{
+        width: 100%;
+    }
+
+}
+
+
+@media(max-width:760px){
+    .coutryName{
+        width: 85%;
+    }
+    .coutryName a{
+       font-size: 12px
+    }
+    .coutryName button{
+       font-size: 8px
+    }
+}
+
+@media(max-width:700px){
+
+    .form{
+        width: 100%;
+    }
+
+    .coverPage{
+        height: 350px;
+    }
+    .coverPage .container p{
+        font-size: 45px;
+    }
+    .coverPage .container #text2{
+        font-size: 24px;
+    }
+}
+
+
+@media(max-width:700px){
+    footer{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        padding-left: 0px;
+    }
+    footer ul{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin: 10px;
+        
+    }
+    footer ul li{
+        width: 30%;
+    }
+    footer ul li ul{
+        display: flex;
+        flex-direction: column;
+        justify-content: start;
+        align-items: start;
+    }
+    footer ul li ul li a{
+        display: block;
+        width: 100%;
+        font-size: 14px;
+    }
+
+}
+
+@media(max-width:650px){
+    .mainCountry .container .item .card,
+    .mainCountry .container .item .card2,
+    .mainCountry .container .item .card3,
+    .mainCountry .container .item .card4,
+
+    .mainCountry .container2 .item .card,
+    .mainCountry .container2 .item .card2,
+    .mainCountry .container2 .item .card3,
+    .mainCountry .container2 .item .card4,
+
+    .mainCountry .container3 .item .card-sec,
+    .mainCountry .container3 .item .card-sec2,
+    .mainCountry .container3 .item .card-sec3,
+    .mainCountry .container3 .item .card-sec4,
+
+    .mainCountry .container4 .item .card-sec,
+    .mainCountry .container4 .item .card-sec2,
+    .mainCountry .container4 .item .card-sec3,
+    .mainCountry .container4 .item .card-sec4{
+        width: 100%;
+    }
+
+    .mainCountry .container .item .card,
+    .mainCountry .container .item .card2,
+    .mainCountry .container .item .card3,
+    .mainCountry .container .item .card4,
+
+    .mainCountry .container2 .item .card,
+    .mainCountry .container2 .item .card2,
+    .mainCountry .container2 .item .card3,
+    .mainCountry .container2 .item .card4,
+
+    .mainCountry .container3 .item .card-sec2,
+    .mainCountry .container3 .item .card-sec3,
+    .mainCountry .container3 .item .card-sec4,
+    .mainCountry .container3 .item .card-sec,
+
+    .mainCountry .container4 .item .card-sec2,
+    .mainCountry .container4 .item .card-sec3,
+    .mainCountry .container4 .item .card-sec4,
+    .mainCountry .container4 .item .card-sec{
+        display: none;
+    }
+    .mainCountry .container .item .card.displaySlide, 
+    .mainCountry .container .item .card2.displaySlide,
+    .mainCountry .container .item .card3.displaySlide,
+    .mainCountry .container .item .card4.displaySlide,
+
+    .mainCountry .container2 .item .card.displaySlide, 
+    .mainCountry .container2 .item .card2.displaySlide,
+    .mainCountry .container2 .item .card3.displaySlide,
+    .mainCountry .container2 .item .card4.displaySlide,
+
+    .mainCountry .container3 .item .card-sec.displaySlide, 
+    .mainCountry .container3 .item .card-sec2.displaySlide,
+    .mainCountry .container3 .item .card-sec3.displaySlide,
+    .mainCountry .container3 .item .card-sec4.displaySlide,
+
+    .mainCountry .container4 .item .card-sec.displaySlide, 
+    .mainCountry .container4 .item .card-sec2.displaySlide,
+    .mainCountry .container4 .item .card-sec3.displaySlide,
+    .mainCountry .container4 .item .card-sec4.displaySlide{
+        display: block;
+        animation-name: fade;
+        animation-duration: 1s;
+    }
+    .mainCountry .container .item .card.displaySlide, 
+    .mainCountry .container .item .card2.displaySlide,
+    .mainCountry .container .item .card3.displaySlide,
+    .mainCountry .container .item .card4.displaySlide,
+
+    .mainCountry .container2 .item .card.displaySlide, 
+    .mainCountry .container2 .item .card2.displaySlide,
+    .mainCountry .container2 .item .card3.displaySlide,
+    .mainCountry .container2 .item .card4.displaySlide,
+
+    .mainCountry .container3 .item .card-sec.displaySlide, 
+    .mainCountry .container3 .item .card-sec2.displaySlide,
+    .mainCountry .container3 .item .card-sec3.displaySlide,
+    .mainCountry .container3 .item .card-sec4.displaySlide,
+
+    .mainCountry .container4 .item .card-sec.displaySlide, 
+    .mainCountry .container4 .item .card-sec2.displaySlide,
+    .mainCountry .container4 .item .card-sec3.displaySlide,
+    .mainCountry .container4 .item .card-sec4.displaySlide{
+        display: block;
+        animation-name: fade;
+        animation-duration: 1s;
+    }
+    .mainCountry .container .item ,
+    .mainCountry .container2 .item,
+    .mainCountry .container3 .item ,
+    .mainCountry .container4 .item {
+        position: relative;
+    }
+    .mainCountry .container .item .slide-btn,
+    .mainCountry .container2 .item .slide-btn,
+    .mainCountry .container3 .item .slide-btn,
+    .mainCountry .container4 .item .slide-btn{
+        display: initial;
+        position: absolute;
+        top: 50%;
+        transform: translateY(-50%);
+        font-size: 20px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background-color: rgba(255, 255, 255, 0.707);
+        border: none;
+        padding: 5px;
+        border-radius: 50%;
+        color: rgb(0, 0, 0);
+        width: 45px;
+        height: 45px;
+        cursor: pointer;
+        z-index: 999;
+    }
+    .prev{
+        left: -15px;
+    }
+    .next{
+        right: -15px;
+    }
+    @keyframes fade{
+        from{opacity: .5;}
+        to{opacity: 1;}
+    }
+}
+
+
+/* Phone */
+@media(max-width:500px){
+    header .navbar{
+        width: 60%;
+    }
+    header .logo{
+        font-size: 20px;
+    }
+
+    .coverPage{
+        height: 200px;
+    }
+    .coverPage .container p{
+        font-size: 30px;
+    }
+    .coverPage .container #text2{
+        font-size: 16px;
+        margin-top: -10px;
+    }
+    
+    .coutryName{
+        top: 40px;
+    }
+
+    .mainCountry .container .item .card .text .name,
+    .mainCountry .container .item .card2 .text .name,
+    .mainCountry .container .item .card3 .text .name,
+    .mainCountry .container .item .card4 .text .name,
+
+    .mainCountry .container2 .item .card .text .name,
+    .mainCountry .container2 .item .card2 .text .name,
+    .mainCountry .container2 .item .card3 .text .name,
+    .mainCountry .container2 .item .card4 .text .name,
+
+    .mainCountry .container3 .item .card-sec .text .name,
+    .mainCountry .container3 .item .card-sec2 .text .name,
+    .mainCountry .container3 .item .card-sec3 .text .name,
+    .mainCountry .container3 .item .card-sec4 .text .name,
+    
+    .mainCountry .container4 .item .card-sec .text .name,
+    .mainCountry .container4 .item .card-sec2 .text .name,
+    .mainCountry .container4 .item .card-sec3 .text .name,
+    .mainCountry .container4 .item .card-sec4 .text .name{
+        font-size: 18px;
+    }
+    .mainCountry .container .item .card .text .rating,
+    .mainCountry .container .item .card2 .text .rating,
+    .mainCountry .container .item .card3 .text .rating,
+    .mainCountry .container .item .card4 .text .rating,
+
+    .mainCountry .container2 .item .card .text .rating,
+    .mainCountry .container2 .item .card2 .text .rating,
+    .mainCountry .container2 .item .card3 .text .rating,
+    .mainCountry .container2 .item .card4 .text .rating,
+
+    .mainCountry .container3 .item .card-sec .text .rating,
+    .mainCountry .container3 .item .card-sec2 .text .rating,
+    .mainCountry .container3 .item .card-sec3 .text .rating,
+    .mainCountry .container3 .item .card-sec4 .text .rating,
+    
+    .mainCountry .container4 .item .card-sec .text .rating,
+    .mainCountry .container4 .item .card-sec2 .text .rating,
+    .mainCountry .container4 .item .card-sec3 .text .rating,
+    .mainCountry .container4 .item .card-sec4 .text .rating{
+        font-size: 13px;
+    }
+    .mainCountry .container .item .card .text .rating .star img,
+    .mainCountry .container .item .card2 .text .rating .star img,
+    .mainCountry .container .item .card3 .text .rating .star img,
+    .mainCountry .container .item .card4 .text .rating .star img,
+
+    .mainCountry .container2 .item .card .text .rating .star img,
+    .mainCountry .container2 .item .card2 .text .rating .star img,
+    .mainCountry .container2 .item .card3 .text .rating .star img,
+    .mainCountry .container2 .item .card4 .text .rating .star img,
+
+    .mainCountry .container3 .item .card-sec .text .rating .star img,
+    .mainCountry .container3 .item .card-sec2 .text .rating .star img,
+    .mainCountry .container3 .item .card-sec3 .text .rating .star img,
+    .mainCountry .container3 .item .card-sec4 .text .rating .star img,
+    
+    .mainCountry .container4 .item .card-sec .text .rating .star img,
+    .mainCountry .container4 .item .card-sec2 .text .rating .star img,
+    .mainCountry .container4 .item .card-sec3 .text .rating .star img,
+    .mainCountry .container4 .item .card-sec4 .text .rating .star img{
+        width: 15px;
+        height: 15px;
+        margin: 0;
+    }
+    .mainCountry .container .item .card .text .booknow p,
+    .mainCountry .container .item .card2 .text .booknow p,
+    .mainCountry .container .item .card3 .text .booknow p,
+    .mainCountry .container .item .card4 .text .booknow p,
+
+    .mainCountry .container2 .item .card .text .booknow p,
+    .mainCountry .container2 .item .card2 .text .booknow p,
+    .mainCountry .container2 .item .card3 .text .booknow p,
+    .mainCountry .container2 .item .card4 .text .booknow p,
+
+    .mainCountry .container3 .item .card-sec .text .booknow p,
+    .mainCountry .container3 .item .card-sec2 .text .booknow p,
+    .mainCountry .container3 .item .card-sec3 .text .booknow p,
+    .mainCountry .container3 .item .card-sec4 .text .booknow p,
+
+    .mainCountry .container4 .item .card-sec .text .booknow p,
+    .mainCountry .container4 .item .card-sec2 .text .booknow p,
+    .mainCountry .container4 .item .card-sec3 .text .booknow p,
+    .mainCountry .container4 .item .card-sec4 .text .booknow p{
+        font-size: 13px;
+    }
+    .mainCountry .container .item .card .text .booknow button,
+    .mainCountry .container .item .card2 .text .booknow button,
+    .mainCountry .container .item .card3 .text .booknow button,
+    .mainCountry .container .item .card4 .text .booknow button,
+
+    .mainCountry .container2 .item .card .text .booknow button,
+    .mainCountry .container2 .item .card2 .text .booknow button,
+    .mainCountry .container2 .item .card3 .text .booknow button,
+    .mainCountry .container2 .item .card4 .text .booknow button,
+
+    .mainCountry .container3 .item .card-sec .text .booknow button,
+    .mainCountry .container3 .item .card-sec2 .text .booknow button,
+    .mainCountry .container3 .item .card-sec3 .text .booknow button,
+    .mainCountry .container3 .item .card-sec4 .text .booknow button,
+    
+    .mainCountry .container4 .item .card-sec .text .booknow button,
+    .mainCountry .container4 .item .card-sec2 .text .booknow button,
+    .mainCountry .container4 .item .card-sec3 .text .booknow button,
+    .mainCountry .container4 .item .card-sec4 .text .booknow button{
+        font-size: 10px;
+        padding: 2px 15px;
+    }
+    .mainCountry .container .choice,
+    .mainCountry .container2 .choice,
+    .mainCountry .container3 .choice,
+    .mainCountry .container4 .choice{
+        background-color: #efefef;
+    }
+    
+    footer{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        padding-left: 0px;
+    }
+
+    .quoteContainer{
+        width: 100%;
+    }
+}
+
+
+@media(max-width:400px){
+    footer ul{
+        width: 100%;
+        margin: 10px;
+        
+    }
+    footer ul li{
+        font-size: 20px;
+    }
+    footer ul li ul li a{
+        display: block;
+        width: 100%;
+        font-size: 12px;
+        margin: -2px;
+    }
+}

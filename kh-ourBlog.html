@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our_Blog</title>
+    <link rel="stylesheet" href="kh-ourBlogStyle.css">
+</head>
+<body>
+    
+    <header>
+        <a class="logo" href="#">Logo</a>
+        <input type="checkbox" id="menu">
+        <label for="menu">ម៉ីនុយ</label>
+        <nav class="navbar">
+            <ul>
+                <li><a href="kh-index.html">ទំព័រដើម</a></li>
+                <li>
+                    <a href="#">គោលដៅ</a>
+                    <ul>
+                        <li><a href="kh-Distenation_Euroupe.html"><span class="tap"></span>អឺរ៉ុប</a></li>
+                        <li><a href="kh-Distenation_Australia.html"><span class="tap"></span>អូស្រ្តាលី</a></li>
+                        <li><a href="kh-Distenation_Asean.html"><span class="tap"></span>អាស៊ី</a></li>
+                        <li><a href="kh-Distenation_NorthAfrica.html"><span class="tap"></span>ស្វីស</a></li>
+                        <li><a href="kh-Distenation_Africa.html"><span class="tap"></span>អាហ្រិក</a></li>
+                    </ul>
+                </li>
+                <li id="inPage"><a href="kh-aboutUs.html">អំពី</a></li>
+                <li><a href="kh-ourBlog.html">ប្លុក</a></li>
+                <li><a href="#">ទំនាក់ទំនង</a>
+                    <ul>
+                        <li><a href="kh-Contact_Us.html"><span class="tap"></span>ទំនាក់ទំនងយើង</a></li>
+                        <li><a href="kh-MyContact.html"><span class="tap"></span>ទំនាក់ទំនងខ្ញុំ</a></li>
+                    </ul>
+                </li>
+                <li class="btn"><a href="#">ភាសា</a>
+                    <ul>
+                        <li><a href="kh-ourBlog.html"><span class="tap"></span>ខ្មែរ</a></li>
+                        <li><a href="ourBlog.html"><span class="tap"></span>អង់គ្លេស</a></li>
+                    </ul>
+                </li>
+                <li class="btn"><button class="btn-login" onclick="loginBtn()">Login</button></li>
+            </ul>
+        </nav>
+
+        <div class="form formHidden" id="form">
+            <form>
+                <label>អ៊ីមែល: </label>
+                <input id="email" type="email" placeholder="អ៊ីមែលរបស់អ្នក..." required>
+    
+                <label>លេខសម្ងាត់: </label>
+                <input id="pass" type="password" placeholder="លេខសម្ងាត់..." required>
+    
+                <button class="btn-login" type="submit" onclick="btnLogin()">Login</button>
+                <p>-------------- ឬ --------------</p>
+    
+                <div class="toOthers">
+                    <button id="facebook">ចូលជាមួយ Facebook</button>
+                    <button id="google">ចូលជាមួយ Google</button>
+                    <button id="apple">ចូលជាមួយ Apple</button>
+                </div>
+                <butaton onclick="closeBtn()" id="close">បិទ</butaton>
+            </form>
+        </div>
+    </header>
+
+    <div class="cover">
+        <p class="header_text">ប្លុក</p>
+        <p class="text">ប្លុក និងរឿងរ៉ាវអំពីការធ្វើដំណើរ</p>
+    </div>
+
+    <div class="search">
+        <div class="searchpart">
+            <input type="text" placeholder="ស្វែងរកការធ្វើដំណើរ...">
+            <input type="text" placeholder="ប្រភេទ">
+        </div>
+        <div class="searchpart">
+            <input type="text" placeholder="ពេញនិយមបំផុត">
+            <a href="#"><button type="submit">ស្វែងយល់</button></a>
+        </div>
+    </div>
+
+    <main>
+        <div class="soloTrip">
+            <div class="image">
+                <img src="Image/OurPageSoloTrip.jpg" alt="" width="100%">
+            </div>
+            <div class="text">
+                <p class="header_text">ការរៀបចំសម្រាប់ដំណើរកម្សាន្តតែម្នាក់ឯងលើកដំបូងរបស់អ្នក</p>
+                <p class="text-1">
+                    ការធ្វើដំណើរតែម្នាក់ឯងគឺជាបញ្ហាប្រឈមដ៏គួរឱ្យរំភើបមួយ! ខាងក្រោមនេះគឺជាគន្លឹះសំខាន់ៗដើម្បីជួយអ្នកឱ្យរីករាយនឹងដំណើរផ្សងព្រេងតែម្នាក់ឯងដ៏មានសុវត្ថិភាព និងមិនអាចបំភ្លេចបាន។
+                </p>
+            </div>
+        </div>
+
+        <div class="itineraries">
+            <p class="header_text">ផែនការធ្វើដំណើរដែលរៀបចំដោយអ្នកជំនាញរបស់យើង</p>
+            <div class="item_continer">
+                <div class="item">
+                    <div class="card" onclick="shoMessage()">
+                        <img src="Image/OurPageFoodsInFrance.jpg" alt="" width="100%">
+                        <div class="profile_container">
+                            <p class="text">៣ថ្ងៃនៅទីក្រុងសាន់ហ្វ្រាន់ស៊ីស្កូ</p>
+                            <div class="profile">
+                                <img class="pro_image" src="Image/profile-4.jpg" alt="">
+                                <p class="name">ចរណៃ</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card" onclick="shoMessage()">
+                        <img src="Image/ourOageRome.jpg" alt="" width="100%">
+                        <div class="profile_container">
+                            <p class="text">៣ថ្ងៃនៅទីក្រុងរ៉ូមសម្រាប់គ្រួសារ</p>
+                            <div class="profile">
+                                <img class="pro_image" src="Image/profile-3.jpg" alt="">
+                                <p class="name">សីហា</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="item">
+                    <div class="card" onclick="shoMessage()">
+                        <img src="Image/ourPageLondon.jpg" alt="" width="100%">
+                        <div class="profile_container">
+                            <p class="text">៣ថ្ងៃនៅទីក្រុងឡុងដ៍ជាលើកដំបូង</p>
+                            <div class="profile">
+                                <img class="pro_image" src="Image/profile-2.jpg" alt="">
+                                <p class="name">សុខ នាត</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card" onclick="shoMessage()">
+                        <img src="Image/ourPageParis.jpg" alt="" width="100%">
+                        <div class="profile_container">
+                            <p class="text">៣ថ្ងៃនៅទីក្រុងប៉ារីសជាលើកដំបូង</p>
+                            <div class="profile">
+                                <img class="pro_image" src="Image/profile-1.jpg" alt="">
+                                <p class="name">សុវត្តិ មុនី</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="exploreByInterest-text">
+            <p class="header_text">ស្វែងយល់អំពី</p>
+        </div>
+        <div class="exploreByInterest">
+            
+            <div class="item">
+                <div class="card" onclick="shoMessage()">
+                    <img src="Image/our1-artAndCurlture.jpg" alt="">
+                    <p class="name">សិល្បៈ និងវប្បធម៌</p>
+                </div>
+                <div class="card" onclick="shoMessage()">
+                    <img src="Image/our4-foodAndDrink.jpg" alt="">
+                    <p class="name">អាហារ និងភេសជ្ជៈ</p>
+                </div>
+            </div>
+
+            <div class="item">
+                <div class="card" onclick="shoMessage()">
+                    <img src="Image/our2-nationalpark.jpg" alt="">
+                    <p class="name">ឧទ្យានជាតិ</p>
+                </div>
+                <div class="card" onclick="shoMessage()">
+                    <img src="Image/our5-sea.jpg" alt="">
+                    <p class="name">សមុទ្រ</p>
+                </div>
+            </div>
+
+            <div class="item">
+                <div class="card" onclick="shoMessage()">
+                    <img src="Image/our3-musuem.jpg" alt="">
+                    <p class="name">សារមន្ទីរ</p>
+                </div>
+                <div class="card" onclick="shoMessage()">
+                    <img src="Image/our6-city.jpg" alt="">
+                    <p class="name">ទីក្រុង</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="itineraries">
+            <p class="header_text">រឿងរ៉ាវល្បីៗពីពិភពលោក</p>
+            <div class="item_continer">
+                <div class="item">
+                    <div class="card" onclick="shoMessage()">
+                        <img src="Image/our-1Bioluminescent Bays.jpg" alt="" width="100%">
+                        <div class="profile_container">
+                            <p class="text">៩ ក្នុងចំណោម ជីវពន្លឺ ល្អបំផុត</p>
+                            <div class="profile">
+                                <img class="pro_image" src="Image/profile-5.jpg" alt="">
+                                <p class="name">ផល្លា</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card" onclick="shoMessage()">
+                        <img src="Image/our-2.jpg" alt="" width="100%">
+                        <div class="profile_container">
+                            <p class="text">បទពិសោធន៍មើលផ្កាយទាំង ១៥</p>
+                            <div class="profile">
+                                <img class="pro_image" src="Image/profile-6.jpg" alt="">
+                                <p class="name">ប៊ុត សីហា</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="item">
+                    <div class="card" onclick="shoMessage()">
+                        <img src="Image/our-3wednesday.jpg" alt="" width="100%">
+                        <div class="profile_container">
+                            <p class="text">ធ្វើដំណើរ និងទស្សនាភាពយន្ត</p>
+                            <div class="profile">
+                                <img class="pro_image" src="Image/profile-7.gif" alt="">
+                                <p class="name">មួយ មួយ</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card" onclick="shoMessage()">
+                        <img src="Image/our-4noth-africa.jpg" alt="" width="100%">
+                        <div class="profile_container">
+                            <p class="text">ទៅរកហ្វូស៊ីលនៅអាមេរិក</p>
+                            <div class="profile">
+                                <img class="pro_image" src="Image/profile-8.jpg" alt="">
+                                <p class="name">សុខ ចាន់</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+         <div class="exploreByInterest-text">
+            <p class="header_text">អត្ថបទពិសេស</p>
+        </div>
+        <div class="exploreByInterest">
+            
+            <div class="item">
+                <div class="card" onclick="shoMessage()">
+                    <img src="Image/blog-teamwork.jpg" alt="">
+                    <p class="name">ការធ្វើការជាក្រុម</p>
+                </div>
+                <div class="card" onclick="shoMessage()">
+                    <img src="Image/blog-ourJourney.jpg" alt="">
+                    <p class="name">ដំណើររបស់យើង</p>
+                </div>
+            </div>
+
+            <div class="item">
+                <div class="card" onclick="shoMessage()">
+                    <img src="Image/blog-career.jpg" alt="">
+                    <p class="name">ការរីកចម្រើននៃអាជីព</p>
+                </div>
+                <div class="card" onclick="shoMessage()">
+                    <img src="Image/blog-welcome.jpg" alt="">
+                    <p class="name">សូមស្វាគមន៍</p>
+                </div>
+            </div>
+
+            <div class="item">
+                <div class="card" onclick="shoMessage()">
+                    <img src="Image/blog-discover.jpg" alt="">
+                    <p class="name">ស្វែងយល់</p>
+                </div>
+                <div class="card" onclick="shoMessage()">
+                    <img src="Image/blog-data-analyst.jpg" alt="">
+                    <p class="name">អ្នកវិភាគទិន្នន័យ</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="itineraries">
+            <p class="header_text">ដំណើរប្រកបដោយការទទួលខុសត្រូវ</p>
+            <div class="item_continer">
+                <div class="item">
+                    <div class="card" onclick="shoMessage()">
+                        <img src="Image/blog-5 of the Best Sustainable Travel.jpg" alt="" width="100%">
+                        <div class="profile_container">
+                            <p class="text">ការធ្វើដំណើរប្រកបដោយនិរន្តរភាព</p>
+                            <div class="profile">
+                                <img class="pro_image" src="Image/profile-8.jpg" alt="">
+                                <p class="name">ចន វ៉ិច</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card" onclick="shoMessage()">
+                        <img src="Image/blog-6 ways to Minimize Tourism.jpg" alt="" width="100%">
+                        <div class="profile_container">
+                            <p class="text">វិធី ៦ យ៉ាងដើម្បីកាត់បន្ថយចំណាយ</p>
+                            <div class="profile">
+                                <img class="pro_image" src="Image/profile-1.jpg" alt="">
+                                <p class="name">លីហ្សា</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="item">
+                    <div class="card" onclick="shoMessage()">
+                        <img src="Image/blog-Plinia, The Jazz Singer in Dublin.jpg" alt="" width="100%">
+                        <div class="profile_container">
+                            <p class="text">អ្នកចម្រៀងនៅទីក្រុង ឌុប្លីន</p>
+                            <div class="profile">
+                                <img class="pro_image" src="Image/profile-2.jpg" alt="">
+                                <p class="name">ផ្លានីយ៉ា</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card" onclick="shoMessage()">
+                        <img src="Image/blog-The Swimming Traveler in Seoul.jpg" alt="" width="100%">
+                        <div class="profile_container">
+                            <p class="text">ធ្វើដំណើរនៅទីក្រុងសេអ៊ូល</p>
+                            <div class="profile">
+                                <img class="pro_image" src="Image/profile-4.jpg" alt="">
+                                <p class="name">សុង ជីន វូ</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="getComback">
+            <p class="header_text">រកមិនឃើញអ្វីដែលអ្នកកំពុងស្វែងរកមែនទេ? កុំបារម្ភ!</p>
+            <button>ទទួលបានការវិលត្រឡប់មកវិញ ></button>
+        </div>
+    </main>
+
+    <div class="message none" id="message">
+        <p>កំពុងស្ថិតក្នុងការអភិវឌ្ឍន៍</p>
+        <button onclick="btn_messageClose()">យល់ព្រម</button>
+    </div>
+    
+    <footer>
+        <ul>
+            <li>ទំនាក់ទំនង
+                <ul>
+                    <li><a href="">០៨១ ២៣៦ ៦៤៤</a></li>
+                    <li><a href="kh-Contact_Us.html">ការរជជែក</a></li>
+                    <li><a href="">ភ្នំពេញ កម្ពុជា</a></li>
+                    <li><a href="">អ៊ីមែល</a></li>
+                    <li><a href="">តេឡេក្រាម</a></li>
+                </ul>
+            </li>
+            <li>ចាប់អារម្មណ៍
+                <ul>
+                    <li><a href="">ដំណើរផ្សងព្រេង</a></li>
+                    <li><a href="">សិល្បៈ វប្បធម៌</a></li>
+                    <li><a href="">ឆ្នេរ, កោះ</a></li>
+                    <li><a href="">វិស្សមកាល</a></li>
+                    <li><a href="">អាហារ</a></li>
+                </ul>
+            </li>
+            <li>គោលដៅ
+                <ul>
+                    <li><a href="kh-Distenation_Asean.html">កញ្ចប់អាស៊ាន</a></li>
+                    <li><a href="kh-Distenation_Euroupe.html">កញ្ចប់​អឺរ៉ុប</a></li>
+                    <li><a href="kh-Distenation_Africa.html">កញ្ចប់អាហ្វ្រិក</a></li>
+                    <li><a href="kh-Distenation_Australia.html">កញ្ចប់​អូស្ត្រាលី</a></li>
+                    <li><a href="kh-Distenation_NorthAfrica.html">កញ្ចប់​ស្វីស</a></li>
+                </ul>
+            </li>
+            <li>តំណភ្ជាប់
+                <ul>
+                    <li><a href="kh-index.html">ទំព័រដើម</a></li>
+                    <li><a href="kh-aboutUs.html">អំពី</a></li>
+                    <li><a href="kh-ourBlog.html">ប្លុក</a></li>
+                    <li><a href="kh-Contact_Us.html">ទំនាក់ទំនង</a></li>
+                    <li><a href="kh-MyContact.html">ទំនាក់ទំនងខ្ញុំ</a></li>
+                </ul>
+            </li>
+        </ul>
+    </footer>
+    
+    <script>
+        // Form Login
+        const form = document.getElementById("form");
+        const email = document.getElementById("email");
+        const pass = document.getElementById("form");
+        function loginBtn(){
+            form.classList.add("showForm");
+        }
+        function closeBtn(){
+            form.classList.remove("showForm");
+        }
+
+        //Information Form
+        function bookNowBtn(){
+            document.getElementById("formInformation").classList.remove("hidden");
+            document.body.style.overflowY = `hidden`;
+        }
+        function infoomationCloseBtn(){
+            document.getElementById("formInformation").classList.add("hidden");
+            document.body.style.overflowY = `scroll`;
+        }
+
+        //development
+
+        function developItem(){
+            document.getElementById("formdevelop").classList.remove("hidden")
+            document.body.style.overflowY = `hidden`;
+        }
+        function btnOk(){
+            document.getElementById("formdevelop").classList.add("hidden")
+            document.body.style.overflowY = `scroll`;
+        }
+
+
+        function shoMessage(){
+            document.getElementById("message").classList.remove("none");
+            document.body.style.overflow = `hidden`;
+        }
+        function btn_messageClose(){
+            document.getElementById("message").classList.add("none");
+            document.body.style.overflow = `scroll`;
+        }
+    </script>
+</body>
+</html>

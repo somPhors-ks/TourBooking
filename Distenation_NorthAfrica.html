@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Switzerland</title>
+    <link rel="stylesheet" href="Distenation_AustraliaStyle.css">
+</head>
+<body>
+    
+    <header>
+        <a class="logo" href="#">Logo</a>
+        <input type="checkbox" id="menu">
+        <label for="menu">Menu</label>
+        <nav class="navbar">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li>
+                    <a href="#">Destination</a>
+                    <ul>
+                        <li><a href="Distenation_Euroupe.html"><span class="tap"></span> Europe</a></li>
+                        <li><a href="Distenation_Australia.html"><span class="tap"></span> Australia</a></li>
+                        <li><a href="Distenation_Asean.html"><span class="tap"></span> Asia</a></li>
+                        <li><a href="Distenation_NorthAfrica.html"><span class="tap"></span>Switzerland</a></li>
+                        <li><a href="Distenation_Africa.html"><span class="tap"></span>Africa</a></li>
+                    </ul>
+                </li>
+                <li><a href="aboutUs.html">About</a></li>
+                <li><a href="ourBlog.html">Blog</a></li>
+                <li><a href="#">Contact</a>
+                    <ul>
+                        <li><a href="Contact_Us.html"><span class="tap"></span> Contact Us</a></li>
+                        <li><a href="MyContact.html"><span class="tap"></span> Contact Me</a></li>
+                    </ul>
+                </li>
+                <li class="btn"><a href="#">Language</a>
+                    <ul>
+                        <li><a href="kh-Distenation_NorthAfrica.html"><span class="tap"></span> Khmer</a></li>
+                        <li><a href="Distenation_NorthAfrica.html"><span class="tap"></span> English</a></li>
+                    </ul>
+                </li>
+                <li class="btn"><button class="btn-login" onclick="loginBtn()">Login</button></li>
+            </ul>
+        </nav>
+
+        <div class="form formHidden" id="form">
+            <p>Login</p>
+            <form>
+                <label>Email: </label>
+                <input id="email" type="email" placeholder="Enter Your Email..." required>
+    
+                <label>Password: </label>
+                <input id="pass" type="password" placeholder="Enter Your Password..." required>
+    
+                <button class="btn-login" type="submit" onclick="btnLogin()">Login</button>
+                <p>-------------- or --------------</p>
+    
+                <div class="toOthers">
+                    <button id="facebook">Login With Facebook</button>
+                    <button id="google">Login With Google</button>
+                    <button id="apple">Login With Apple</button>
+                </div>
+                <butaton onclick="closeBtn()" id="close">Close</butaton>
+            </form>
+        </div>
+    </header>
+
+    <div class="coverPage"></div>
+    <style>
+        .coverPage{
+            position: relative;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-top: 50px;
+            width: 100%;
+            height: 450px;
+            background-image: url(Image/swit-cover.jpg);
+            background-position: center;
+            background-size: cover;
+            background-repeat: no-repeat;
+        }
+        .assessible{
+            position: relative;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-top: 50px;
+            width: 100%;
+            height: 450px;
+            background-image: url(Image/swi-assisseble.jpg);
+            background-position: center;
+            background-size: cover;
+            background-repeat: no-repeat;
+            border-radius: 18px;
+            cursor: pointer;
+        }
+        @media (max-width:900pc) {
+            .assessible{
+                height: 250px;
+                margin-top: 5px;
+            }
+            .assessible .text p{
+                font-size: 18px;
+            }
+            .assessible .text button{
+                padding: 2px 25px;
+                font-size: 12px;
+            }
+        }
+
+        @media(max-width:600px){
+            .coverPage{
+                height: 200px;
+            }
+        }
+        @media(max-width:600px){
+            .assessible{
+                width: 92%;
+                margin: auto;
+                height: 150px;
+            }
+            .assessible .text p{
+                font-size: 14px;
+            }
+            .assessible .text button{
+                display: none;
+                font-size: 6px;
+                height: 20px;
+                width: 60px;
+                padding: 2px;
+            }
+        }
+    </style>
+
+    <main>
+        <div class="box_header">
+            <div class="box" onclick="loginBtn()">
+                <img src="Image/swit-box-image1.jpg" alt="">
+                <p>Come and say G'day</p>
+            </div>
+            <div class="box" onclick="loginBtn()">
+                <img src="Image/swit-box-image2.jpg" alt="">
+                <p>What's On</p>
+            </div>
+            <div class="box" onclick="loginBtn()">
+                <img src="Image/swit-box-image3.jpg" alt="">
+                <p>Trips and itineraries</p>
+            </div>
+            <div class="box" onclick="loginBtn()">
+                <img src="Image/swit-box-image4.jpg" alt="">
+                <p>Travel packages</p>
+            </div>
+        </div>
+
+        <div class="assessible" onclick="loginBtn()">
+            <div class="text">
+                <p>
+                    Accessible travel around Switzerland
+                </p>
+                <button>Learn More</button>
+            </div>
+        </div>
+
+        <div class="topPlace">
+            <p class="header-Text">Top Place to go in Switzerland</p>
+            <div class="containerTopPlace">
+
+                <div class="partItem">
+                    <div class="card" onclick="loginBtn()">
+                        <img src="Image/swi-bestPlace- Montreux.jpeg" alt="">
+                        <p>Montreux</p>
+                    </div>
+                    <div class="card" onclick="loginBtn()">
+                        <img src="Image/swi-bestPlace-beauty of Sion.jpeg" alt="">  
+                        <p>beauty of Sion</p>
+                    </div>
+                </div>
+
+                <div class="partItem">
+                    <div class="card" onclick="loginBtn()">
+                        <img src="Image/swi-bestPlace-Head to Bern.jpeg" alt="">
+                        <p>Head to Bern</p>
+                    </div>
+                    <div class="card" onclick="loginBtn()">
+                        <img src="Image/swi-bestPlace-Start with Winterthur.jpeg" alt="">
+                        <p>Start with Winterthur</p>
+                    </div>
+                </div>
+
+                <div class="partItem">
+                    <div class="card" onclick="loginBtn()">
+                        <img src="Image/swi-bestPlace-the Rhine Falls.jpeg" alt="">
+                        <p>the Rhine Falls</p>
+                    </div>
+                    <div class="card" onclick="loginBtn()">
+                        <img src="Image/swi-bestPlace-Zurich’s Old Town.jpeg" alt="">
+                        <p>Zurich’s Old Town</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="topPlace">
+            <p class="header-Text">Top things to do in Switzerland</p>
+            <div class="containerTopPlace">
+
+                <div class="partItem">
+                    <div class="card" onclick="loginBtn()">
+                        <img src="Image/swit-todo-All aboard the chocolate train from Montreux.jpg" alt="">
+                        <p>aboard the chocolate train</p>
+                    </div>
+                    <div class="card" onclick="loginBtn()">
+                        <img src="Image/swit-todo-Best Family Holiday.jpg" alt="">  
+                        <p>Best Family Holiday</p>
+                    </div>
+                </div>
+
+                <div class="partItem">
+                    <div class="card" onclick="loginBtn()">
+                        <img src="Image/swit-todo-Get the Lindt experience in Lucerne.jpg" alt="">
+                        <p>experience in Lucerne</p>
+                    </div>
+                    <div class="card" onclick="loginBtn()">
+                        <img src="Image/swit-todo-Tour Lake Lucerne.jpg" alt="">
+                        <p>Tour Lake Lucerne</p>
+                    </div>
+                </div>
+
+                <div class="partItem">
+                    <div class="card" onclick="loginBtn()">
+                        <img src="Image/swit-todo-Visit Lucerne's colourful old town.jpg" alt="">
+                        <p>Visit Lucerne</p>
+                    </div>
+                    <div class="card" onclick="loginBtn()">
+                        <img src="Image/swit-todo-Ziplining in Grindelwald.jpg" alt="">
+                        <p>Ziplining in Grindelwald</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="articles">
+            <p class="headerText">More articles like this</p>
+            <div class="item_container">
+                <div class="card" onclick="loginBtn()">
+                    <p class="text1">Things to do</p>
+                    <img src="Image/swit-article-image1.jpg" alt="">
+                    <p class="text2">with these 5 foodie road trips</p>
+                </div>
+                <div class="card" onclick="loginBtn()">
+                    <p class="text1">Things to do</p>
+                    <img src="Image/swit-article-image2.jpg" alt="">
+                    <p class="text2">Go to Skitting</p>
+                </div>
+                <div class="card" onclick="loginBtn()">
+                    <p class="text1">Things to do</p>
+                    <img src="Image/swit-article-image3.jpg" alt="">
+                    <p class="text2">walking in Switzerland</p>
+                </div>
+                <div class="card" onclick="loginBtn()">
+                    <p class="text1">Things to do</p>
+                    <img src="Image/swit-article-image4.jpg" alt="">
+                    <p class="text2">Resturants</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <ul>
+            <li>Contact
+                <ul>
+                    <li><a href="">081 236 644</a></li>
+                    <li><a href="">Email</a></li>
+                    <li><a href="">Chat With Us</a></li>
+                    <li><a href="">Phnom Pehn, Cambodia</a></li>
+                </ul>
+            </li>
+            <li>Interests
+                <ul>
+                    <li><a href="">Adenture Travel</a></li>
+                    <li><a href="">Art and Culture</a></li>
+                    <li><a href="">Beaches, Islands</a></li>
+                    <li><a href="">Family Holiday</a></li>
+                    <li><a href="">Foods, Drinks</a></li>
+                </ul>
+            </li>
+            <li>Destination
+                <ul>
+                    <li><a href="Distenation_Asean.html">Asean</a></li>
+                    <li><a href="Distenation_Euroupe.html">Europe</a></li>
+                    <li><a href="Distenation_Africa.html">Africa</a></li>
+                    <li><a href="Distenation_Australia.html">Australia</a></li>
+                    <li><a href="Distenation_NorthAfrica.html">Switzerland</a></li>
+                </ul>
+            </li>
+            <li>Quick Links
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="aboutUs.html">About</a></li>
+                    <li><a href="ourBlog.html">Blog</a></li>
+                    <li><a href="Contact_Us.html">Contact</a></li>
+                    <li><a href="MyContact.html">Contact Me</a></li>
+                </ul>
+            </li>
+        </ul>
+    </footer>
+    
+    <div class="development" id="development">
+        In Development
+        <button onclick="btn_ok()">OK</button>
+    </div>
+    <script>
+        document.getElementById("development").style.display = `none`;
+
+        function loginBtn(){
+            document.getElementById("development").style.display = `flex`;
+            document.body.style.overflow = `hidden`;
+        }
+        function btn_ok(){
+            document.getElementById("development").style.display = `none`;
+            document.body.style.overflow = `scroll`;
+        }
+    </script>
+</body>
+</html>

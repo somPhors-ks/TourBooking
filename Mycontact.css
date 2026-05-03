@@ -1,0 +1,805 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    text-transform: capitalize;
+    font-family: Thmey;
+}
+html{
+    scroll-behavior: smooth;
+}
+@font-face {
+    font-family: Thmey;
+    src: url(font/Kh\ OreangOv\ Thmey[Version1.20].ttf);
+}
+@font-face {
+    font-family: FREESCPT;
+    src: url(font/FREESCPT.TTF);
+}
+body{
+    font-family: Thmey;
+}
+body button:hover{
+    box-shadow: 5px 5px 5px rgba(49, 49, 49, 0.5);
+}
+header{
+    position: fixed;
+    left: 0; right: 0; top: 0;
+    background-color: white;
+    box-shadow: 0 5px 10px rgba(80, 80, 80, 0.1);
+    padding: 0px 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    z-index: 1000;
+}
+header .navbar{
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+header .logo{
+    font-size: 1.6rem;
+    font-weight: bold;
+    color: #000000;
+}
+header .navbar ul{
+    list-style-type: none;
+}
+header .navbar ul li{
+    position: relative;
+    float: left;
+    font-weight: 600;
+}
+header .navbar ul li a{
+    display: block;
+    font-size: 20px;
+    color: #000000;
+    padding: 15px;
+    transition: all 0.5s;
+}
+header .navbar ul li a:hover{
+    background: rgb(15, 15, 52);
+    color: #ffffff;
+    transition: all 0.5s;
+}
+header .navbar ul li ul{
+    position: absolute;
+    display: none;
+    left: 0;
+    width: 200px;
+    background-color: #ffffff;
+}
+header .navbar ul li ul li{
+    width: 100%;
+    border-top: 1px solid rgba(0, 0, 0, 0.1);
+}
+header .navbar ul li:focus-within > ul,
+header .navbar ul li:hover > ul{
+    display: initial;
+}
+header .navbar .btn-login{
+    padding: 2px 25px;
+    background-color: #0f1437;
+    color: #ffffff;
+    border-radius: 12px;
+    cursor: pointer;
+    font-size: 16px;
+    margin-left: 10px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    transition: all .5s;
+    text-align: center;
+}
+header .navbar .btn-login:hover{
+    transition: all .5s;
+    box-shadow: 5px 5px 5px rgba(54, 54, 54, 0.6);
+}
+#menu{
+    display: none;
+}
+header label{
+    font-size: 20px;
+    cursor: pointer;
+    color: #000000;
+    display: none;
+}
+
+
+.form{
+    position: fixed;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    width: 400px;
+    height: 500px;
+    border-radius: 12px;
+    background-color: #ffffff;
+    z-index: 1200;
+    padding: 15px;
+    transition: all 0.5s;
+}
+.formHidden{
+    display: none;
+}
+.showForm{
+    display: block;
+}
+.form p{
+    font-size: 26px;
+    font-weight: 600;
+}
+.form form{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+}
+.form form input{
+    border: solid rgba(102, 102, 102, 0.76) 2px;
+    padding: 5px;
+    border-radius: 6px;
+}
+.form form .btn-login, .form form .toOthers button{
+    margin-top: 30px;
+    background-color: #0f1437;
+    color: white;
+    font-weight: bold;
+    padding: 5px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.5s;
+}
+.form form p{
+    font-size: 16px;
+    text-align: center;
+    color: #484849c5;
+}
+.form form .toOthers button{
+    margin-top: 5px;
+}
+.form form .toOthers #facebook{
+    background-color: #202a8b;
+}
+.form form .toOthers #google{
+    background-color: #9c1265;
+}
+.form form .toOthers #apple{
+    background-color: #0f7511;
+}
+.form form .btn-login:hover{
+    background-color: #101c73;
+    transition: all 0.5s;
+}
+.form form label{
+    margin-top: 10px;
+    display: block;
+}
+.form form .toOthers{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.form form #close{
+    position: absolute;
+    background-color: #0f1437;
+    color: #ffffff;
+    bottom: 10px;
+    right: 20px;
+    padding: 2px 25px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.5s;
+}
+
+.contianer-info{
+    width: 90%;
+    margin: auto;
+    margin-top: 100px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.contianer-info .headerText{
+    font-size: 30px;
+    font-weight: 600;
+    width: 100%;
+    margin-bottom: -10px;
+}
+.contianer-info .main-text{
+    margin-bottom: 20px;
+}
+.information{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: start  ;
+    gap: 15px;
+}
+.information .item-1{
+    width: 25%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+.information .item-1 .image{
+    width: 100%;
+    height: 335px;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 20px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.4);
+}
+.information .item-1 .image-bg{
+    width: 100%;
+    height: 335px;
+    padding: 10px;
+    background-image: url(Image/mypic1.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 20px;
+}
+/* .information .item-1 .image img{
+    width: 100%;
+    border-radius: 10px;
+} */
+.info{
+    width: 100%;
+    height: 265px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.4);
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    border-radius: 20px;
+}
+.info .info-item{
+    width: 100%;
+    padding: 5px 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+    border-radius: 25px;
+}
+
+.information .item-2{
+    width: 35%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+.name{
+    width: 100%;
+    height: 220px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.4);
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    border-radius: 20px;
+}
+.text-animation{
+    width: 100%;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    font-size: 20px;
+    min-width: 280px;
+    line-height: 1.2;
+}
+.text-animation .animation{
+    position: relative;
+    display: inline-block;
+    vertical-align: middle;
+    line-height: 1.2;
+}
+.text-animation .animation::before{
+    content: 'Web Developer';
+    color: #1d50ea;
+    animation: word 20s infinite;
+}
+.text-animation .animation::after{
+    content: '';
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    right: 0;
+    width: 100%;
+    height: 1.2em;
+    background-color: #fff; /* page background */
+    border-left: 2px solid #1d50ea;
+    animation:
+        cursor 0.6s infinite,
+        typing 20s steps(14) infinite;
+}
+
+
+/* Cursor blink */
+@keyframes cursor {
+    50%{
+        border-left-color: transparent;
+    }
+}
+
+/* Words change */
+@keyframes word {
+    0%, 20% {
+        content: 'Web Development';
+    }
+    21%, 40% {
+        content: 'Programmer';
+    }
+    41%, 60% {
+        content: 'UX-UI Designer';
+    }
+    61%, 80% {
+        content: 'Student';
+    }
+    81%, 100% {
+        content: 'Coding Techniques';
+    }
+}
+
+/* Typing effect */
+@keyframes typing {
+    10%, 15%, 30%, 35%, 50%, 55%, 70%, 75%, 90%, 95% {
+        width: 0;
+    }
+    5%, 20%, 25%, 40%, 45%, 60%, 65%, 80%, 85% {
+        width: 100%;
+    }
+}
+
+.add{
+    width: 100%;
+    height: 380px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.4);
+    padding: 10px;
+    padding-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    border-radius: 20px;
+    padding-bottom: 52px;
+}
+.add .info-item{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    padding: 5px 20px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+    border-radius: 25px;
+}
+
+.item-3{
+    width: 40%;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: start;
+    gap: 10px;
+    border-radius: 20px;
+}
+.form-info{
+    width: 100%;
+    height: 440px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.4);
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: start;
+    gap: 10px;
+    border-radius: 20px;
+}
+.form-info form{
+    width: 100%;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: start;
+    gap: 10px;
+    border-radius: 20px;
+}
+.form-info form input, .form-info form textarea{
+    border-radius: 6px;
+    border: none;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.2);
+    padding: 5px;
+    width: 100%;
+}
+.form-info form input:focus, .form-info form textarea:focus{
+    border: 2px solid #1d50ea;
+    outline: none;
+}
+label{
+    margin-bottom: -5px;
+}
+.btn-message{
+    background-color: #0f1437;
+    border-radius: 8px;
+    padding: 5px;
+    border: none;
+    width: 100%;
+    color: #ffffff;
+    transition: 0.5s all;
+}
+
+.social{
+    width: 100%;
+    height: 165px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.4);
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: start;
+    gap: 10px;
+    border-radius: 20px;
+}
+.social .social-item{
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+.social .social-item a{
+    display: block;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.2);
+    color: #000000;
+    padding: 5px;
+    border-radius: 16px;
+    width: 30%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: 0.5s all;
+}
+.social .social-item a:hover{
+    box-shadow: 0 0 5px rgb(255, 3, 3);
+    cursor: pointer;
+    transition: 0.5s all;
+}
+
+.marquee{
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    background-color: #13173c;
+    padding: 10px;
+    color: white;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+
+
+
+
+
+footer{
+    position: relative;
+    width: 100%;
+    background-color: #B2B2B2;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding:  30px 0 30px 0;
+    margin-top: 35px;
+}
+footer ul{
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: start;
+}
+footer ul li ul{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+}
+footer ul li{
+    font-size: 26px;
+    margin: 30px;
+    font-weight: 600;
+}
+footer ul li ul li{
+    margin: 0;
+}
+footer ul li ul li a{
+    display: block;
+    color: #000000;
+    font-size: 18px;
+    margin: 0;
+    font-weight: normal;
+}
+footer ul li ul li a:hover{
+    color: #7b7b7b;
+}
+
+
+
+@media(max-width:900px){
+    header{
+        padding: 0 20px;
+    }
+    header label{
+        display: initial;
+    }
+    header .navbar{
+        display: none;
+        position: absolute;
+        width: 250px;
+        top: 100%; right: 0;
+        background-color: #ffffff;
+        border-top: 1px solid rgba(0, 0, 0, 0.1);
+    }
+    header .navbar ul li{
+        width: 100%;
+    }
+    header .navbar ul li ul{
+        position: relative;
+        width: 100%;
+    }
+    header .navbar ul li ul li{
+        background-color: hsl(0, 0%, 85%);
+        font-size: 16px;
+    }
+    header .navbar ul li ul li .tap{
+        margin-left: 15px;
+    }
+    #menu:checked ~ .navbar{
+        display: initial;
+    }
+
+    .cover{
+        height: 300px;
+    }
+    .container .image{
+        width: 40%;
+    }
+    .container .text{
+        width: 60%;
+    }
+    .container .text .name{
+        font-size: 20px;
+    }
+    .container .text .text-animation{
+        font-size: 20px;
+    }
+    .container .text .item{
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+    .container .text .item .acc{
+        font-size: 14px;
+        width: 29%;
+    }
+
+    .contianer-info{
+        margin-top: 50px;
+    }
+    .information{
+        flex-wrap: wrap;
+    }
+    .information .item-1{
+        flex-direction: row;
+        width: 98%;
+        justify-content: start;
+        align-items: start;
+    }
+    .information .item-1 .image{
+        width: 267px;
+        height: 267px;
+    }
+    .information .item-1 .image img{
+        width: 247px;
+        height: 247px;
+    }
+    .information .item-1 .info{
+        width: 70%;
+    }
+
+    .information .item-2{
+        width: 48%;
+    }
+    .information .item-3{
+        width: 48%;
+    }
+
+    .add{
+        padding-bottom: 22px;
+    }
+
+    footer{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        padding-left: 30px;
+    }
+    footer ul{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        
+    }
+    footer ul li{
+        width: 40%;
+    }
+    footer ul li ul{
+        display: flex;
+        flex-direction: column;
+        justify-content: start;
+        align-items: start;
+    }
+    footer ul li ul li{
+        width: 100%;
+    }
+}
+
+
+@media(max-width:750px){
+    footer{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        padding-left: 0px;
+    }
+    footer ul{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin: 10px;
+        
+    }
+    footer ul li{
+        width: 30%;
+    }
+    footer ul li ul{
+        display: flex;
+        flex-direction: column;
+        justify-content: start;
+        align-items: start;
+    }
+    footer ul li ul li a{
+        display: block;
+        width: 100%;
+        font-size: 14px;
+    }
+
+    .container{
+        flex-direction: column;
+    }
+    .container .image{
+        width: 80%;
+    }
+    .container .text{
+        width: 100%;
+    }
+}
+
+
+@media(max-width:700px){
+    footer{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        padding-left: 0px;
+    }
+    footer ul{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin: 10px;
+        
+    }
+    footer ul li{
+        width: 30%;
+    }
+    footer ul li ul{
+        display: flex;
+        flex-direction: column;
+        justify-content: start;
+        align-items: start;
+    }
+    footer ul li ul li a{
+        display: block;
+        width: 100%;
+        font-size: 14px;
+    }
+
+    .information .item-1{
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+    .information .item-1 .image{
+        border-radius: 30px;
+        width: 100%;
+        height: auto;
+    }
+    .information .item-1 .image img{
+        border-radius: 20px;
+        width: 100%;
+        height: auto;
+    }
+    .information .item-1 .info{
+        width: 100%;
+    }
+    .information .item-2, .information .item-3{
+        width: 100%;
+    }
+}
+
+@media(max-width:500px){
+    header .navbar{
+        width: 60%;
+    }
+    header .logo{
+        font-size: 20px;
+    }
+
+    .contianer .mycontact .myName{
+        font-size: 14px;
+    }
+    .contianer .mycontact .text{
+        font-size: 10px;
+    }
+    .descipt{
+        font-size: 12px;
+    }
+    .header{
+        height: 200px;
+    }
+    .contianer{
+        width: 100%;
+        padding: 15px;
+    }
+
+    .name{
+        height: 260px;
+    }
+    footer{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        padding-left: 0px;
+    }
+    footer ul li{
+        font-size: 18px;
+    }
+}

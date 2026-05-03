@@ -1,0 +1,610 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HomePage</title>
+    <link rel="stylesheet" href="indexStyle.css">
+</head>
+<body>
+    <header>
+        <a class="logo" href="#">Logo</a>
+        <input type="checkbox" id="menu">
+        <label for="menu">Menu</label>
+        <nav class="navbar">
+            <ul>
+                <li id="inPage"><a href="index.html">Home</a></li>
+                <li>
+                    <a href="#">Destination</a>
+                    <ul>
+                        <li><a href="Distenation_Euroupe.html"><span class="tap"></span> Europe</a></li>
+                        <li><a href="Distenation_Australia.html"><span class="tap"></span> Australia</a></li>
+                        <li><a href="Distenation_Asean.html"><span class="tap"></span> Asia</a></li>
+                        <li><a href="Distenation_NorthAfrica.html"><span class="tap"></span>Switzerland</a></li>
+                        <li><a href="Distenation_Africa.html"><span class="tap"></span>Africa</a></li>
+                    </ul>
+                </li>
+                <li><a href="aboutUs.html">About</a></li>
+                <li><a href="ourBlog.html">Blog</a></li>
+                <li><a href="#">Contact</a>
+                    <ul>
+                        <li><a href="Contact_Us.html"><span class="tap"></span> Contact Us</a></li>
+                        <li><a href="MyContact.html"><span class="tap"></span> Contact Me</a></li>
+                    </ul>
+                </li>
+                <li class="btn"><a href="#">Language</a>
+                    <ul>
+                        <li><a href="kh-index.html"><span class="tap"></span> Khmer</a></li>
+                        <li><a href="index.html"><span class="tap"></span> English</a></li>
+                    </ul>
+                </li>
+                <li class="btn"><button class="btn-login" onclick="loginBtn()">Login</button></li>
+            </ul>
+        </nav>
+
+        <div class="form formHidden" id="form">
+            <p>Login</p>
+            <form>
+                <label>Email: </label>
+                <input id="email" type="email" placeholder="Enter Your Email..." required>
+    
+                <label>Password: </label>
+                <input id="pass" type="password" placeholder="Enter Your Password..." required>
+    
+                <button class="btn-login" type="submit" onclick="btnLogin()">Login</button>
+                <p>-------------- or --------------</p>
+    
+                <div class="toOthers">
+                    <button id="facebook">Login With Facebook</button>
+                    <button id="google">Login With Google</button>
+                    <button id="apple">Login With Apple</button>
+                </div>
+                <butaton onclick="closeBtn()" id="close">Close</butaton>
+            </form>
+        </div>
+    </header>
+
+    <div class="cover">
+        <div class="container">
+            <p>Make You Hassle-Free Travel Now</p>
+            <div class="search">
+                <div class="searchpart">
+                    <input type="text" placeholder="Search Treavel...">
+                    <input type="text" placeholder="Categories">
+                </div>
+                <div class="searchpart">
+                    <input type="text" placeholder="Most Popular">
+                    <a onclick="developItem()" ><button type="submit" >Explore</button></a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="phoneCover">
+        <p id="text-1"><span class="span-color">Exlpore</span> The World</p>
+        <p id="text-2">You can Explore The best places in The World </p>
+    </div>
+    <div class="phoneSeachContainer">
+        <div class="phoneSearch">
+            <input type="text" placeholder="Search your trip">
+            <button type="button">Search</button>
+        </div>
+    </div>
+
+    <main>
+        <div class="choiceStory">
+            <div class="textHeader">
+                Real People. Real Stories
+            </div>
+            <div class="textHeader">
+                Really Good Travel
+            </div>
+            <div class="box-item">
+                <div class="item" onclick="developItem()">
+                    <div class="image">
+                        <img src="Image/location-18.png" alt="">
+                    </div>
+                    <div class="text-item">
+                        <p class="nametext">Feel like a local</p>
+                        <p class="text">
+                            Always private. It’s just you and your local host. No strangers, no groups.
+                        </p>
+                    </div>
+                </div>
+                <div class="item" onclick="developItem()">
+                    <div class="image">
+                        <img src="Image/list.png" alt="">
+                    </div>
+                    <div class="text-item">
+                        <p class="nametext">More you, less checklist</p>
+                        <p class="text">
+                            Let your local host tailor the experience completely to your wishes.
+                        </p>
+                    </div>
+                </div>
+                <div class="item" onclick="developItem()">
+                    <div class="image">
+                        <img src="Image/bag.png" alt="">
+                    </div>
+                    <div class="text-item">
+                        <p class="nametext">Travel that feels good</p>
+                        <p class="text">
+                            Our tours are designed with people, places, and the planet in mind.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <section class="section">
+            <div class="header-text">
+                <p>Popular International packages</p>
+                <button onclick="developItem()">Veiw All 200+ ></button>
+            </div>
+        </section>
+        <div class="wrapper">
+            <div class="carousel">
+                <button class="prev slide-btn" onclick="prevSlide()">&#10094</button>
+                <button class="next slide-btn" onclick="nextSlide()">&#10095</button>
+                <div class="card">
+                    <div class="image">
+                        <img src="Image/HomeImageCambodia.jpg" alt="">
+                    </div>
+                    <div class="title">
+                        <p class="name">Cambodia</p>
+                        <div class="ratingStar">
+                            <p>Rating Star: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="" width="15px">
+                                <img src="Image/stariconBlue.png" alt="" width="15px">
+                                <img src="Image/stariconBlue.png" alt="" width="15px">
+                                <img src="Image/stariconBlue.png" alt="" width="15px">
+                                <img src="Image/stariconBlack.png" alt="" width="15px">
+                            </div>
+                        </div>
+                        <div class="btn">
+                            <button type="button" onclick="bookNowBtn()">Book now</button>
+                            <p>$75/day</p>
+                        </div>
+                    </div>
+                </div>
+               
+                <div class="card">
+                    <div class="image">
+                        <img src="Image/HomeImageParis.jpg" alt="">
+                    </div>
+                    <div class="title">
+                        <p class="name">Paris</p>
+                        <div class="ratingStar">
+                            <p>Rating Star: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="" width="15px">
+                                <img src="Image/stariconBlue.png" alt="" width="15px">
+                                <img src="Image/stariconBlue.png" alt="" width="15px">
+                                <img src="Image/stariconBlue.png" alt="" width="15px">
+                                <img src="Image/stariconBlack.png" alt="" width="15px">
+                            </div>
+                        </div>
+                        <div class="btn">
+                            <button type="button" onclick="bookNowBtn()">Book now</button>
+                            <p>$75/day</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="image">
+                        <img src="Image/HomeImageNewYork.jpg" alt="">
+                    </div>
+                    <div class="title">
+                        <p class="name">New York</p>
+                        <div class="ratingStar">
+                            <p>Rating Star: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="" width="15px">
+                                <img src="Image/stariconBlue.png" alt="" width="15px">
+                                <img src="Image/stariconBlue.png" alt="" width="15px">
+                                <img src="Image/stariconBlue.png" alt="" width="15px">
+                                <img src="Image/stariconBlack.png" alt="" width="15px">
+                            </div>
+                        </div>
+                        <div class="btn">
+                            <button type="button" onclick="bookNowBtn()">Book now</button>
+                            <p>$75/day</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="image">
+                        <img src="Image/HomeImageTurkey.jpg" alt="">
+                    </div>
+                    <div class="title">
+                        <p class="name">Turkey</p>
+                        <div class="ratingStar">
+                            <p>Rating Star: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="" width="15px">
+                                <img src="Image/stariconBlue.png" alt="" width="15px">
+                                <img src="Image/stariconBlue.png" alt="" width="15px">
+                                <img src="Image/stariconBlue.png" alt="" width="15px">
+                                <img src="Image/stariconBlack.png" alt="" width="15px">
+                            </div>
+                        </div>
+                        <div class="btn">
+                            <button type="button" onclick="bookNowBtn()">Book now</button>
+                            <p>$75/day</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card card-after-last">
+                    <div class="image">
+                        <img src="Image/HomeImageSwitzerland.jpg" alt="">
+                    </div>
+                    <div class="title">
+                        <p class="name">Switzerland</p>
+                        <div class="ratingStar">
+                            <p>Rating Star: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="" width="15px">
+                                <img src="Image/stariconBlue.png" alt="" width="15px">
+                                <img src="Image/stariconBlue.png" alt="" width="15px">
+                                <img src="Image/stariconBlue.png" alt="" width="15px">
+                                <img src="Image/stariconBlack.png" alt="" width="15px">
+                            </div>
+                        </div>
+                        <div class="btn">
+                            <button type="button" onclick="bookNowBtn()">Book now</button>
+                            <p>$75/day</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card card-last">
+                    <div class="image">
+                        <img src="Image/HomeImageHongKong.jpg" alt="">
+                    </div>
+                    <div class="title">
+                        <p class="name">Hong Kong</p>
+                        <div class="ratingStar">
+                            <p>Rating Star: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="" width="15px">
+                                <img src="Image/stariconBlue.png" alt="" width="15px">
+                                <img src="Image/stariconBlue.png" alt="" width="15px">
+                                <img src="Image/stariconBlue.png" alt="" width="15px">
+                                <img src="Image/stariconBlack.png" alt="" width="15px">
+                            </div>
+                        </div>
+                        <div class="btn">
+                            <button type="button" onclick="bookNowBtn()">Book now</button>
+                            <p>$75/day</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+        <section class="section">
+            <div class="header-text">
+                <p>Packages Through Holiday</p>
+                <button onclick="developItem()">Veiw All 200+ ></button>
+            </div>
+        </section>
+
+        <div class="packageContianer">
+            <div class="package">
+                <img src="Image/PackageImage.jpg" alt="">
+                <div class="text">
+                    <p>Browse Packages Through <span class="span-color">Holiday Themes</span></p>
+                    <button onclick="developItem()">Explore All</button>
+                </div>
+            </div>
+            <div class="package-Item">
+                <div class="item">
+                    <div class="image" onclick="developItem()">
+                        <img src="Image/HomeImageBeach.jpg" alt="" width="100%">
+                        <p>BEACH</p>
+                    </div>
+                    <div class="image" onclick="developItem()">
+                        <img src="Image/HomeImageTemple.jpg" alt="" width="100%">
+                        <p>TEMPLE</p>
+                    </div>
+                </div>
+                <div class="item">
+                    <div class="image" onclick="developItem()">
+                        <img src="Image/HomeImageMountian.jpg" alt="" width="100%">
+                        <p>MOUNTAIN</p>
+                    </div>
+                    <div class="image" onclick="developItem()">
+                        <img src="Image/HomeImageAventure.jpg" alt="" width="100%">
+                        <p>ADVERNTURE</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        
+        <section class="section">
+            <div class="header-text">
+                <p>Best Packages in Cambodia</p>
+                <button onclick="developItem()">Veiw All 200+ ></button>
+            </div>
+        </section>
+
+        <div class="wrapper">
+            <div class="carousel">
+                <button class="prev slide-btn" onclick="prevSlide2()">&#10094</button>
+                <button class="next slide-btn" onclick="nextSlide2()">&#10095</button>
+
+                <div class="card2">
+                    <div class="image">
+                        <img src="Image/HomeImageKhmerFoods.jpg" alt="">
+                    </div>
+                    <div class="title">
+                        <p class="name">Khmer Foods</p>
+                        <div class="ratingStar">
+                            <p>Rating Star: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="" width="15px">
+                                <img src="Image/stariconBlue.png" alt="" width="15px">
+                                <img src="Image/stariconBlue.png" alt="" width="15px">
+                                <img src="Image/stariconBlue.png" alt="" width="15px">
+                                <img src="Image/stariconBlack.png" alt="" width="15px">
+                            </div>
+                        </div>
+                        <div class="btn">
+                            <button type="button" onclick="bookNowBtn()">Book now</button>
+                            <p>$75/day</p>
+                        </div>
+                    </div>
+                </div>
+               
+                <div class="card2">
+                    <div class="image">
+                        <img src="Image/HomeImageSeimReap.jpg" alt="">
+                    </div>
+                    <div class="title">
+                        <p class="name">Seim Reap</p>
+                        <div class="ratingStar">
+                            <p>Rating Star: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="" width="15px">
+                                <img src="Image/stariconBlue.png" alt="" width="15px">
+                                <img src="Image/stariconBlue.png" alt="" width="15px">
+                                <img src="Image/stariconBlue.png" alt="" width="15px">
+                                <img src="Image/stariconBlack.png" alt="" width="15px">
+                            </div>
+                        </div>
+                        <div class="btn">
+                            <button type="button" onclick="bookNowBtn()">Book now</button>
+                            <p>$75/day</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card2">
+                    <div class="image">
+                        <img src="Image/HomeImageKohRong.jpg" alt="">
+                    </div>
+                    <div class="title">
+                        <p class="name">Koh Rong</p>
+                        <div class="ratingStar">
+                            <p>Rating Star: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="" width="15px">
+                                <img src="Image/stariconBlue.png" alt="" width="15px">
+                                <img src="Image/stariconBlue.png" alt="" width="15px">
+                                <img src="Image/stariconBlue.png" alt="" width="15px">
+                                <img src="Image/stariconBlack.png" alt="" width="15px">
+                            </div>
+                        </div>
+                        <div class="btn">
+                            <button type="button" onclick="bookNowBtn()">Book now</button>
+                            <p>$75/day</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card2">
+                    <div class="image">
+                        <img src="Image/HomeImageMondulkiri.jpg" alt="">
+                    </div>
+                    <div class="title">
+                        <p class="name">Mondulkiri</p>
+                        <div class="ratingStar">
+                            <p>Rating Star: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="" width="15px">
+                                <img src="Image/stariconBlue.png" alt="" width="15px">
+                                <img src="Image/stariconBlue.png" alt="" width="15px">
+                                <img src="Image/stariconBlue.png" alt="" width="15px">
+                                <img src="Image/stariconBlack.png" alt="" width="15px">
+                            </div>
+                        </div>
+                        <div class="btn">
+                            <button type="button" onclick="bookNowBtn()">Book now</button>
+                            <p>$75/day</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card2 card-after-last2">
+                    <div class="image">
+                        <img src="Image/HomeImagePhnomPehn.jpg" alt="">
+                    </div>
+                    <div class="title">
+                        <p class="name">Phnom Pehn</p>
+                        <div class="ratingStar">
+                            <p>Rating Star: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="" width="15px">
+                                <img src="Image/stariconBlue.png" alt="" width="15px">
+                                <img src="Image/stariconBlue.png" alt="" width="15px">
+                                <img src="Image/stariconBlue.png" alt="" width="15px">
+                                <img src="Image/stariconBlack.png" alt="" width="15px">
+                            </div>
+                        </div>
+                        <div class="btn">
+                            <button type="button" onclick="bookNowBtn()">Book now</button>
+                            <p>$75/day</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card2 card-last2">
+                    <div class="image">
+                        <img src="Image/HomeImagePreah-Sihanouk.jpg" alt="">
+                    </div>
+                    <div class="title">
+                        <p class="name">Preah Sihanouk</p>
+                        <div class="ratingStar">
+                            <p>Rating Star: </p>
+                            <div class="star">
+                                <img src="Image/stariconBlue.png" alt="" width="15px">
+                                <img src="Image/stariconBlue.png" alt="" width="15px">
+                                <img src="Image/stariconBlue.png" alt="" width="15px">
+                                <img src="Image/stariconBlue.png" alt="" width="15px">
+                                <img src="Image/stariconBlack.png" alt="" width="15px">
+                            </div>
+                        </div>
+                        <div class="btn">
+                            <button type="button" onclick="bookNowBtn()">Book now</button>
+                            <p>$75/day</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <section class="section">
+            <div class="header-text">
+                <p>Dream Your Netx Trip</p>
+                <button onclick="developItem()">Veiw All 200+ ></button>
+            </div>
+        </section>
+
+        <div class="adverntureContianer">
+            <div class="adverntureItem">
+                <div class="itemContainer">
+                    <div class="item" onclick="developItem()">
+                        <img src="Image/HomeImageBali.jpg" alt="">
+                        <p>Bali</p>
+                    </div>
+                    <div class="item" onclick="developItem()">
+                        <img src="Image/HomeImageLadakh.jpg" alt="">
+                        <p>Ladakh</p>
+                    </div>
+                </div>
+                <div class="itemContainer">
+                    <div class="item" onclick="developItem()">
+                        <img src="Image/HomeImageMAURITIS.jpg" alt="">
+                        <p>Mauritis</p>
+                    </div>
+                    <div class="item" onclick="developItem()">
+                        <img src="Image/HomeImageVeitNam.jpg" alt="">
+                        <p>Veitnam</p>
+                    </div>
+                </div>
+            </div>
+            <div class="adverture">
+                <img src="Image/HomeImageAdventure.jpg" alt="">
+                <div class="text">
+                    <p>Explore All Adventure Packages</p>
+                    <button onclick="developItem()">Explore All</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="exploreComback">
+            <p id="p1">Did Not Fine What Are You Looking For?</p>
+            <p id="p2">No Worries!!</p>
+            <button onclick="developItem()" >Get Explore's Comback ></button>
+        </div>
+    </main>
+
+    <footer>
+        <ul>
+            <li>Contact
+                <ul>
+                    <li><a href="">081 236 644</a></li>
+                    <li><a href="">Email</a></li>
+                    <li><a href="">Chat With Us</a></li>
+                    <li><a href="">Phnom Pehn, Cambodia</a></li>
+                </ul>
+            </li>
+            <li>Interests
+                <ul>
+                    <li><a href="">Adenture Travel</a></li>
+                    <li><a href="">Art and Culture</a></li>
+                    <li><a href="">Beaches, Islands</a></li>
+                    <li><a href="">Family Holiday</a></li>
+                    <li><a href="">Foods, Drinks</a></li>
+                </ul>
+            </li>
+            <li>Destination
+                <ul>
+                    <li><a href="Distenation_Asean.html">Asean</a></li>
+                    <li><a href="Distenation_Euroupe.html">Europe</a></li>
+                    <li><a href="Distenation_Africa.html">Africa</a></li>
+                    <li><a href="Distenation_Australia.html">Australia</a></li>
+                    <li><a href="Distenation_NorthAfrica.html">Switzerland</a></li>
+                </ul>
+            </li>
+            <li>Quick Links
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="aboutUs.html">About</a></li>
+                    <li><a href="ourBlog.html">Blog</a></li>
+                    <li><a href="Contact_Us.html">Contact</a></li>
+                    <li><a href="MyContact.html">Contact Me</a></li>
+                </ul>
+            </li>
+        </ul>
+    </footer>
+
+    <form class="quoteContainer hidden" id="formInformation">
+        <div class="logo">
+            <p id="logo">LOGO</p>
+            <p>Complete the details below to receive your personalised quote from our travel</p>
+            <hr>
+        </div>
+        <div class="container">
+            <div class="infomation">
+                <label for="">Travel Date</label>
+                <input type="date" required>
+                <label for="">Personal Details</label>
+                <input type="text" placeholder="First Name" required>
+                <input type="text" placeholder="Last Name" required>
+                <input type="email" placeholder="Email" required>
+                <input type="phone" placeholder="Phone Number" required>
+            </div>
+            <div class="infomation">
+
+                <label for="">Please tick all that apply</label>
+                <div class="check">
+                    <input type="checkbox" name="Travelled" id=""><label for="">I have Travelled with Trafalgar before</label>
+                </div>
+                <div class="check">
+                    <input type="checkbox" name="Travelled" id=""><label for="">I am working with travel agent</label>
+                </div>
+                <div class="check">
+                    <input type="checkbox" name="Travelled" id=""><label for="">I am a travel agent</label>
+                </div>
+                <hr>
+                <!-- <div class="check">
+                    <input type="checkbox" name="Travelled" id=""><label for="">Keep me update on the lastest news</label>
+                </div> -->
+                <!-- <div class="check">
+                    <input type="checkbox" name="Travelled" id=""><label for="">Accept our privacy and policy</label>
+                </div> -->
+            </div>
+        </div>
+        <div class="btnsobmit">
+            <button id="formClose" onclick="infoomationCloseBtn()">Close</button>
+            <button id="submit">Submit</button>
+        </div>
+    </form>
+
+    <div class="inDevelop hidden" id="formdevelop">
+        <p>In Development</p>
+        <button onclick="btnOk()">ok</button>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+</html>
